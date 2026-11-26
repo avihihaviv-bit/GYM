@@ -1693,7 +1693,7 @@ function initExerciseScene(elementId, pattern){
 
 
 /* ================= AUTO UPDATE ================= */
-const APP_VERSION = "2026.11.22-1";
+const APP_VERSION = "2026.11.26-1";
 let updateChecking = false;
 async function checkForUpdate(){
   if(updateChecking || !/^https?:/.test(location.protocol)) return;
@@ -1717,9 +1717,36 @@ function showUpdateBanner(ver){
   document.body.appendChild(b);
   requestAnimationFrame(function(){ b.classList.add('show'); });
 }
-function applyUpdate(){
-  const clean = location.pathname + '?u=' + Date.now();
-  location.replace(clean);
+async function applyUpdate(){
+  try{
+    if('serviceWorker' in navigator){ (await navigator.serviceWorker.getRegistrations()).forEach(function(r){ r.unregister(); }); }
+    if(window.caches){ (await caches.keys()).forEach(function(k){ caches.delete(k); }); }
+  }catch(e){}
+  location.replace(location.pathname + '?u=' + Date.now());
+}
+/* Manual "check for updates" button: if a newer version exists, update immediately.
+   Data lives in localStorage of this origin, so reloading the same URL keeps everything. */
+async function manualUpdateCheck(){
+  const btn = document.getElementById('updCheckBtn'), st = document.getElementById('updStatus');
+  const setSt = function(t, c){ if(st){ st.textContent = t; st.style.color = c || 'var(--text-dim)'; } };
+  if(!/^https?:/.test(location.protocol)){ setSt('בדיקת עדכונים עובדת רק באתר המותקן (לא מקובץ מקומי).', 'var(--gold)'); return; }
+  if(btn){ btn.disabled = true; btn.textContent = '⏳ בודק…'; }
+  setSt('בודק מול השרת…');
+  try{
+    const res = await fetch(location.pathname + '?_v=' + Date.now(), {cache:'no-store'});
+    if(!res.ok) throw new Error('http '+res.status);
+    const m = (await res.text()).match(/const APP_VERSION = "([^"]+)"/);
+    if(m && m[1] !== APP_VERSION){
+      setSt('נמצאה גרסה חדשה ('+m[1]+') — מעדכן עכשיו… הנתונים שלך נשמרים ✓', 'var(--accent-2)');
+      if(btn) btn.textContent = '🔄 מעדכן…';
+      setTimeout(applyUpdate, 700);
+      return;
+    }
+    setSt('✓ יש לך את הגרסה העדכנית ('+APP_VERSION+')', 'var(--success)');
+  }catch(e){
+    setSt('לא הצלחתי להתחבר לשרת. בדוק אינטרנט ונסה שוב.', 'var(--accent)');
+  }
+  if(btn){ btn.disabled = false; btn.textContent = '🔄 בדוק עדכונים'; }
 }
 document.addEventListener('visibilitychange', function(){ if(document.visibilityState === 'visible') checkForUpdate(); });
 window.addEventListener('focus', checkForUpdate);
@@ -3443,6 +3470,9 @@ function openSettings(){
   html += '<button class="btn-ghost" onclick="closeSettings();showSplitTypes();">📚 סוגי Split — PPL, Upper/Lower ועוד</button>';
   html += '<button class="btn-ghost" onclick="closeSettings();showSplitPicker(false);">🔀 שנה Split</button>';
   html += '<button class="btn-ghost" onclick="closeSettings();showOnboarding(1,false);">👤 פרופיל, סגנון אימון ותזונה</button>';
+  html += '<div class="section-label" style="margin-top:26px;">עדכוני אפליקציה</div>';
+  html += '<button class="btn-big" id="updCheckBtn" style="margin-top:0;" onclick="manualUpdateCheck()">🔄 בדוק עדכונים</button>';
+  html += '<div id="updStatus" style="font-size:12px;color:var(--text-dim);margin-top:8px;line-height:1.5;">גרסה נוכחית: '+APP_VERSION+' · אם יש גרסה חדשה היא תותקן מיד, בלי למחוק את הסימנייה ובלי לאבד נתונים.</div>';
   html += '<div class="section-label" style="margin-top:26px;">גיבוי</div>';
   html += '<div class="backup-row"><button class="btn-ghost" onclick="exportData()">📤 Export</button><button class="btn-ghost" onclick="triggerImport()">📥 Import</button></div>';
   html += '<input type="file" id="importFileInput" accept="application/json" style="display:none;" onchange="handleImportFile(event)">';
