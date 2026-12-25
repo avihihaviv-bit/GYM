@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#0D0E10">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='47' fill='%2318191C' stroke='%23FF5722' stroke-width='3'/%3E%3Cline x1='22' y1='50' x2='78' y2='50' stroke='%23FF5722' stroke-width='8' stroke-linecap='round'/%3E%3Crect x='11' y='35' width='10' height='30' rx='3' fill='%23FF5722'/%3E%3Crect x='79' y='35' width='10' height='30' rx='3' fill='%23FF5722'/%3E%3Crect x='23' y='40' width='7' height='20' rx='2' fill='%23FFC64B'/%3E%3Crect x='70' y='40' width='7' height='20' rx='2' fill='%23FFC64B'/%3E%3Ccircle cx='50' cy='50' r='5' fill='%233FC1D6'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%2318191C'/%3E%3Cline x1='22' y1='50' x2='78' y2='50' stroke='%23FF5722' stroke-width='8' stroke-linecap='round'/%3E%3Crect x='11' y='35' width='10' height='30' rx='3' fill='%23FF5722'/%3E%3Crect x='79' y='35' width='10' height='30' rx='3' fill='%23FF5722'/%3E%3Crect x='23' y='40' width='7' height='20' rx='2' fill='%23FFC64B'/%3E%3Crect x='70' y='40' width='7' height='20' rx='2' fill='%23FFC64B'/%3E%3Ccircle cx='50' cy='50' r='5' fill='%233FC1D6'/%3E%3C/svg%3E">
-<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22GYM%22%2C%22short_name%22%3A%22GYM%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%230D0E10%22%2C%22theme_color%22%3A%22%230D0E10%22%7D">
+<link rel="manifest" href="manifest.webmanifest">
 <title>GYM</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
@@ -107,7 +107,7 @@
   .last-card .l2{color:var(--text-faint);font-size:12px;margin-top:2px;}
   .last-card .badge{background:var(--surface-2);color:var(--success);font-size:12px;font-family:'IBM Plex Mono',monospace;padding:5px 10px;border-radius:8px;}
 
-  .wk-header{position:sticky;top:0;background:var(--bg);z-index:5;padding:14px 0 12px;margin-bottom:4px;}
+  .wk-header{position:sticky;top:0;background:linear-gradient(var(--bg),rgba(13,14,16,.92));backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);z-index:5;padding:14px 0 12px;margin-bottom:4px;}
   .wk-toprow{display:flex;justify-content:space-between;align-items:center;}
   .quick-toggle-btn{background:var(--surface-2);border:1px solid var(--border);color:var(--accent-2);font-size:11px;font-weight:700;padding:7px 12px;border-radius:999px;cursor:pointer;}
   .wk-progress-bar{height:6px;background:var(--surface-2);border-radius:99px;overflow:hidden;margin-top:10px;}
@@ -440,9 +440,10 @@
   }
 
   .macro-card{background:linear-gradient(160deg,var(--surface) 0%, var(--surface-2) 100%);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin-bottom:22px;}
-  .macro-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px;}
+  .prog-hint{font-size:12.5px;line-height:1.55;color:var(--text-dim);margin:-2px 0 10px;}
+  .macro-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px;}
   .macro-box{text-align:center;background:var(--surface-2);border-radius:12px;padding:12px 4px;}
-  .macro-box .num{font-family:'IBM Plex Mono',monospace;font-weight:700;font-size:18px;color:var(--accent);}
+  .macro-box .num{font-family:'IBM Plex Mono',monospace;font-weight:700;font-size:clamp(14px,4.4vw,18px);white-space:nowrap;color:var(--accent);}
   .macro-box .lbl{font-size:10px;color:var(--text-faint);margin-top:3px;}
   .meal-day{background:var(--surface);border:1px solid var(--border);border-radius:14px;margin-bottom:10px;overflow:hidden;}
   .meal-day-head{display:flex;align-items:center;gap:10px;padding:14px 16px;cursor:pointer;}
@@ -606,6 +607,7 @@
 <!-- HOME -->
 <div class="screen active" id="screen-home">
   <div id="weekStrip" class="week-strip"></div>
+  <div id="rotBadge" style="text-align:center;font-size:12px;font-weight:700;color:var(--accent-2);margin:4px 0 8px;"></div>
   <div id="homeContent"></div>
   <button class="log-cta" onclick="showExerciseLogger()"><span class="log-cta-icon">📝</span><span><b>רשום תרגיל</b><small>שם · סטים · חזרות · משקל</small></span><span class="log-cta-arrow">‹</span></button>
   <div class="coach-card" style="margin-top:16px;text-align:center;border-color:rgba(255,198,75,.4);cursor:pointer;" onclick="showMotivationPage()">
@@ -614,7 +616,7 @@
   </div>
   <div style="text-align:center;font-size:14px;font-weight:800;color:var(--accent-2);margin-top:12px;padding:12px 16px;background:rgba(63,193,214,.1);border:1.5px solid rgba(63,193,214,.4);border-radius:14px;">🎬 סרטוני מוטיבציה + 🎵 שירים לחדר כושר — לפתוח בטלפון</div>
   <div style="text-align:center;font-size:14px;font-weight:800;color:var(--accent);margin-top:10px;padding:12px 16px;background:rgba(255,87,34,.1);border:1.5px solid rgba(255,87,34,.4);border-radius:14px;">🏅 ימי ספורט — מה לעשות שם — לפתוח בטלפון</div>
-  <div style="text-align:center;font-size:14px;font-weight:800;color:var(--gold);margin-top:10px;padding:12px 16px;background:rgba(255,198,75,.1);border:1.5px solid rgba(255,198,75,.4);border-radius:14px;">🎯 משקלים קלים · 12 חזרות · 3 סטים · טכניקה נקייה</div>
+  <div style="text-align:center;font-size:14px;font-weight:800;color:var(--gold);margin-top:10px;padding:12px 16px;background:rgba(255,198,75,.1);border:1.5px solid rgba(255,198,75,.4);border-radius:14px;">🎯 משקלים כבדים · 6-12 חזרות · 2 סטים · טכניקה טובה</div>
   <div style="text-align:center;font-size:14px;font-weight:800;color:var(--success);margin-top:10px;padding:12px 16px;background:rgba(95,203,130,.1);border:1.5px solid rgba(95,203,130,.4);border-radius:14px;">🤝 לאהוב ללכת גם לבד לחדר כושר וגם ביחד</div>
   <div style="text-align:center;font-size:14px;font-weight:800;color:var(--accent-2);margin-top:10px;padding:12px 16px;background:rgba(63,193,214,.1);border:1.5px solid rgba(63,193,214,.4);border-radius:14px;">🍽️ לזכור לספור קלוריות</div>
   <div style="text-align:center;font-size:14px;font-weight:800;color:var(--accent);margin-top:10px;padding:12px 16px;background:rgba(255,87,34,.1);border:1.5px solid rgba(255,87,34,.4);border-radius:14px;line-height:1.5;">💪 אחרי יד קדמית עושים גב והפוך<br>אחרי יד אחורית עושים חזה והפוך</div>
@@ -696,7 +698,7 @@
     </div>
     <div style="font-size:11px;color:var(--text-faint);font-weight:700;margin-bottom:8px;">2 כוסות מים לפני כל ארוחה</div>
     <div class="backup-row" id="mealCupsRow"></div>
-    <button class="tech-fullscreen-link" style="margin-top:10px;" onclick="resetWaterDay()">איפוס יומי</button>
+    <button type="button" class="tech-fullscreen-link" style="margin:10px auto 0;background:none;border:none;font-family:inherit;cursor:pointer;padding:8px 14px;" onclick="resetWaterDay()">↺ איפוס יומי</button>
   </div>
   <div class="macro-card">
     <div class="hero-eyebrow">🍽️ מנת לפני אימון</div>
@@ -714,29 +716,37 @@
 
 <!-- PROGRESS -->
 <div class="screen" id="screen-progress">
-  <h1 class="display" style="font-size:32px;margin:6px 0 16px;">PROGRESS</h1>
+  <h1 class="display" style="font-size:32px;margin:6px 0 4px;">ההתקדמות שלי</h1>
+  <div class="prog-hint" style="margin-bottom:14px;">כאן רואים אם אתה משתפר: כמה התאמנת, כמה משקל הרמת ומה השיאים שלך.</div>
+  <div id="progressSummary"></div>
   <div id="progressGoal"></div>
-  <div class="backup-row" style="margin-bottom:16px;">
-    <button class="btn-ghost" style="margin-top:0;" onclick="showAddManualWorkout()">➕ הוסף אימון עבר</button>
-    <button class="btn-ghost" style="margin-top:0;" onclick="showBodyTracking()">📏 מעקב גוף</button>
+  <div class="section-label">📊 במספרים</div>
+  <div class="stat-grid" id="progressStats"></div>
+  <div class="section-label">💪 איזה שריר עבד השבוע</div>
+  <div class="prog-hint">כל פס = כמה סטים עשית לשריר הזה ב-7 הימים האחרונים. פס ארוך = עבד הרבה, פס ריק = לא נגעת בו.</div>
+  <div id="muscleDash"></div>
+  <div class="section-label">🏆 השיאים שלי</div>
+  <div class="prog-hint">המשקל הכי גבוה שהרמת בכל תרגיל. לחץ על תרגיל לראות גרף של ההתקדמות בו.</div>
+  <div id="prList"></div>
+  <div class="section-label">🎖️ הישגים</div>
+  <div class="prog-hint">צבעוני = קיבלת. אפור = עוד לא.</div>
+  <div class="achv-grid" id="achvGrid"></div>
+  <div class="section-label">🛠️ כלים</div>
+  <div class="backup-row" style="margin-bottom:10px;">
+    <button class="btn-ghost" style="margin-top:0;" onclick="showBodyTracking()">📏 מעקב גוף ומשקל</button>
+    <button class="btn-ghost" style="margin-top:0;" onclick="showExerciseJournal()">📒 היומן שלי</button>
   </div>
   <div class="backup-row" style="margin-bottom:16px;">
     <button class="btn-ghost" style="margin-top:0;" onclick="showExerciseLogger()">📝 רשום תרגיל</button>
-    <button class="btn-ghost" style="margin-top:0;" onclick="showExerciseJournal()">📒 היומן שלי</button>
+    <button class="btn-ghost" style="margin-top:0;" onclick="showAddManualWorkout()">➕ הוסף אימון עבר</button>
   </div>
-  <div class="stat-grid" id="progressStats"></div>
-  <div class="macro-card">
-    <div class="hero-eyebrow">➕ הוספה ידנית לנפח</div>
-    <div class="bt-input-row"><input type="number" min="0" id="manVolInput" placeholder="קג"><button onclick="addManualVolume()">הוסף</button></div>
+  <details class="macro-card" style="padding:14px 16px;">
+    <summary style="cursor:pointer;font-weight:700;font-size:14px;">➕ הוספת נפח ידנית (אופציונלי)</summary>
+    <div class="prog-hint" style="margin-top:8px;">אם התאמנת מחוץ לאפליקציה, אפשר להוסיף כאן את סך הק"ג שהרמת והם יתווספו ל"נפח כולל".</div>
+    <div class="bt-input-row"><input type="number" min="0" id="manVolInput" placeholder='ק"ג'><button onclick="addManualVolume()">הוסף</button></div>
     <div id="manVolEquation" class="mono" style="font-size:16px;font-weight:700;margin:6px 0 10px;"></div>
     <div id="manVolList"></div>
-  </div>
-  <div class="section-label">מפת עומס שבועית לפי שריר</div>
-  <div id="muscleDash"></div>
-  <div class="section-label">הישגים</div>
-  <div class="achv-grid" id="achvGrid"></div>
-  <div class="section-label">שיאים אישיים (PRs) · לחיצה מציגה היסטוריה</div>
-  <div id="prList"></div>
+  </details>
 </div>
 
 <!-- ANIMATION VIDEOS -->
@@ -804,10 +814,6 @@
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3V9z" fill="currentColor" stroke="none"/></svg>
     הדרכה
   </button>
-  <button class="nav-btn" data-tab="upperlower" onclick="switchTab('upperlower')">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="18" rx="1"/><rect x="14" y="3" width="7" height="10" rx="1"/></svg>
-    U/L
-  </button>
 </div>
 </nav>
 
@@ -861,8 +867,8 @@ const POOLS = {
 
 function defaultSets(name){
   if(name === "Kitty curls") return {count:2, repsTarget:"6-8", toFailure:true};
-  if(PROFILE.trainingStyle === 'heavy') return {count:2, repsTarget:"8", toFailure:true};
-  return {count:3, repsTarget:"12", toFailure:false};
+  if(PROFILE.trainingStyle === 'light') return {count:3, repsTarget:"12", toFailure:false};
+  return {count:2, repsTarget:"6-12", toFailure:false};
 }
 
 const DAY_TEMPLATES = {
@@ -1693,7 +1699,7 @@ function initExerciseScene(elementId, pattern){
 
 
 /* ================= AUTO UPDATE ================= */
-const APP_VERSION = "2026.11.26-1";
+const APP_VERSION = "2026.12.25-3";
 let updateChecking = false;
 async function checkForUpdate(){
   if(updateChecking || !/^https?:/.test(location.protocol)) return;
@@ -1815,6 +1821,7 @@ async function loadAll(){
   PRS = await getJSON('prs', {});
   NOTES = await getJSON('exercise-notes', {});
   WEEK_MAP = await getJSON('week-map', DEFAULT_WEEK_MAP.slice());
+  ROTATION_ON = await getJSON('rotation-on', true);
   PROGRAM_START = await getJSON('program-start', null);
   if(!PROGRAM_START){ PROGRAM_START = todayStr(); await setJSON('program-start', PROGRAM_START); }
   BODY_WEIGHT = await getJSON('body-weight-log', []);
@@ -1835,7 +1842,47 @@ async function loadAll(){
   PROFILE = await getJSON('user-profile', PROFILE);
 }
 
-function getTemplate(dayKey){ return DAY_TEMPLATES[dayKey]; }
+
+/* ================= ROTATION: week 1 = my program, week 2 = Upper/Lower ================= */
+let ROTATION_ON = true;
+const UL_CAT_LABEL = {back:"גב", chest:"חזה", shoulders:"כתפיים", biceps:"יד קדמית", triceps:"יד אחורית", quads:"רגליים", calves:"תאומים", abs:"בטן"};
+const UL_KEYS = ["ulUpperA","ulLowerA","ulLowerB","ulUpperB"];
+function buildULTemplate(idx){
+  const d = UPPER_LOWER_PROGRAM[idx], groups = [], byKey = {};
+  d.exercises.forEach(function(ex){
+    const k = UL_EXERCISE_CAT[ex[0]] || 'other';
+    if(!byKey[k]){ byKey[k] = {key:k, label:UL_CAT_LABEL[k]||k, pool:[]}; groups.push(byKey[k]); }
+    byKey[k].pool.push(ex[0]);
+  });
+  groups.forEach(function(g){ g.min = g.pool.length; g.quota = String(g.pool.length); });
+  return {title:d.title+" · U/L", subtitle:"תוכנית Upper/Lower (שבוע 2)", type:/Upper/.test(d.title)?"upper":"lower", categories:groups};
+}
+function ensureULTemplates(){ if(DAY_TEMPLATES.ulUpperA) return; UL_KEYS.forEach(function(k,i){ DAY_TEMPLATES[k] = buildULTemplate(i); TYPE_LABELS[k] = "UL·"+UPPER_LOWER_PROGRAM[i].title.replace("Upper ","U").replace("Lower ","L"); }); }
+function weekStartSun(d){ const x = new Date(d.getFullYear(), d.getMonth(), d.getDate()); x.setDate(x.getDate()-x.getDay()); return x; }
+function programWeekIndex(){
+  const start = PROGRAM_START ? new Date(PROGRAM_START+'T12:00:00') : new Date();
+  return Math.round((weekStartSun(new Date()) - weekStartSun(start)) / 604800000);
+}
+function isULWeek(){ return ROTATION_ON && (((programWeekIndex() % 2) + 2) % 2) === 1; }
+function dayKeyAt(i){
+  ensureULTemplates();
+  const base = WEEK_MAP[i];
+  if(!isULWeek()) return base;
+  if(base === 'upperA') return 'ulUpperA';
+  if(base === 'upperB') return 'ulUpperB';
+  if(base === 'lower'){
+    let n = 0; for(let j=0;j<=i;j++){ if(WEEK_MAP[j]==='lower') n++; }
+    return n === 1 ? 'ulLowerA' : 'ulLowerB';
+  }
+  return base;
+}
+function rotationLabel(){
+  if(!ROTATION_ON) return '';
+  return isULWeek() ? '🔁 שבוע 2 — תוכנית Upper/Lower' : '🔁 שבוע 1 — התוכנית שלי';
+}
+async function toggleRotation(on){ ROTATION_ON = !!on; await setJSON('rotation-on', ROTATION_ON); renderHome(); }
+
+function getTemplate(dayKey){ ensureULTemplates(); return DAY_TEMPLATES[dayKey]; }
 
 const GOAL_REC = {
   fat: {label:"ירידה באחוז שומן", emoji:"🔥", action:"setVideoView('fatburn')"},
@@ -2005,7 +2052,7 @@ function weekVolume(offsetWeeks){
 function computeSmartCoach(){
   const msgs = [];
   const dateStr = todayStr();
-  const dayKey = WEEK_MAP[dow()];
+  const dayKey = dayKeyAt(dow());
   const tpl = getTemplate(dayKey);
 
   if(tpl.categories){
@@ -2071,7 +2118,7 @@ function renderWeekStrip(){
   const base = new Date();
   let html = '';
   for(let i=0;i<7;i++){
-    const dayKey = WEEK_MAP[i];
+    const dayKey = dayKeyAt(i);
     const isToday = i === today;
     const d = new Date(base); d.setDate(base.getDate() + (i - today));
     const ds = todayStr(d);
@@ -2087,9 +2134,10 @@ function renderWeekStrip(){
 
 function renderHome(){
   renderWeekStrip();
+  const rb = document.getElementById('rotBadge'); if(rb) rb.textContent = rotationLabel();
   document.getElementById('topDate').textContent = new Date().toLocaleDateString('he-IL',{weekday:'long', day:'numeric', month:'short'});
   const dateStr = todayStr();
-  const dayKey = WEEK_MAP[dow()];
+  const dayKey = dayKeyAt(dow());
   const tpl = getTemplate(dayKey);
   const box = document.getElementById('homeContent');
 
@@ -2138,7 +2186,7 @@ function renderHome(){
 
 function startWorkout(){
   const dateStr = todayStr();
-  const dayKey = WEEK_MAP[dow()];
+  const dayKey = dayKeyAt(dow());
   currentDateKey = dateStr; currentDayKey = dayKey;
   const session = ensureSession(dateStr, dayKey);
   if(!session.startTime) session.startTime = Date.now();
@@ -2315,7 +2363,7 @@ function renderExerciseCard(key, ex, rawName, isFree, canSwap, showSelect){
       '<div class="ex-head" onclick="toggleCard(\''+key+'\')">'+
         selectBtn+
         '<div style="flex:1;">'+
-          (isFree ? '' : ('<div class="ex-name">'+rawName+'</div><div class="ex-meta">'+ex.sets.length+' sets × '+ex.repsTarget+(ex.toFailure?' (עד כישלון)':'')+'</div>'))+
+          (isFree ? '' : ('<div class="ex-name">'+rawName+'</div><div class="ex-meta">'+'<span dir="ltr" style="unicode-bidi:isolate;">'+ex.sets.length+' × '+ex.repsTarget+'</span>'+(ex.toFailure?' · עד כישלון':'')+'</div>'))+
         '</div>'+
         infoBtn+swapBtn+
         '<div class="ex-check">'+checkSvg()+'</div>'+
@@ -3128,7 +3176,7 @@ let previewDayIndex = null;
 
 function showDayPreview(i){
   previewDayIndex = i;
-  const dayKey = WEEK_MAP[i];
+  const dayKey = dayKeyAt(i);
   const tpl = getTemplate(dayKey);
   const isToday = i === dow();
   const body = document.getElementById('dayModalBody');
@@ -3465,6 +3513,7 @@ function openSettings(){
   for(let i=0;i<7;i++){
     html += '<div class="settings-row"><span class="sr-label">'+DOW_FULL[i]+'</span><select class="settings-select" id="wk-select-'+i+'">'+DAY_TYPE_OPTIONS.map(function(opt){ return '<option value="'+opt[0]+'" '+(WEEK_MAP[i]===opt[0]?'selected':'')+'>'+opt[1]+'</option>'; }).join('')+'</select></div>';
   }
+  html += '<label class="settings-row" style="cursor:pointer;"><span class="sr-label">🔁 סבב: שבוע 1 התוכנית שלי, שבוע 2 Upper/Lower</span><input type="checkbox" '+(ROTATION_ON?'checked':'')+' onchange="toggleRotation(this.checked)" style="width:22px;height:22px;accent-color:var(--accent);"></label>';
   html += '<button class="btn-big" onclick="saveSettings()">שמור</button>';
   html += '<div class="section-label" style="margin-top:26px;">מידע</div>';
   html += '<button class="btn-ghost" onclick="closeSettings();showSplitTypes();">📚 סוגי Split — PPL, Upper/Lower ועוד</button>';
@@ -3877,13 +3926,13 @@ function renderMuscleDashboard(){
 }
 
 const ACHIEVEMENTS = [
-  {key:'first', emoji:'🏆', label:'First Workout', test:function(f){ return f>=1; }},
-  {key:'five', emoji:'🔥', label:'5 Workouts', test:function(f){ return f>=5; }},
-  {key:'ten', emoji:'💪', label:'10 Workouts', test:function(f){ return f>=10; }},
-  {key:'firstpr', emoji:'🏋️', label:'First PR', test:function(f,p){ return p>=1; }},
-  {key:'fivepr', emoji:'🔥', label:'5 PRs', test:function(f,p){ return p>=5; }},
-  {key:'streak7', emoji:'⚡', label:'7 Day Streak', test:function(f,p,st){ return st>=7; }},
-  {key:'sets100', emoji:'💯', label:'100 Sets', test:function(f,p,st,sets){ return sets>=100; }},
+  {key:'first', emoji:'🏆', label:'אימון ראשון', test:function(f){ return f>=1; }},
+  {key:'five', emoji:'🔥', label:'5 אימונים', test:function(f){ return f>=5; }},
+  {key:'ten', emoji:'💪', label:'10 אימונים', test:function(f){ return f>=10; }},
+  {key:'firstpr', emoji:'🏋️', label:'שיא ראשון', test:function(f,p){ return p>=1; }},
+  {key:'fivepr', emoji:'🔥', label:'5 שיאים', test:function(f,p){ return p>=5; }},
+  {key:'streak7', emoji:'⚡', label:'7 אימונים ברצף', test:function(f,p,st){ return st>=7; }},
+  {key:'sets100', emoji:'💯', label:'100 סטים', test:function(f,p,st,sets){ return sets>=100; }},
 ];
 
 function renderManualVolumeLog(){
@@ -3919,11 +3968,18 @@ function renderProgress(){
   const wc = weekCountStats();
   const totalVolume = finished.reduce(function(sum,s){ return sum+(s.volume||0); },0);
   stats.innerHTML =
-    '<div class="stat-box"><div class="num">'+finished.length+'</div><div class="lbl">אימונים הושלמו</div></div>'+
-    '<div class="stat-box"><div class="num">🔥'+computeStreak()+'</div><div class="lbl">Workout Streak</div></div>'+
-    '<div class="stat-box"><div class="num">'+wc.trained+'/'+wc.scheduled+'</div><div class="lbl">השבוע</div></div>'+
-    '<div class="stat-box"><div class="num">'+monthCount()+'</div><div class="lbl">החודש</div></div>'+
-    '<div class="stat-box" style="grid-column:span 2;"><div class="num">'+totalVolume.toLocaleString()+'kg</div><div class="lbl">Volume כולל</div></div>';
+    '<div class="stat-box"><div class="num">'+finished.length+'</div><div class="lbl">אימונים בסך הכל</div></div>'+
+    '<div class="stat-box"><div class="num">🔥'+computeStreak()+'</div><div class="lbl">אימונים ברצף בלי לפספס</div></div>'+
+    '<div class="stat-box"><div class="num">'+wc.trained+'/'+wc.scheduled+'</div><div class="lbl">אימונים השבוע (בוצעו/מתוכננים)</div></div>'+
+    '<div class="stat-box"><div class="num">'+monthCount()+'</div><div class="lbl">אימונים החודש</div></div>'+
+    '<div class="stat-box" style="grid-column:span 2;"><div class="num">'+totalVolume.toLocaleString()+' ק"ג</div><div class="lbl">נפח כולל = סך כל הק"ג שהרמת (משקל × חזרות × סטים)</div></div>';
+  const sum = document.getElementById('progressSummary');
+  if(sum){
+    const pct = wc.scheduled ? Math.min(100, Math.round(wc.trained/wc.scheduled*100)) : 0;
+    sum.innerHTML = finished.length===0
+      ? '<div class="macro-card"><div class="hero-eyebrow">איך זה עובד</div><div class="prog-hint" style="margin:8px 0 0;font-size:13.5px;">1. עושים אימון ומסמנים סטים.<br>2. אחרי כל אימון המספרים והשיאים כאן מתעדכנים לבד.<br>3. המטרה: להעלות קצת משקל או חזרה מדי שבוע.</div></div>'
+      : '<div class="macro-card"><div class="hero-eyebrow">🗓️ השבוע</div><div style="font-size:22px;font-weight:800;margin:6px 0;">'+wc.trained+' מתוך '+wc.scheduled+' אימונים</div><div class="muscle-bar-track"><div class="muscle-bar-fill" style="width:'+pct+'%"></div></div><div class="prog-hint" style="margin:8px 0 0;">'+(pct>=100?'סיימת את כל האימונים השבוע, כל הכבוד!':'עוד '+Math.max(0,wc.scheduled-wc.trained)+' אימונים להשלמת השבוע.')+'</div></div>';
+  }
 
   renderManualVolumeLog();
 
@@ -3941,7 +3997,7 @@ function renderProgress(){
   const prList = document.getElementById('prList');
   const entries = Object.entries(PRS).sort(function(a,b){ return b[1].weight-a[1].weight; });
   if(entries.length===0){
-    prList.innerHTML = '<div class="empty-state" style="padding:20px;"><div class="big">אין עדיין שיאים</div>שיאים יופיעו אחרי שתסמן סטים</div>';
+    prList.innerHTML = '<div class="empty-state" style="padding:20px;"><div class="big">אין עדיין שיאים</div>שיאים יופיעו אחרי שתסמן סטים באימון</div>';
   } else {
     prList.innerHTML = entries.map(function(entry){
       const name=entry[0], pr=entry[1];
