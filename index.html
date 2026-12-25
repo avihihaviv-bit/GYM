@@ -551,6 +551,93 @@
 .pplul-day.rest .pd-type{color:var(--text-dim);font-family:inherit;font-size:11px;font-weight:700;margin-top:5px;}
 .pd-sub{font-size:8.5px;line-height:1.3;color:var(--text-dim);margin-top:3px;overflow-wrap:anywhere;}
 .pplul-day{min-width:0;}
+  /* ===== Goals & Body ===== */
+  .navbar-inner{overflow-x:auto;scrollbar-width:none;justify-content:flex-start;}
+  .navbar-inner::-webkit-scrollbar{display:none;}
+  .nav-btn{flex:1 0 56px;min-width:56px;}
+  .fg-tabs{display:flex;gap:6px;overflow-x:auto;padding:2px 0 12px;margin:0 -2px;scrollbar-width:none;position:sticky;top:0;background:var(--bg);z-index:4;}
+  .fg-tabs::-webkit-scrollbar{display:none;}
+  .fg-tab{flex:0 0 auto;background:var(--surface);border:1px solid var(--border);color:var(--text-dim);border-radius:999px;padding:9px 14px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit;white-space:nowrap;}
+  .fg-tab.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+  .fg-filters{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px;}
+  .fg-chip-btn{background:var(--surface);border:1px solid var(--border);color:var(--text-dim);border-radius:999px;padding:7px 12px;font-size:12.5px;font-weight:600;cursor:pointer;font-family:inherit;}
+  .fg-chip-btn.on{border-color:var(--accent);color:var(--accent);background:rgba(255,87,34,.1);}
+  .fg-chip{display:inline-block;background:var(--surface-2);color:var(--text-dim);border-radius:999px;padding:3px 9px;font-size:11px;font-weight:700;}
+  .fg-chip.ok{background:rgba(76,210,122,.15);color:var(--success);}
+  .fg-search,.fg-field input,.fg-field select,.fg-sort select{width:100%;background:var(--surface-2);border:1px solid var(--border);border-radius:12px;color:var(--text);padding:12px 14px;font-size:15px;font-family:inherit;box-sizing:border-box;}
+  .fg-search{margin:4px 0 10px;}
+  .fg-sort{font-size:12.5px;color:var(--text-dim);margin-bottom:10px;display:flex;align-items:center;gap:8px;}
+  .fg-sort select{width:auto;padding:7px 10px;font-size:13px;}
+  .fg-field{display:block;margin:0 0 12px;}
+  .fg-field span{display:block;font-size:12.5px;color:var(--text-dim);margin-bottom:5px;font-weight:600;}
+  .fg-goal,.fg-skill{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:14px;margin-bottom:12px;animation:cardIn .3s ease both;}
+  .fg-goal.done{opacity:.8;border-color:rgba(76,210,122,.4);}
+  .fg-goal-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;}
+  .fg-goal-title{font-weight:800;font-size:15px;}
+  .fg-bar{height:10px;background:var(--surface-3);border-radius:999px;overflow:hidden;}
+  .fg-bar-fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--gold));border-radius:999px;transition:width .5s ease;}
+  .fg-goal-meta{display:flex;justify-content:space-between;font-size:13px;margin-top:8px;color:var(--text-dim);}
+  .fg-goal-meta b{color:var(--text);}
+  .fg-pct{color:var(--accent);font-weight:800;}
+  .fg-goal-sub{font-size:11.5px;color:var(--text-faint);margin-top:4px;}
+  .fg-goal-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+  .fg-btn{background:var(--surface-2);border:1px solid var(--border);color:var(--text);border-radius:10px;padding:9px 12px;font-size:12.5px;font-weight:700;cursor:pointer;font-family:inherit;text-decoration:none;display:inline-block;}
+  .fg-btn.ok{background:rgba(76,210,122,.18);border-color:var(--success);color:var(--success);}
+  .fg-btn.mute{color:var(--text-faint);}
+  .fg-btn:disabled{opacity:.5;}
+  .fg-mini{font-size:13px;text-decoration:none;margin-right:6px;}
+  .fg-det{margin-top:10px;}
+  .fg-det summary{cursor:pointer;font-size:13px;color:var(--accent-2);font-weight:700;}
+  .fg-rec{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:12px 14px;margin-bottom:8px;}
+  .fg-list{margin:8px 0 0;padding:0 18px 0 0;line-height:1.7;font-size:14px;}
+  .fg-p{margin:6px 0 0;line-height:1.75;font-size:14px;color:var(--text);}
+  .fg-coach{font-size:13.5px;line-height:1.6;padding:7px 0;border-bottom:1px solid var(--border);}
+  .fg-coach:last-child{border-bottom:none;}
+  .fg-spark{width:100%;height:90px;margin-top:6px;}
+  .fg-spark-lbl{display:flex;justify-content:space-between;font-size:11px;color:var(--text-faint);margin-top:4px;}
+  .fg-test-row{display:flex;justify-content:space-between;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 14px;margin-bottom:8px;}
+  .fg-delta{font-size:12px;font-weight:800;margin-right:6px;}
+  .fg-delta.up{color:var(--success);} .fg-delta.dn{color:#ff6b6b;}
+  .fg-bars{display:flex;gap:6px;align-items:flex-end;justify-content:space-between;min-height:100px;}
+  .fg-bar-col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;}
+  .fg-bar-b{width:70%;background:linear-gradient(180deg,var(--accent),#b53c13);border-radius:6px 6px 0 0;min-height:2px;}
+  .fg-bar-v{font-size:11px;color:var(--text-dim);height:14px;}
+  .fg-bar-l{font-size:10px;color:var(--text-faint);margin-top:4px;}
+  .fg-tech{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:12px 14px;margin-bottom:10px;}
+  .fg-habit{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--border);font-size:14px;cursor:pointer;}
+  .fg-habit input{width:22px;height:22px;accent-color:var(--accent);}
+  .fg-week{display:flex;gap:6px;align-items:flex-end;margin-top:14px;min-height:60px;}
+  .fg-day{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;}
+  .fg-day-b{width:70%;background:var(--success);border-radius:5px;min-height:3px;opacity:.85;}
+  .fg-skill{cursor:pointer;} .fg-skill.locked{opacity:.6;} .fg-skill.mastered{border-color:rgba(76,210,122,.5);} .fg-skill.learning{border-color:rgba(255,87,34,.5);}
+  .fg-step{display:flex;gap:12px;align-items:flex-start;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:12px;margin-bottom:8px;cursor:pointer;}
+  .fg-step.done{border-color:rgba(76,210,122,.5);background:rgba(76,210,122,.06);}
+  .fg-step.next{border-color:var(--accent);}
+  .fg-step-n{flex:0 0 28px;height:28px;border-radius:50%;background:var(--surface-3);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;}
+  .fg-step.done .fg-step-n,.fg-step-n.ok{background:var(--success);color:#0D0E10;}
+  .fg-path{display:flex;gap:10px;align-items:center;padding:8px 0;}
+  .fg-tree{position:relative;margin:8px 0 14px;}
+  .fg-tree-svg{position:absolute;top:0;left:0;pointer-events:none;overflow:visible;}
+  .fg-edge{fill:none;stroke:var(--border);stroke-width:2;} .fg-edge.on{stroke:var(--success);} .fg-edge.dim{opacity:.18;} .fg-edge.hl{stroke:var(--gold);stroke-width:3;opacity:1;}
+  .fg-tier{display:flex;gap:8px;align-items:center;margin-bottom:34px;position:relative;z-index:1;}
+  .fg-tier-l{flex:0 0 44px;font-size:10.5px;color:var(--text-faint);font-weight:700;}
+  .fg-tier-n{display:flex;flex-wrap:wrap;gap:8px;flex:1;}
+  .fg-node{background:var(--surface);border:2px solid var(--border);color:var(--text-dim);border-radius:12px;padding:8px 10px;font-family:inherit;font-size:12px;font-weight:700;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;min-width:78px;}
+  .fg-node small{font-size:10px;color:var(--text-faint);}
+  .fg-node.open{border-color:var(--accent-2);color:var(--text);} .fg-node.learning{border-color:var(--accent);color:var(--text);background:rgba(255,87,34,.1);}
+  .fg-node.mastered{border-color:var(--success);color:var(--text);background:rgba(76,210,122,.12);} .fg-node.locked{opacity:.55;} .fg-node.sel{box-shadow:0 0 0 3px rgba(255,198,75,.5);}
+  .bs-svg{width:100%;max-width:190px;height:auto;} .bs-base *,.bs-base{fill:var(--surface-3);stroke:var(--border);stroke-width:1;} .bs-lbl{fill:var(--text-faint);font-size:10px;}
+  .fg-rings{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px;}
+  .fg-ring{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:12px;text-align:center;position:relative;}
+  .fg-ring svg{width:76px;height:76px;transform:rotate(-90deg);} .fg-ring-bg{fill:none;stroke:var(--surface-3);stroke-width:7;} .fg-ring-fg{fill:none;stroke-width:7;stroke-linecap:round;transition:stroke-dashoffset .6s ease;}
+  .fg-ring-t{position:absolute;top:34px;left:0;right:0;font-weight:800;font-size:15px;} .fg-ring-l{font-size:12px;font-weight:700;margin-top:4px;}
+  .fg-celebrate{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.65);display:flex;align-items:center;justify-content:center;overflow:hidden;animation:overlayFade .25s ease;}
+  .fg-celebrate i{position:absolute;top:-12px;width:9px;height:14px;border-radius:2px;animation:fgFall 2.4s linear forwards;}
+  @keyframes fgFall{to{transform:translateY(110vh) rotate(540deg);}}
+  .fg-celebrate-card{background:var(--surface);border:2px solid var(--gold);border-radius:22px;padding:28px 34px;text-align:center;animation:fgPop .5s cubic-bezier(.2,1.4,.4,1);}
+  @keyframes fgPop{from{transform:scale(.4);opacity:0;}to{transform:scale(1);opacity:1;}}
+  .fg-trophy{font-size:64px;animation:fgBounce 1s ease infinite;} @keyframes fgBounce{50%{transform:translateY(-8px) rotate(6deg);}}
+  .fg-celebrate-text{font-weight:800;font-size:17px;margin-top:8px;}
 </style>
 </head>
 <body>
@@ -758,6 +845,22 @@
   </details>
 </div>
 
+<!-- FITNESS GOALS -->
+<div class="screen" id="screen-goals">
+  <h1 class="display" style="font-size:32px;margin:6px 0 4px;">יעדי כושר</h1>
+  <div class="prog-hint" style="margin-bottom:10px;">בחר יעד מדיד, עקוב אחרי התקדמות, בצע מבחנים וקבל תוכנית מותאמת.</div>
+  <div class="fg-tabs" id="fgTabs"></div>
+  <div id="fgBody"></div>
+</div>
+
+<!-- BODY & PERFORMANCE -->
+<div class="screen" id="screen-body">
+  <h1 class="display" style="font-size:32px;margin:6px 0 4px;">גוף וביצועים</h1>
+  <div class="prog-hint" style="margin-bottom:10px;">שרירים, מיומנויות, בריאות והתפתחות אישית במקום אחד.</div>
+  <div class="fg-tabs" id="bodyTabs"></div>
+  <div id="bodyBody"></div>
+</div>
+
 <!-- ANIMATION VIDEOS -->
 <div class="screen" id="screen-animations">
   <h1 class="display" style="font-size:32px;margin:6px 0 4px;">אנימציה</h1>
@@ -823,6 +926,15 @@
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3V9z" fill="currentColor" stroke="none"/></svg>
     הדרכה
   </button>
+  <button class="nav-btn" data-tab="goals" onclick="switchTab('goals')">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg>
+    יעדים
+  </button>
+  <button class="nav-btn" data-tab="body" onclick="switchTab('body')">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="5" r="2.5"/><path d="M6 9h12M12 9v6m0 0l-3 6m3-6l3 6"/></svg>
+    גוף
+  </button>
+
 </div>
 </nav>
 
@@ -1708,7 +1820,7 @@ function initExerciseScene(elementId, pattern){
 
 
 /* ================= AUTO UPDATE ================= */
-const APP_VERSION = "2026.12.25-6";
+const APP_VERSION = "2026.12.26-1";
 let updateChecking = false;
 async function checkForUpdate(){
   if(updateChecking || !/^https?:/.test(location.protocol)) return;
@@ -2026,6 +2138,9 @@ function switchTab(tab){
   if(tab==='nutrition') renderNutrition();
   if(tab==='progress') renderProgress();
   if(tab==='upperlower') renderUpperLower();
+  if(tab==='goals') renderGoals();
+  if(tab==='body') renderBody();
+  try{ const nb=document.querySelector('.nav-btn[data-tab="'+tab+'"]'); if(nb&&nb.scrollIntoView) nb.scrollIntoView({inline:'center',block:'nearest'}); }catch(e){}
 }
 function goHome(){ switchTab('home'); }
 
@@ -2112,6 +2227,7 @@ function computeSmartCoach(){
     });
   }
 
+  try{ if(typeof FG!=='undefined' && FG.loaded){ const gm = fgCoachMessages(); if(gm.length) msgs.splice(Math.min(1,msgs.length),0,gm[0].t); } }catch(e){}
   return msgs.slice(0,3);
 }
 function renderSmartCoach(){
@@ -4061,6 +4177,1253 @@ setTimeout(hideSplash, 6000);
     }
   }, Math.max(0, minShow - elapsed));
 })();
+</script>
+
+<script>
+/* ===== SKILLS DATA ===== */
+const SKILL_CATS = [
+  {key:'cali', he:'קליסטניקס', emoji:'🤸'},
+  {key:'core', he:'ליבה', emoji:'🎯'},
+  {key:'ath', he:'ביצועים אתלטיים', emoji:'⚡'},
+  {key:'flex', he:'גמישות ומוביליות', emoji:'🧘'},
+];
+const SKILLS = [
+ /* ---- calisthenics ---- */
+ {id:'firstpullup',cat:'cali',he:'מתח ראשון',en:'First Pull-up',diff:2,pre:[],
+  desc:'חזרה אחת מלאה במתח: סנטר מעל המוט מתלייה מלאה, בלי תנופה. הבסיס לכל תרגילי המשיכה.',
+  steps:[['תלייה פעילה','תלייה במוט עם כתפיים "מורחקות מהאוזניים". 3 סטים של 20-30 שניות.'],['משיכות עצם השכמה','מהתלייה מורידים ומרימים רק את השכמות בלי לכופף מרפקים. 3×8-10.'],['מתח עם עזרה','גומייה או מכונת Assisted. 3×5-8 עם הגומייה הקלה ככל שאפשר.'],['נגטיבים','עולים למעלה (קפיצה/ספסל) ויורדים לאט 4-5 שניות. 3×3-5.'],['מתח ראשון','ניסיון חזרה אחת נקייה לאחר מנוחה מלאה. מותר לשלב משיכת לט ומשיכת חתירה לחיזוק.']],
+  extra:['Lat Pulldown','Inverted Row','חתירה בכבל ישיבה'],
+  mistakes:['תנופה עם הרגליים','חצי טווח למעלה/למטה','כתפיים עולות לאוזניים בתלייה'],
+  safety:'אל תנסה מתח מקסימלי כשהאחיזה או המרפקים כואבים. כאב חד במרפק = עצירה.',
+  q:'how to do your first pull up progression',ach:'🏆 מתח ראשון'},
+ {id:'chinup',cat:'cali',he:'מתח אחיזה הפוכה',en:'Chin-up',diff:2,pre:['firstpullup'],
+  desc:'מתח עם כפות ידיים כלפיך. מערב יותר יד קדמית ולרוב קל יותר ממתח רגיל.',
+  steps:[['נגטיב צ׳ין','עולים לסנטר מעל המוט ויורדים לאט 4 שניות. 3×4-5.'],['צ׳ין עם עזרה','גומייה/מכונה, 3×6.'],['3 צ׳ין-אפ','3 חזרות נקיות ברצף.'],['8 צ׳ין-אפ','סטים של 3-5 חזרות, מנוחה 2 דקות, עד 8 ברצף.']],
+  extra:['Barbell Curl','Biceps Curl'],mistakes:['מרפקים נפתחים החוצה','תנופה','ירידה מהירה'],
+  safety:'עומס גבוה על גידי המרפק. הגדל נפח בהדרגה.',q:'chin up technique tutorial',ach:'🏅 צ׳ין-אפ'},
+ {id:'dips',cat:'cali',he:'מקבילים',en:'Dips',diff:3,pre:[],
+  desc:'שכיבת סמיכה בין מקבילים. עובד חזה תחתון, יד אחורית וכתפיים.',
+  steps:[['תמיכה במקבילים','החזקה כשהידיים ישרות, כתפיים מורחקות מהאוזניים. 3×20-30 שניות.'],['נגטיב דיפס','ירידה איטית 3-4 שניות. 3×5.'],['דיפס עם עזרה','גומייה/מכונה, 3×6-8.'],['5 דיפס','5 חזרות נקיות בטווח מלא.'],['10 דיפס','10 חזרות ברצף, בלי תנופה.']],
+  extra:['Triceps Pushdown','Chest Press Machine'],mistakes:['ירידה עמוקה מדי עם כתף כואבת','תנופת רגליים','מרפקים רחבים מאוד'],
+  safety:'אם יש כאב בקדמת הכתף, הקטן את עומק הירידה או הימנע מהתרגיל.',q:'how to do dips proper form progression',ach:'🏅 מקבילים'},
+ {id:'lsit',cat:'cali',he:'L-Sit',en:'L-Sit',diff:3,pre:['plank'],
+  desc:'תמיכה על הידיים עם רגליים ישרות קדימה בגובה אופקי. דורש כוח ליבה, גמישות ירכיים וכתפיים חזקות.',
+  steps:[['תמיכה על הרצפה','ידיים על הרצפה/פראלטס, כתפיים מורחקות. 3×20 שניות.'],['טאק L-Sit','ברכיים מכופפות לחזה. 3×10-15 שניות.'],['ברך אחת ישרה','רגל אחת ישרה, מתחלפות. 3×8-10 שניות.'],['L-Sit מלא','שתי הרגליים ישרות. התחל מ-3-5 שניות.'],['L-Sit 15 שניות','הארכה הדרגתית ל-15 שניות.'],['L-Sit 30 שניות','הארכה ל-30 שניות.']],
+  extra:['Hanging Knee Raise','Hollow Body Hold'],mistakes:['כתפיים עולות לאוזניים','ברכיים מכופפות','אגן נשען אחורה'],
+  safety:'יש לחמם פרקי כף יד. עצור אם יש כאב בפרק היד.',q:'l-sit tutorial progression',ach:'🏆 L-Sit'},
+ {id:'wallhs',cat:'cali',he:'עמידת ידיים בקיר',en:'Wall Handstand',diff:3,pre:[],
+  desc:'עמידת ידיים כשהבטן/הגב צמודים לקיר. בונה כוח כתפיים וביטחון הפוך.',
+  steps:[['חימום פרקי כף יד','סיבובים ולחיצות כפות ידיים. 2 דקות.'],['Pike Push-up/ Pike Hold','תנוחת V הפוכה, ראש בין הידיים. 3×20 שניות.'],['הליכה לקיר','מתנוחת שכיבת סמיכה הולכים עם הרגליים על הקיר עד לגובה נוח. 3×15 שניות.'],['עמידה עם הבטן לקיר','10-20 שניות, כל הגוף ישר.'],['30 שניות','הגעה ל-30 שניות רצופות.']],
+  extra:['Shoulder Press Machine','Hollow Body Hold'],mistakes:['קשת בגב תחתון','מרפקים כפופים','לא מחממים פרקי כף יד'],
+  safety:'עשה את התרגיל ליד מרחב פנוי, ולמד ליפול החוצה (גלגול צד) לפני שמתקדמים.',q:'wall handstand tutorial beginners',ach:'🏅 עמידת ידיים בקיר'},
+ {id:'handstand',cat:'cali',he:'עמידת ידיים חופשית',en:'Freestanding Handstand',diff:4,pre:['wallhs'],
+  desc:'שיווי משקל על הידיים בלי תמיכה. תלוי בעיקר בשליטה בכתפיים ובכפות הידיים.',
+  steps:[['עמידה בקיר 30 שניות','תנאי מקדים.'],['בעיטה לעמידה','בעיטה קלה ומגע קל בקיר. 10 ניסיונות.'],['שיווי משקל עם מגע קל','משחרר קיר ל-2-3 שניות.'],['5 שניות חופשי','החזקה חופשית עם בקרת אצבעות.'],['15 שניות חופשי','הארכה הדרגתית.']],
+  extra:['Hollow Body Hold','Wall Handstand'],mistakes:['הפיכה לקשת','ירידה ללא גלגול','תרגול בעייפות'],
+  safety:'למד גלגול/יציאה בטוחה לפני שמנסים עמידה חופשית.',q:'freestanding handstand progression',ach:'🏆 עמידת ידיים'},
+ {id:'muscleup',cat:'cali',he:'מאסל-אפ',en:'Muscle-up',diff:5,pre:['firstpullup','dips'],
+  desc:'מעבר ממתח לדיפס מעל המוט בתנועה אחת. דורש כוח משיכה ודחיפה ותזמון.',
+  steps:[['10 מתח + 10 דיפס','בסיס כוח לפני שמתחילים.'],['מתח גבוה','מושכים עד החזה/בטן למוט, 3×5.'],['נגטיב מאסל-אפ','מעבר מלמעלה למטה באיטיות. 3×3.'],['מעבר עם גומייה','הקלה על חלק המעבר. 3×3.'],['מאסל-אפ ראשון','ניסיון עם מנוחה מלאה בין ניסיונות.']],
+  extra:['Lat Pulldown','Dips','Straight Bar Dips'],mistakes:['לא משנים אחיזה (false grip)','פותחים מרפקים לפני המעבר','תנופה בלי שליטה'],
+  safety:'כוח משיכה גבוה על המרפקים והכתפיים. אל תנסה כשיש כאב מרפק/כתף.',q:'muscle up tutorial progression',ach:'🏆 מאסל-אפ'},
+ {id:'frontlever',cat:'cali',he:'פרונט לבר',en:'Front Lever',diff:5,pre:['firstpullup','hollow'],
+  desc:'תלייה אופקית עם הבטן כלפי מעלה. דורש כוח לטים וליבה גבוה.',
+  steps:[['תלייה פעילה + Hollow','כוח בסיסי.'],['Tuck Front Lever','ברכיים לחזה, גב ישר. 3×5-8 שניות.'],['Advanced Tuck','ירכיים רחוקות מהחזה. 3×5-8.'],['Straddle/One Leg','רגל אחת ישרה, או פיסוק. 3×3-5.'],['Full Front Lever','החזקה קצרה (2-5 שניות).']],
+  extra:['Inverted Row','Lat Pulldown'],mistakes:['האגן שוקע','ידיים כפופות','קשת בגב'],
+  safety:'עומס כבד על המרפקים והכתפיים. התקדם לאט.',q:'front lever progression tutorial',ach:'🏆 פרונט לבר'},
+ {id:'backlever',cat:'cali',he:'בק לבר',en:'Back Lever',diff:4,pre:['firstpullup','shouldermob'],
+  desc:'תלייה אופקית עם הבטן כלפי מטה. דורש מוביליות כתפיים טובה.',
+  steps:[['ארגז שלד (Skin the Cat)','מעבר לאחור וחזרה, 3×3 לאט.'],['Tuck Back Lever','ברכיים מכופפות. 3×5 שניות.'],['Advanced Tuck','3×5 שניות.'],['Straddle/One Leg','3×3-5 שניות.'],['Full Back Lever','החזקה קצרה.']],
+  extra:['Chin-up','Shoulder Dislocates with band'],mistakes:['כתפיים לא ערוכות','ירידה מהירה','ללא חימום כתפיים'],
+  safety:'עושים רק עם מוביליות כתפיים מספקת. עצור אם יש כאב בכתף קדמית.',q:'back lever progression tutorial',ach:'🏅 בק לבר'},
+ {id:'planche',cat:'cali',he:'פלאנש',en:'Planche',diff:5,pre:['dips','hollow'],
+  desc:'החזקה אופקית על הידיים כשהגוף באוויר. כוח דחיפה וכתפיים מאוד גבוה.',
+  steps:[['Planche Lean','מתנוחת שכיבת סמיכה נשענים קדימה. 3×15-20 שניות.'],['Frog Stand','ברכיים על המרפקים. 3×15 שניות.'],['Tuck Planche','3×5-8 שניות.'],['Advanced Tuck','3×5 שניות.'],['Straddle/Full','החזקות קצרות.']],
+  extra:['Dips','Pike Push-up'],mistakes:['חוסר חימום כף יד','מקדימים מדי','כתפיים לא ערוכות'],
+  safety:'כוח גבוה על פרקי כף היד והמרפקים. חימום מקיף.',q:'planche progression tutorial',ach:'🏆 פלאנש'},
+ /* ---- core ---- */
+ {id:'plank',cat:'core',he:'פלאנק (וריאציות)',en:'Plank variations',diff:1,pre:[],
+  desc:'החזקת גוף ישר על האמות. בסיס ליציבות הליבה.',
+  steps:[['פלאנק ברכיים','3×20-30 שניות.'],['פלאנק מלא','3×30-45 שניות.'],['60 שניות','פלאנק נקי 60 שניות.'],['פלאנק צד','3×20-30 שניות לכל צד.'],['פלאנק עם הרמת רגל/יד','3×8-10 שניות לכל צד.']],
+  extra:['Dead Bug','Side Plank'],mistakes:['אגן עולה/שוקע','ראש נופל','עצירת נשימה'],
+  safety:'אם יש כאב בגב התחתון, קצר את המשך והקפד על כיווץ ישבן ובטן.',q:'plank variations form tutorial',ach:'🏅 פלאנק 60'},
+ {id:'hollow',cat:'core',he:'Hollow Body Hold',en:'Hollow Body Hold',diff:2,pre:['plank'],
+  desc:'החזקה על הגב עם גב תחתון צמוד לרצפה, רגליים וכתפיים מורמות. בסיס לתרגילי קליסטניקס.',
+  steps:[['Dead Bug','3×8 לכל צד, גב צמוד.'],['Hollow ברכיים כפופות','3×15-20 שניות.'],['Hollow מלא','ידיים מעל הראש. 3×20-30 שניות.'],['Hollow Rock','נדנוד קטן, 3×10.']],
+  extra:['Dead Bug','Plank'],mistakes:['גב תחתון מתרומם','צוואר לחוץ','רגליים גבוהות מדי'],
+  safety:'אם הגב התחתון מתרומם, הקל על התנוחה (ברכיים כפופות/ידיים ליד הגוף).',q:'hollow body hold tutorial',ach:'🏅 Hollow Body'},
+ {id:'hkr',cat:'core',he:'הרמת ברכיים בתלייה',en:'Hanging Knee Raise',diff:2,pre:[],
+  desc:'הרמת ברכיים לחזה בתלייה. חיזוק בטן תחתונה ואחיזה.',
+  steps:[['תלייה פעילה','3×20 שניות.'],['הטיית אגן','בתלייה מטים אגן קדימה. 3×8.'],['הרמת ברכיים','3×6-8 חזרות איטיות.'],['12 חזרות','3×10-12 בלי תנופה.']],
+  extra:['Reverse Crunch','Cable Crunch'],mistakes:['תנופה','לא מטים אגן','כתפיים עולות'],
+  safety:'אם מרגישים כאב בכתף, בצעו בבר עם כריות מרפקים (Captain\'s Chair).',q:'hanging knee raise form',ach:'🏅 ברכיים בתלייה'},
+ {id:'hlr',cat:'core',he:'הרמת רגליים בתלייה',en:'Hanging Leg Raise',diff:3,pre:['hkr'],
+  desc:'הרמת רגליים ישרות עד גובה האגן ויותר.',
+  steps:[['ברכיים מכופפות גבוהות','ברכיים מעל האגן. 3×8.'],['רגל אחת ישרה','3×6 לכל רגל.'],['רגליים ישרות עד 90°','3×5.'],['רגליים לבר (Toes to Bar)','3×3-5.']],
+  extra:['Hanging Knee Raise','Cable Crunch'],mistakes:['תנופה','גב תחתון בקשת','יד לא נעולה'],
+  safety:'הגדל עומס בהדרגה, אם יש כאב בגב עצור.',q:'hanging leg raise tutorial',ach:'🏅 רגליים בתלייה'},
+ {id:'vsit',cat:'core',he:'V-Sit',en:'V-Sit progression',diff:4,pre:['lsit'],
+  desc:'המשך של L-Sit: רגליים מורמות מעל גובה האגן.',
+  steps:[['L-Sit 15 שניות','תנאי מקדים.'],['L-Sit עם רגליים גבוהות','מעט מעל אופקי. 3×5 שניות.'],['V-Sit חלקי','זווית 30-45° מעל האופקי.'],['V-Sit','החזקה של 3-5 שניות.']],
+  extra:['Pike Compression','Seated Pike Stretch'],mistakes:['כתפיים לא מורחקות','הרגליים מתכופפות','אין גמישות המסטרינג'],
+  safety:'דורש גמישות המסטרינג. אל תכריח.',q:'v-sit progression tutorial',ach:'🏆 V-Sit'},
+ /* ---- athletic ---- */
+ {id:'jump',cat:'ath',he:'טכניקת קפיצה',en:'Jump technique',diff:2,pre:[],
+  desc:'קפיצה אנכית נכונה: כיפוף מהיר, שימוש בזרועות, פתיחה מלאה של הירך והקרסול.',
+  steps:[['שכיבה/התכווצות','קפיצות רגליים מעל מרחב קטן (אנכי) קלות, נחיתה רכה.'],['Squat Jump','קפיצה מסקוואט, 3×5.'],['Countermovement Jump','כיפוף מהיר וקפיצה עם זרועות. 3×5.'],['קפיצה על קופסה נמוכה','3×4, ירידה צעד אחר צעד.'],['מדידת קפיצה','בדיקה סטנדרטית בעמדת קיר, תיעוד.']],
+  extra:['Leg Press','Standing Calf Raise'],mistakes:['נחיתה על ברכיים ישרות','ברכיים פנימה','קפיצה בעייפות'],
+  safety:'התחל עם נפח נמוך. נחיתה תמיד רכה על כל כף הרגל.',q:'vertical jump technique tutorial',ach:'🏅 טכניקת קפיצה'},
+ {id:'balance',cat:'ath',he:'שיווי משקל',en:'Balance',diff:1,pre:[],
+  desc:'יציבות על רגל אחת ועל משטחים לא יציבים.',
+  steps:[['עמידה על רגל','3×30 שניות לכל צד.'],['עיניים עצומות','3×15 שניות.'],['עמידה על כרית','3×20 שניות.'],['Single-leg RDL','3×6 לכל צד.']],
+  extra:['Single-leg Calf Raise'],mistakes:['מביט למטה','נעילת ברך','לא מחממים קרסול'],
+  safety:'תרגל ליד קיר/משען.',q:'balance exercises single leg progression',ach:'🏅 שיווי משקל'},
+ {id:'coord',cat:'ath',he:'קואורדינציה',en:'Coordination',diff:1,pre:[],
+  desc:'שיפור תיאום בין ידיים ורגליים וקצב.',
+  steps:[['קפיצות חבל','3×1 דקה.'],['סולם זריזות','3 תבניות בסיסיות.'],['קפיצת חבל מתחלפת','3×1 דקה.'],['Cross-over','3×30 שניות.']],
+  extra:['Jump Rope'],mistakes:['מהירות לפני דיוק','מבט למטה','חוסר מנוחה'],
+  safety:'הבא נעליים עם בולמי זעזועים.',q:'coordination drills athletes',ach:'🏅 קואורדינציה'},
+ {id:'agility',cat:'ath',he:'זריזות',en:'Agility',diff:2,pre:[],
+  desc:'שינוי כיוון מהיר ושליטה בעמידה.',
+  steps:[['צעדי צד','3×15 מטר.'],['T-Drill','3 חזרות, מנוחה 90 שניות.'],['Cone Drill','3×4 קונוסים.'],['Shuttle 5-10-5','3 ריצות.']],
+  extra:['Lunges'],mistakes:['עצירה ישרה','מרכז כובד גבוה','קרסול לא יציב'],
+  safety:'משטח לא חלק.',q:'agility drills cones',ach:'🏅 זריזות'},
+ {id:'sprint',cat:'ath',he:'טכניקת ספרינט',en:'Sprint technique',diff:3,pre:[],
+  desc:'מנגנון ריצה מהירה: זווית גוף, נחיתה על כף הרגל, תנועת זרועות.',
+  steps:[['A-Skip','3×20 מטר.'],['B-Skip','3×20 מטר.'],['Acceleration 10-20 מ׳','4×15 מטר, מנוחה מלאה.'],['Fly 20 מ׳','3 ריצות.'],['ספרינט 40 מ׳','3 ריצות, מדידת זמן.']],
+  extra:['Leg Curl','Hip Thrust'],mistakes:['נחיתה על העקב','זרועות תקועות','חימום חסר'],
+  safety:'חימום דינמי מלא לפני ספרינט.',q:'sprint technique drills',ach:'🏅 ספרינט'},
+ {id:'landing',cat:'ath',he:'מכניקת נחיתה',en:'Landing mechanics',diff:2,pre:['jump'],
+  desc:'ספיגת כוח נכונה בנחיתה לצמצום סיכון פציעה.',
+  steps:[['נחיתה מהמקום','קפיצה קטנה, נחיתה רכה על 2 רגליים.'],['נחיתה על רגל אחת','3×5.'],['קפיצה לעומק נמוך','מגובה 20-30 ס״מ.'],['נחיתה מסתובבת','3×4 כל כיוון.']],
+  extra:['Squat','Box Jump'],mistakes:['ברכיים פנימה','נחיתה על קצות האצבעות','גב מעוגל'],
+  safety:'התקדם לאט ושמור על ברכיים בקו האצבעות.',q:'landing mechanics drills',ach:'🏅 נחיתה'},
+ {id:'mobility_ath',cat:'ath',he:'מוביליות אתלטית',en:'Mobility',diff:1,pre:[],
+  desc:'טווחי תנועה לפעילות ספורט: ירכיים, כתפיים, קרסוליים.',
+  steps:[['שגרת בוקר 5 דקות','סיבובי ירך, כתף וגב עליון.'],['Deep Squat Hold','3×30 שניות.'],['90/90 Hips','3×30 שניות לצד.'],['Thoracic Rotations','3×8.']],
+  extra:['Hip Flexor Stretch','Shoulder Dislocates'],mistakes:['מתיחה קרה','כאב חד','קפיצות'],
+  safety:'מתיחה צריכה להרגיש כמתיחה, לא כאב.',q:'daily mobility routine',ach:'🏅 מוביליות'},
+ {id:'explosive',cat:'ath',he:'תנועה נפיצה',en:'Explosive movement',diff:3,pre:['jump'],
+  desc:'פיתוח כוח מהיר: פליומטריקה, Medicine Ball, קפיצות.',
+  steps:[['Jump Squat','3×5.'],['Med Ball Throw','3×5.'],['Box Jump','3×3.'],['Broad Jump','3×3 קפיצות.']],
+  extra:['Squat','Push-up'],mistakes:['עייפות','אין חימום','אין שליטה בנחיתה'],
+  safety:'נפח נמוך עם מנוחה ארוכה (2-3 דקות).',q:'explosive power training basics',ach:'🏅 כוח נפיץ'},
+ /* ---- flexibility ---- */
+ {id:'shouldermob',cat:'flex',he:'מוביליות כתפיים',en:'Shoulder mobility',diff:2,pre:[],
+  desc:'טווח תנועה בכתפיים לשליטה במשיכות, לחיצות ותנוחות מעל הראש.',
+  steps:[['Wall Slides','3×10.'],['Shoulder Dislocates','3×10 עם גומייה רחבה.'],['Thread the Needle','3×8 לצד.'],['תנוחת Overhead','החזקה 30 שניות עם גב ישר.']],
+  extra:['Band Pull-apart','Face Pull'],mistakes:['קשת בגב','כאב חד','מהירות'],
+  safety:'עצור בכאב חד בכתף.',q:'shoulder mobility routine',ach:'🏅 כתפיים'},
+ {id:'hipmob',cat:'flex',he:'מוביליות ירכיים',en:'Hip mobility',diff:2,pre:[],
+  desc:'פתיחת טווחי ירכיים לסקוואט, ריצה וגמישות.',
+  steps:[['Deep Squat Hold','3×30 שניות.'],['90/90','3×30 שניות לצד.'],['Hip Flexor Stretch','3×30 שניות.'],['Cossack Squat','3×6 לצד.']],
+  extra:['Hip Flexor Stretch','Glute Bridge'],mistakes:['עיגול גב תחתון','מתיחה בכאב','אין חימום'],
+  safety:'התקדם לאט.',q:'hip mobility routine',ach:'🏅 ירכיים'},
+ {id:'hamflex',cat:'flex',he:'גמישות המסטרינג',en:'Hamstring flexibility',diff:1,pre:[],
+  desc:'שיפור מתיחה של שרירי הירך האחוריים.',
+  steps:[['שכיבה עם רצועה','3×30 שניות לצד.'],['מתיחה בישיבה','3×30 שניות.'],['Standing Pike','3×30 שניות.'],['Pike Compression','3×5.']],
+  extra:['Romanian Deadlift'],mistakes:['עיגול גב','מתיחה בכוח','ברך נעולה'],
+  safety:'למתוח בהדרגה, לא בקפיצות.',q:'hamstring flexibility routine',ach:'🏅 המסטרינג'},
+ {id:'anklemob',cat:'flex',he:'מוביליות קרסול',en:'Ankle mobility',diff:1,pre:[],
+  desc:'כיפוף גב כף הרגל לסקוואט עמוק וריצה בטוחה.',
+  steps:[['Knee-to-Wall','3×10 לצד.'],['Calf Stretch','3×30 שניות.'],['Banded Ankle Mobilization','3×10.'],['Deep Squat','3×30 שניות.']],
+  extra:['Standing Calf Raise'],mistakes:['עקב מרים','ברך פנימה','מתיחה כואבת'],
+  safety:'התקדם לאט.',q:'ankle mobility exercises',ach:'🏅 קרסול'},
+ {id:'pancake',cat:'flex',he:'פנקייק',en:'Pancake progression',diff:3,pre:['hipmob','hamflex'],
+  desc:'פיסוק רגליים רחב בישיבה עם כיפוף קדימה.',
+  steps:[['ישיבה פסוקה','3×30 שניות.'],['Pancake עם משענת','3×30 שניות.'],['Pancake עם הרצפה','3×30 שניות.'],['Pancake עמוק','3×30 שניות.']],
+  extra:['Adductor Stretch','Hip Hinge'],mistakes:['עיגול גב','כאב בברך','התקדמות מהירה'],
+  safety:'תמיד בלי כאב חד, מנוחה בין סטים.',q:'pancake stretch progression',ach:'🏅 פנקייק'},
+ {id:'splits',cat:'flex',he:'ספליט (התקדמות מבוקרת)',en:'Controlled splits',diff:4,pre:['hipmob','hamflex','anklemob'],
+  desc:'ספליט קדמי וצדדי עם התקדמות הדרגתית ובקרה.',
+  steps:[['Low Lunge','3×30 שניות.'],['Half Splits','3×30 שניות.'],['ספליט עם תמיכה','בלוקים/ידיים. 3×30 שניות.'],['ספליט מלא','בקרה ושליטה, 3×20-30 שניות.']],
+  extra:['Hip Flexor Stretch','Hamstring Stretch'],mistakes:['כאב','קפיצה לתוך ספליט','ירכיים לא ישרות'],
+  safety:'לא לדחוף לקצה הטווח, התקדם בסנטימטרים.',q:'splits progression flexibility',ach:'🏆 ספליט'},
+];
+const SKILL_BY_ID = {}; SKILLS.forEach(function(s){ SKILL_BY_ID[s.id]=s; });
+/* ===== MUSCLES DATA ===== */
+const MUSCLES = [
+ {id:'chest',he:'חזה',en:'Chest (Pectoralis major)',grp:'upper',view:'f',shapes:[[82,92,17,15]],cats:['chest'],kw:/chest|pec|bench|fly|flys|dip|push-?up|press(?!.*shoulder)/i,sub:false,pattern:'press',
+  where:'בחזית בית החזה, מעצם החזה עד עצם הזרוע.',func:'קירוב הזרוע לגוף, דחיפה קדימה וסיבוב פנימי של הכתף.',
+  gym:['Chest Press Machine','Flat Dumbbell Press','Cable Fly','Pec Deck'],home:['שכיבות סמיכה','שכיבות סמיכה עם רגליים מוגבהות','גומיית התנגדות לחיצה'],cali:['Push-up','Archer Push-up','Dips'],
+  sec:['Dips','Overhead Press (כתף)'],equip:['ספסל','משקולות יד','מכונת לחיצה','גומיות'],
+  tech:[['Chest Press Machine','כתפיים אחורה ולמטה, שכמות צמודות לגב, לחיצה בלי נעילת מרפקים.'],['Cable Fly','מרפקים מעט כפופים, קשת רחבה ולא "לחיצה", כיווץ בחזה בסוף.'],['Push-up','גוף ישר, מרפקים בזווית 45° מהגוף.']],
+  mistakes:['מרפקים פתוחים ל-90°','קשת גב יתר','חצי טווח','כתפיים קדימה'],alt:[['Bench Press','Chest Press Machine'],['Cable Fly','Pec Deck'],['Dips','Push-up מוגבה']],rel:['upperchest','lowerchest','fdelt','triceps']},
+ {id:'upperchest',he:'חזה עליון',en:'Upper Chest (Clavicular head)',grp:'upper',view:'f',shapes:[[82,82,15,7]],cats:['chest'],kw:/incline/i,sub:true,pattern:'press',
+  where:'החלק העליון של החזה, ליד עצם הבריח.',func:'דחיפה כלפי מעלה וקדימה, כיפוף כתף.',
+  gym:['Incline Dumbbell Press','Incline Machine Press','Low-to-High Cable Fly','Smith Incline Press'],home:['שכיבות סמיכה עם רגליים מוגבהות','Pike Push-up'],cali:['Decline Push-up (רגליים מוגבהות)','Pike Push-up'],
+  sec:['Overhead Press','Front Raise'],equip:['ספסל מוטה','משקולות יד','כבלים'],
+  tech:[['Incline Press','זווית ספסל 30°, כתפיים לאחור, ירידה מבוקרת.'],['Low-to-High Cable Fly','מתחילים מנמוך ומקשתים למעלה, כיווץ קל בסוף.']],
+  mistakes:['ספסל גבוה מדי (הופך לכתף)','תנופה','כתפיים קדימה'],alt:[['Incline Barbell','Incline Dumbbell'],['Incline Press','Decline Push-up']],rel:['chest','fdelt','triceps']},
+ {id:'lowerchest',he:'חזה תחתון',en:'Lower Chest (Sternal head)',grp:'upper',view:'f',shapes:[[82,106,16,8]],cats:['chest'],kw:/decline|dip|high to low/i,sub:true,pattern:'press',
+  where:'החלק התחתון של החזה, מעל הצלעות.',func:'דחיפה כלפי מטה וקדימה, קירוב הזרוע לגוף.',
+  gym:['Dips','Decline Press','High-to-Low Cable Fly','Chest Press Machine (Decline)'],home:['Dips על כיסאות/מקבילים','שכיבות סמיכה רגילות'],cali:['Dips','Ring Push-up'],
+  sec:['Triceps Pushdown'],equip:['מקבילים','ספסל שיפוע שלילי','כבלים'],
+  tech:[['Dips','גוף נטוי קלות קדימה, ירידה בשליטה, מרפקים מעט קרובים.'],['High-to-Low Cable Fly','כבל גבוה, מקשתים כלפי מטה ופנים.']],
+  mistakes:['ירידה עמוקה מדי עם כאב','מרפקים רחבים','תנופת רגליים'],alt:[['Dips','Chest Press'],['Decline Press','Push-up']],rel:['chest','triceps']},
+ {id:'lats',he:'גב רחב (לאטס)',en:'Latissimus Dorsi',grp:'upper',view:'b',shapes:[[78,112,15,27,10]],cats:['back'],kw:/pulldown|pull-?up|chin|lat|row/i,sub:true,pattern:'pull',
+  where:'לאורך הצד והאחורי של הגב, מהאגן ועד לזרוע.',func:'משיכת הזרוע מטה ואחורה (אדוקציה/אקסטנציה כתף).',
+  gym:['Lat Pulldown','Seated Cable Row','Assisted Pull-up','Single-arm Cable Pulldown'],home:['חתירה עם גומייה','Pull-up (אם יש מוט)'],cali:['Pull-up','Chin-up','Inverted Row'],
+  sec:['Biceps Curl','Rear Delt Fly'],equip:['מוט מתח','מכונת Lat Pulldown','גומיות'],
+  tech:[['Lat Pulldown','חזה מורם, מרפקים מטה לכיוון המותניים, בלי להישען אחורה.'],['Pull-up','כתפיים מורחקות מהאוזניים, מושכים מרפקים לכיוון הצלעות.'],['Seated Cable Row','גב ישר, משיכה לבטן תחתונה, שכמות מתקרבות.']],
+  mistakes:['תנופה','שימוש בעיקר ביד','הטיית גב','משקל כבד מדי'],alt:[['Pull-up','Lat Pulldown'],['Lat Pulldown','Assisted Pull-up'],['Row','Inverted Row']],rel:['upperback','rdelt','biceps','traps']},
+ {id:'upperback',he:'גב עליון',en:'Upper Back (Rhomboids/Mid-traps)',grp:'upper',view:'b',shapes:[[100,92,13,13]],cats:['back'],kw:/row|face pull|rear|reverse|shrug|lat/i,sub:true,pattern:'pull',
+  where:'בין עצמות השכמה, בגב העליון והאמצעי.',func:'קירוב שכמות, ייצוב כתפיים ויציבה.',
+  gym:['Seated Cable Row','Chest-supported Row','Face Pull','Reverse Pec Deck'],home:['חתירה עם גומייה','Band Pull-apart'],cali:['Inverted Row','Scapular Pull-up'],
+  sec:['Rear Delt Fly','Shrugs'],equip:['כבלים','גומיות','TRX/טבעות'],
+  tech:[['Face Pull','משיכה לגובה העיניים, מרפקים גבוהים, סיבוב חיצוני בסוף.'],['Chest-supported Row','חזה צמוד לספסל, מכווצים שכמות בסוף.']],
+  mistakes:['שכמות שוקעות','משיכה עם הזרועות בלבד','תנופה'],alt:[['Face Pull','Band Pull-apart'],['Row','Inverted Row']],rel:['lats','traps','rdelt']},
+ {id:'traps',he:'טרפז',en:'Trapezius',grp:'upper',view:'b',shapes:[[100,68,22,13]],cats:['back'],kw:/shrug|trap|face pull|upright/i,sub:true,pattern:'pull',
+  where:'מבסיס הגולגולת, על הצוואר והכתפיים ועד אמצע הגב.',func:'הרמת כתפיים, קירוב ויישור שכמות.',
+  gym:['Dumbbell Shrugs','Barbell Shrugs','Face Pull','Farmer Walk'],home:['Shrugs עם משקולות/בקבוקים','Band Pull-apart'],cali:['Scapular Pull-up','Inverted Row'],
+  sec:['Upright Row (עדין)'],equip:['משקולות','מוט','גומיות'],
+  tech:[['Shrugs','מרימים כתפיים ישר למעלה, בלי סיבוב, עצירה בקצה.'],['Farmer Walk','צעד ארוך, כתפיים למטה, גב ישר.']],
+  mistakes:['סיבוב כתפיים','צוואר מקדים','משקל כבד מדי'],alt:[['Shrugs','Farmer Walk'],['Barbell Shrugs','Dumbbell Shrugs']],rel:['upperback','sdelt']},
+ {id:'fdelt',he:'כתף קדמית',en:'Front Deltoid',grp:'upper',view:'f',shapes:[[60,78,8,11]],cats:['shoulders'],kw:/press|front raise|overhead|arnold/i,sub:true,pattern:'raise',
+  where:'בחזית הכתף.',func:'הרמת הזרוע קדימה וסיבוב פנימי.',
+  gym:['Shoulder Press Machine','Dumbbell Shoulder Press','Front Raise','Arnold Press'],home:['Pike Push-up','Overhead Press עם משקולות/בקבוקים'],cali:['Pike Push-up','Handstand Push-up (מתקדם)'],
+  sec:['Incline Press','Push-up'],equip:['משקולות','מכונת כתפיים','גומיות'],
+  tech:[['Shoulder Press','צלעות סגורות, ידיים מעל הכתף ולא מאחורי הראש.'],['Front Raise','הרמה עד גובה כתף, בלי תנופה.']],
+  mistakes:['קשת בגב','לחיצה מאחורי הראש','תנופה'],alt:[['Barbell Press','Dumbbell Press'],['Front Raise','Cable Front Raise']],rel:['sdelt','rdelt','chest','triceps']},
+ {id:'sdelt',he:'כתף צדדית',en:'Side Deltoid',grp:'upper',view:'f',shapes:[[47,82,6,12]],cats:['shoulders'],kw:/lateral|side raise|upright|cable raise/i,sub:true,pattern:'raise',
+  where:'בצד הכתף, נותן את הרוחב.',func:'הרמת הזרוע הצידה (אבדוקציה).',
+  gym:['Dumbbell Lateral Raise','Cable Lateral Raise','Machine Lateral Raise','Upright Row (קל)'],home:['Lateral Raise עם בקבוקים/גומיות'],cali:['Band Lateral Raise'],
+  sec:['Overhead Press'],equip:['משקולות קלות','כבלים','גומיות'],
+  tech:[['Lateral Raise','כף היד מעט למטה, מרפק כפוף קלות, עד גובה כתף.'],['Cable Lateral Raise','מתחילים עם יד מול הגוף ומרימים הצידה.']],
+  mistakes:['משקל כבד ותנופה','הרמה מעל הכתף','כתף עולה לאוזן'],alt:[['Dumbbell Lateral Raise','Cable Lateral Raise'],['Lateral Raise','Band Lateral Raise']],rel:['fdelt','rdelt','traps']},
+ {id:'rdelt',he:'כתף אחורית',en:'Rear Deltoid',grp:'upper',view:'b',shapes:[[58,80,8,10]],cats:['shoulders','back'],kw:/rear|reverse fly|face pull|pec deck reverse/i,sub:true,pattern:'pull',
+  where:'בחלק האחורי של הכתף.',func:'משיכת הזרוע אחורה והרחקה אופקית.',
+  gym:['Reverse Pec Deck','Rear Delt Fly (דמבלים)','Face Pull','Cable Rear Delt Fly'],home:['Band Pull-apart','Reverse Fly עם בקבוקים'],cali:['Inverted Row רחב','Scapular Retraction'],
+  sec:['Row'],equip:['משקולות קלות','כבלים','גומיות'],
+  tech:[['Reverse Pec Deck','חזה צמוד, מרפקים מעט כפופים, פתיחה לצדדים.'],['Face Pull','משיכה לעיניים, סיבוב חיצוני בסוף.']],
+  mistakes:['שימוש בגב במקום בכתף','משקל כבד','צוואר מתוח'],alt:[['Reverse Pec Deck','Band Pull-apart'],['Rear Fly','Face Pull']],rel:['upperback','sdelt','traps']},
+ {id:'biceps',he:'יד קדמית',en:'Biceps',grp:'upper',view:'f',shapes:[[45,121,8,18]],cats:['biceps'],kw:/curl|chin|pull-?up/i,sub:false,pattern:'curl',
+  where:'בחזית הזרוע העליונה.',func:'כיפוף המרפק וסיבוב כף היד כלפי מעלה.',
+  gym:['Biceps Curl','Cable Curl','Preacher Curl','Incline Dumbbell Curl'],home:['Curl עם גומייה','Curl עם בקבוקים'],cali:['Chin-up','Inverted Row הפוך'],
+  sec:['Hammer Curl'],equip:['משקולות','מוט EZ','כבלים'],
+  tech:[['Biceps Curl','מרפקים צמודים לגוף, בלי תנופה, ירידה איטית.'],['Incline Dumbbell Curl','מתיחה מלאה בתחתית.']],
+  mistakes:['תנופה','מרפקים קדימה','חצי טווח'],alt:[['Barbell Curl','Dumbbell Curl'],['Preacher Curl','Incline Curl']],rel:['brachialis','forearms','lats']},
+ {id:'triceps',he:'יד אחורית',en:'Triceps',grp:'upper',view:'b',shapes:[[45,121,8,18]],cats:['triceps'],kw:/tricep|pushdown|dip|extension|skull|close-?grip/i,sub:false,pattern:'press',
+  where:'בחלק האחורי של הזרוע העליונה.',func:'יישור המרפק, דחיפה.',
+  gym:['Triceps Pushdown','Overhead Triceps Extension','Skull Crusher','Dips'],home:['Diamond Push-up','Bench Dips','Triceps Extension עם גומייה'],cali:['Dips','Diamond Push-up','Bodyweight Triceps Extension'],
+  sec:['Push-up','Chest Press'],equip:['כבלים','מוט EZ','משקולות','גומיות'],
+  tech:[['Triceps Pushdown','מרפקים צמודים, יישור מלא, שחרור איטי.'],['Overhead Extension','מרפקים קרובים לאוזניים, מתיחה בתחתית.']],
+  mistakes:['מרפקים זזים','תנופת גוף','משקל כבד מדי'],alt:[['Pushdown','Overhead Extension'],['Skull Crusher','Close-grip Push-up']],rel:['chest','fdelt','forearms']},
+ {id:'brachialis',he:'ברכיאליס',en:'Brachialis',grp:'upper',view:'f',shapes:[[38,132,4,10]],cats:['biceps'],kw:/hammer|reverse curl|neutral/i,sub:true,pattern:'curl',
+  where:'מתחת ליד הקדמית, בצד החיצוני של הזרוע.',func:'כיפוף המרפק בכל תנוחת כף יד, "מעלה" את עובי היד.',
+  gym:['Hammer Curl','Reverse Curl','Cable Rope Hammer Curl','Zottman Curl'],home:['Hammer Curl עם בקבוקים','Reverse Curl עם גומייה'],cali:['Neutral-grip Chin-up'],
+  sec:['Biceps Curl'],equip:['משקולות','חבל כבל','מוט EZ'],
+  tech:[['Hammer Curl','כף יד ניטרלית (אגודלים למעלה), מרפקים צמודים.'],['Reverse Curl','כף יד כלפי מטה, שליטה ואחיזה.']],
+  mistakes:['תנופה','משקל כבד','פרקי כף יד כפופים'],alt:[['Hammer Curl','Reverse Curl'],['Cable Hammer','Dumbbell Hammer']],rel:['biceps','forearms']},
+ {id:'forearms',he:'אמות',en:'Forearms',grp:'upper',view:'f',shapes:[[37,160,7,21]],cats:['forearms'],kw:/wrist|forearm|grip|farmer|hang|reverse curl/i,sub:false,pattern:'curl',
+  where:'בין המרפק לפרק כף היד.',func:'אחיזה, כיפוף ויישור פרק כף היד.',
+  gym:['Wrist Curl','Reverse Wrist Curl','Farmer Walk','Dead Hang'],home:['Dead Hang','כדור לחיצה','Towel Hang'],cali:['Dead Hang','Towel Pull-up'],
+  sec:['Hammer Curl'],equip:['מוט','משקולות','מגבת'],
+  tech:[['Wrist Curl','אמות על הירכיים, תנועה מלאה רק בפרק היד.'],['Dead Hang','כתפיים מורחקות, אחיזה חזקה, נשימה רגילה.']],
+  mistakes:['משקל כבד','תנועה מהירה','אי חימום פרקי כף יד'],alt:[['Wrist Curl','Dead Hang'],['Farmer Walk','Towel Hang']],rel:['wflex','wext','biceps']},
+ {id:'wflex',he:'מכופפי שורש כף היד',en:'Wrist Flexors',grp:'upper',view:'f',shapes:[[36,176,5,11]],cats:['forearms'],kw:/wrist curl|grip|hang|farmer/i,sub:true,pattern:'curl',
+  where:'בחלק הפנימי (כף היד) של האמה.',func:'כיפוף פרק כף היד כלפי מעלה לכיוון האמה והחזקת אחיזה.',
+  gym:['Barbell Wrist Curl','Dumbbell Wrist Curl','Farmer Walk','Plate Pinch'],home:['Towel Wring','Hand Gripper','Dead Hang'],cali:['Dead Hang'],
+  sec:['Biceps Curl'],equip:['משקולת קלה','מגבת','גריפר'],
+  tech:[['Wrist Curl','משקל קל, טווח מלא, עצירה בעליה.'],['Dead Hang','זמן הדרגתי, בלי כאב באצבעות.']],
+  mistakes:['משקל כבד','תנועת מרפק','כאב בפרק'],alt:[['Wrist Curl','Dead Hang']],rel:['forearms','wext']},
+ {id:'wext',he:'מיישרי שורש כף היד',en:'Wrist Extensors',grp:'upper',view:'b',shapes:[[36,160,6,18]],cats:['forearms'],kw:/reverse wrist|reverse curl|extensor/i,sub:true,pattern:'curl',
+  where:'בגב האמה (צד גב כף היד).',func:'יישור פרק כף היד כלפי מעלה, איזון האחיזה.',
+  gym:['Reverse Wrist Curl','Reverse Curl','Zottman Curl'],home:['Reverse Wrist Curl עם בקבוק','Band Wrist Extension'],cali:['Pronated Dead Hang'],
+  sec:['Hammer Curl'],equip:['משקולת קלה','גומייה'],
+  tech:[['Reverse Wrist Curl','אמות על הירכיים, גב כף היד כלפי מעלה, תנועה איטית.'],['Band Wrist Extension','גומייה קלה, חזרות גבוהות.']],
+  mistakes:['משקל כבד','תנועה מהירה','כאב מרפק'],alt:[['Reverse Wrist Curl','Band Wrist Extension']],rel:['forearms','wflex']},
+ {id:'abs',he:'בטן',en:'Abs (Rectus Abdominis)',grp:'upper',view:'f',shapes:[[100,145,9,30]],cats:['abs'],kw:/crunch|plank|leg raise|knee raise|ab |sit-?up|hollow|dead bug/i,sub:false,pattern:'crunch',
+  where:'בחזית הבטן, מעצם החזה לאגן.',func:'כיפוף עמוד השדרה וייצוב הליבה.',
+  gym:['Cable Crunch','Ab Wheel','Reverse Crunch','Hanging Knee Raise'],home:['Plank','Dead Bug','Crunch','Leg Raise'],cali:['Hanging Leg Raise','Hollow Body Hold','L-Sit'],
+  sec:['Plank','Side Plank'],equip:['מזרן','כבל','גלגל בטן','מוט מתח'],
+  tech:[['Cable Crunch','כיפוף עמוד השדרה, לא כיפוף ירך. נשיפה בכיווץ.'],['Plank','גוף ישר, כיווץ בטן וישבן, נשימה שוטפת.']],
+  mistakes:['משיכת צוואר','תנופה','גב תחתון בקשת'],alt:[['Cable Crunch','Reverse Crunch'],['Plank','Dead Bug']],rel:['obliques','hipflex','lowerback']},
+ {id:'obliques',he:'אלכסוניים',en:'Obliques',grp:'upper',view:'f',shapes:[[76,148,8,23,-8]],cats:['abs'],kw:/oblique|side plank|russian|woodchop|pallof|twist|side bend/i,sub:true,pattern:'crunch',
+  where:'בצידי הבטן.',func:'סיבוב וכיפוף צד, יציבות הליבה.',
+  gym:['Cable Woodchop','Pallof Press','Side Bend','Hanging Oblique Knee Raise'],home:['Side Plank','Russian Twist','Bicycle Crunch'],cali:['Side Plank','Dragon Flag Negatives (מתקדם)'],
+  sec:['Plank'],equip:['כבלים','משקולת קלה','מזרן'],
+  tech:[['Side Plank','כתף מעל המרפק, אגן גבוה, קו ישר.'],['Pallof Press','עמידה יציבה, מונע סיבוב הגוף.']],
+  mistakes:['סיבוב במהירות','אגן שוקע','משקל כבד'],alt:[['Woodchop','Pallof Press'],['Russian Twist','Side Plank']],rel:['abs','lowerback']},
+ {id:'lowerback',he:'גב תחתון',en:'Lower Back (Erector Spinae)',grp:'upper',view:'b',shapes:[[91,152,6,17],[109,152,6,17]],cats:['back'],kw:/back extension|hyperextension|deadlift|good morning|superman|bird dog/i,sub:true,pattern:'pull',
+  where:'לאורך עמוד השדרה התחתון.',func:'יישור הגב, ייצוב עמוד השדרה.',
+  gym:['Back Extension','Romanian Deadlift','Good Morning (קל)','Cable Pull-through'],home:['Superman','Bird Dog','Glute Bridge'],cali:['Superman Hold','Bird Dog'],
+  sec:['Glute Bridge','Plank'],equip:['ספסל גב','מזרן','משקולות'],
+  tech:[['Back Extension','עולים עד קו ישר ולא מעבר, בלי קשת.'],['Bird Dog','אגן יציב, יד ורגל נגדיות לאט.']],
+  mistakes:['קשת יתר','תנופה','משקל כבד'],alt:[['Back Extension','Superman'],['RDL','Cable Pull-through']],rel:['glutes','abs','hamstrings']},
+ /* ---- lower ---- */
+ {id:'quads',he:'ארבע ראשי',en:'Quadriceps',grp:'lower',view:'f',shapes:[[78,240,15,38]],cats:['quads'],kw:/squat|leg press|leg extension|lunge|split squat|step up/i,sub:true,pattern:'squat',
+  where:'בחזית הירך.',func:'יישור הברך וכיפוף הירך.',
+  gym:['Leg Press','Leg Extension','Squat','Hack Squat'],home:['Bodyweight Squat','Lunges','Bulgarian Split Squat'],cali:['Pistol Squat Progression','Jump Squat'],
+  sec:['Calf Raise','Hip Thrust'],equip:['מכונת Leg Press','מוט','משקולות'],
+  tech:[['Leg Press','כפות רגליים ברוחב כתפיים, ירידה עד 90° ללא עיגול אגן.'],['Leg Extension','תנועה מבוקרת, בלי נעילת ברך אגרסיבית.']],
+  mistakes:['ברכיים פנימה','אגן מעוגל','עקבים מורמים'],alt:[['Squat','Leg Press'],['Lunge','Split Squat']],rel:['glutes','hamstrings','hipflex','calves']},
+ {id:'hamstrings',he:'המסטרינג',en:'Hamstrings',grp:'lower',view:'b',shapes:[[80,252,13,36]],cats:['quads'],kw:/leg curl|hamstring|rdl|romanian|nordic|good morning|deadlift/i,sub:true,pattern:'squat',
+  where:'בחלק האחורי של הירך.',func:'כיפוף הברך והארכת הירך.',
+  gym:['Leg Curl','Romanian Deadlift','Seated Leg Curl','Glute-Ham Raise'],home:['Glute Bridge','Single-leg RDL','Nordic Curl (מתקדם)'],cali:['Nordic Curl','Single-leg RDL'],
+  sec:['Hip Thrust'],equip:['מכונת Leg Curl','משקולות','מוט'],
+  tech:[['Leg Curl','אגן צמוד, כיפוף מלא, ירידה איטית.'],['Romanian Deadlift','גב ישר, אגן אחורה, מתיחה בהמסטרינג.']],
+  mistakes:['עיגול גב','תנופה','ברכיים נעולות'],alt:[['RDL','Leg Curl'],['Nordic','Glute Bridge']],rel:['glutes','lowerback','calves','quads']},
+ {id:'glutes',he:'ישבן',en:'Glutes',grp:'lower',view:'b',shapes:[[86,198,14,14]],cats:['quads'],kw:/glute|hip thrust|bridge|squat|lunge|deadlift|abduct|step up/i,sub:true,pattern:'squat',
+  where:'באזור הישבן.',func:'הארכת ירך, סיבוב חיצוני ויציבות האגן.',
+  gym:['Hip Thrust','Glute Bridge Machine','Cable Kickback','Hip Abduction Machine'],home:['Glute Bridge','Single-leg Glute Bridge','Step-up'],cali:['Bulgarian Split Squat','Single-leg Glute Bridge'],
+  sec:['Squat','RDL'],equip:['מוט','גומיות','מכונת הובלה'],
+  tech:[['Hip Thrust','סנטר מעט למטה, אגן ישר, כיווץ ישבן למעלה.'],['Glute Bridge','כפות רגליים קרובות, דחיפה דרך העקבים.']],
+  mistakes:['קשת בגב','דחיפה מקדימה','ברכיים פנימה'],alt:[['Hip Thrust','Glute Bridge'],['Kickback','Donkey Kick']],rel:['hamstrings','quads','lowerback','hipflex']},
+ {id:'calves',he:'תאומים',en:'Calves',grp:'lower',view:'b',shapes:[[78,340,10,28]],cats:['calves'],kw:/calf|jump rope|tibialis/i,sub:false,pattern:'calf',
+  where:'בחלק האחורי של השוק.',func:'כיפוף כף הרגל כלפי מטה (Plantarflexion).',
+  gym:['Standing Calf Raise','Seated Calf Raise','Calf Press','Donkey Calf Raise'],home:['Single-leg Calf Raise','Jump Rope'],cali:['Calf Raise על מדרגה'],
+  sec:['Jump rope'],equip:['מדרגה','מכונה','משקולות'],
+  tech:[['Standing Calf Raise','טווח מלא, עצירה בעליה, ירידה איטית.'],['Seated Calf Raise','ברך כפופה מדגישה את הסולאוס.']],
+  mistakes:['חצי טווח','תנופה','עקבים לא יורדים'],alt:[['Standing','Seated Calf Raise'],['Machine','Single-leg Raise']],rel:['hamstrings','quads']},
+ {id:'hipflex',he:'מכופפי ירך',en:'Hip Flexors',grp:'lower',view:'f',shapes:[[86,185,7,9]],cats:['abs'],kw:/hip flexor|knee raise|leg raise|lunge|march/i,sub:true,pattern:'crunch',
+  where:'בחזית האגן והירך העליונה.',func:'הרמת הירך כלפי מעלה (כיפוף ירך).',
+  gym:['Hanging Knee Raise','Cable Hip Flexion','Leg Raise'],home:['Lying Leg Raise','Mountain Climbers','High Knees'],cali:['Hanging Knee Raise','L-Sit Tuck'],
+  sec:['Lunge Stretch'],equip:['מוט מתח','כבלים','מזרן'],
+  tech:[['Hanging Knee Raise','הטיית אגן, בלי תנופה.'],['Hip Flexor Stretch','ברך על הרצפה, אגן קדימה, גב ישר.']],
+  mistakes:['קשת גב','תנופה','מתיחה בכאב'],alt:[['Hanging Knee Raise','Lying Leg Raise']],rel:['abs','quads','glutes']},
+ {id:'adductors',he:'מקרבי ירך',en:'Adductors',grp:'lower',view:'f',shapes:[[93,222,7,20]],cats:['quads'],kw:/adduct|cossack|sumo|side lunge|copenhagen/i,sub:true,pattern:'squat',
+  where:'בצד הפנימי של הירך.',func:'קירוב הרגל לקו האמצע ויציבות האגן.',
+  gym:['Hip Adduction Machine','Cable Adduction','Sumo Squat'],home:['Side Lunge','Cossack Squat','Sumo Squat'],cali:['Cossack Squat','Copenhagen Plank'],
+  sec:['Squat'],equip:['מכונת אדוקציה','כבל','גומייה'],
+  tech:[['Cossack Squat','ירידה לצד אחד, רגל שנייה ישרה, עקב על הרצפה.'],['Hip Adduction Machine','משקל קל, שליטה.']],
+  mistakes:['משקל כבד','תנועה מהירה','כאב במפשעה'],alt:[['Machine','Cossack Squat'],['Sumo Squat','Side Lunge']],rel:['quads','glutes','hipflex']},
+];
+const MUSCLE_BY_ID = {}; MUSCLES.forEach(function(m){ MUSCLE_BY_ID[m.id]=m; });
+/* ===== EDUCATIONAL CONTENT ===== */
+const FATLOSS_SECTIONS = [
+ {t:'🔋 איך הגוף משתמש באנרגיה שמורה',b:'הגוף משתמש באנרגיה מפחמימות ומשומן כל הזמן, גם במנוחה. בפעילות קלה עד בינונית (הליכה, אופניים קלים) חלק גדול מהאנרגיה מגיע משומן, ובפעילות עצימה יותר שיעור הפחמימות עולה. מה שחשוב לטווח ארוך הוא סך האנרגיה על פני שבועות וחודשים ולא "אזור שורף שומן" אחד. הגוף לא מוריד שומן מאזור מסוים בגוף לפי התרגיל שמבצעים.'},
+ {t:'⚖️ ירידה בשומן מול בניית שריר',b:'ירידה בשומן וצמיחת שריר הם שני תהליכים נפרדים. שריר גדל כשהוא מקבל גירוי (אימון כוח), חלבון ומנוחה. שינוי בהרכב הגוף הוא תהליך איטי ולא תמיד נראה במשקל על המשקל. מדידות רחבות (תמונות, היקפים, ביצועים בחדר הכושר) נותנות תמונה טובה יותר ממשקל בלבד.'},
+ {t:'🏋️ אימון כוח ובריאות כללית',b:'אימון כוח מחזק שרירים, עצמות ופרקים, תומך בבריאות המטבולית ובמצב הרוח ועוזר לשמור על מסת שריר. אפשר להתחיל בכמות קטנה (2-3 אימונים בשבוע) ולהעלות בהדרגה.'},
+ {t:'🚶 הליכה ותנועה יומיומית',b:'תנועה יומיומית (הליכה, מדרגות, עמידה) מצטברת לכמות גדולה של פעילות. היעד הסביר של הליכה הוא תחושה נעימה ולא כואבת. אפשר להתחיל מתוספת קטנה לימי עבודה (הליכה של 10 דקות אחרי ארוחה).'},
+ {t:'❤️ חינוך לקרדיו',b:'קרדיו משפר את הסיבולת ואת בריאות הלב וכלי הדם. אפשר לבדוק עצימות בעזרת "מבחן הדיבור": בעצימות בינונית אפשר לדבר במשפטים קצרים, בעצימות נמוכה אפשר לשוחח בנוחות. אימון אינטרוולים הוא אפשרות נוספת, אך מתאים למי שכבר יש לו בסיס. התחל הדרגתי.'},
+ {t:'😴 התאוששות ושינה',b:'שינה מספקת (לרוב 7-9 שעות למבוגרים) משפרת התאוששות, תחושת רעב ושמירה על הרגלים. ימי מנוחה הם חלק מהתוכנית. חוסר שינה מתמשך עלול להקשות על התמדה.'},
+ {t:'💧 שתייה',b:'שתייה מספקת תומכת בביצועים ובריכוז. הצבע הבהיר של השתן הוא סימן נוח לשתייה סבירה. הצורך משתנה לפי מזג האוויר, פעילות וגוף.'},
+ {t:'🥗 תזונה מאוזנת',b:'צלחת מאוזנת כוללת חלבון, ירקות, פחמימות מלאות ושומנים בריאים. אין צורך להימנע מקבוצות מזון שלמות ללא סיבה רפואית. אם יש מצב רפואי או תחושה של קושי עם אוכל, מומלץ לפנות לדיאטן/ית או לרופא/ה.'},
+ {t:'🥩 חלבון והתאוששות שרירים',b:'חלבון מספק את אבני הבניין לשיקום שריר אחרי אימון. מקורות: בשר, דגים, ביצים, מוצרי חלב, קטניות, טופו. פיזור החלבון על פני היום מקל על התאוששות. כמויות מדויקות תלויות במשקל, בפעילות ובמצב בריאותי, ולכן נכון להתייעץ עם איש מקצוע.'},
+ {t:'🚫 מיתוסים נפוצים',b:'• "תרגילי בטן מוציאים שומן מהבטן". לא, אי אפשר לבחור מאיפה יורד שומן.<br>• "מי שמזיע הרבה שורף יותר שומן". הזעה היא ויסות חום ולא מדד לשריפת שומן.<br>• "פחמימות בערב משמינות". סך האנרגיה והרגלים חשובים יותר משעת היום.<br>• "דיאטה קיצונית היא הדרך המהירה". דיאטות קיצוניות קשות לקיום וגם עלולות להזיק.<br>• "נשים מתנפחות מאימוני כוח". שרירים גדלים לאט ובהדרגה.'},
+];
+const FATLOSS_WORKOUTS = [
+ {e:'🚶',n:'הליכה',d:'הכי נגישה. אפשר להתחיל מ-10-20 דקות ביום ולהאריך לפי תחושה. מתאימה כמעט לכולם.'},
+ {e:'🚴',n:'אופניים',d:'עומס נמוך על המפרקים. אפשר בקצב נוח או בשיפועים. התאם גובה אוכף.'},
+ {e:'🏃',n:'ריצה',d:'מתחילים בהדרגה עם משולב ריצה והליכה. נעליים מתאימות ומנוחה בין אימונים.'},
+ {e:'🏊',n:'שחייה',d:'עבודה על כל הגוף עם עומס נמוך על המפרקים. מתאים גם להתאוששות פעילה.'},
+ {e:'⚽',n:'ספורט',d:'כדורגל, כדורסל, טניס ועוד: תנועה מהנה שקל להתמיד בה.'},
+ {e:'🤸',n:'כושר כללי',d:'מעגלי תרגילים בקצב נוח (סקוואט, חתירה, שכיבות סמיכה, פלאנק) כדי לשפר סיבולת וכוח.'},
+];
+const HABITS = [
+ {k:'move',e:'🚶',t:'תנועה יומית (הליכה/פעילות)'},
+ {k:'strength',e:'🏋️',t:'אימון כוח/פעילות מתוכננת'},
+ {k:'water',e:'💧',t:'שתייה מספקת'},
+ {k:'sleep',e:'😴',t:'שינה טובה'},
+ {k:'protein',e:'🥩',t:'חלבון בכל ארוחה עיקרית'},
+ {k:'veg',e:'🥗',t:'ירקות/פרי'},
+];
+const HORMONE_SECTIONS = [
+ {t:'מהי טסטוסטרון',b:'טסטוסטרון הוא הורמון המיוצר בעיקר באשכים אצל גברים (ובכמות קטנה בשחלות ובבלוטת יותרת הכליה אצל נשים). הוא חלק ממערכת הורמונלית מורכבת.'},
+ {t:'תפקידו בגוף',b:'משפיע על מסת שריר, צפיפות עצם, מצב רוח, ייצור תאי דם והתפתחות מינית. רמתו משתנה במהלך היום ובמהלך החיים, ויש טווח נורמלי רחב בין אנשים.'},
+ {t:'איך הורמונים עובדים',b:'הורמונים הם שליחים כימיים בדם שמשפיעים על רקמות מסוימות. המערכת מווסתת את עצמה במנגנוני משוב ולכן שינוי קטן אחד לא "מכוון" אותה.'},
+ {t:'שינה',b:'שינה מספקת ורציפה היא חלק חשוב מבריאות הורמונלית ומהתאוששות. שינה לא מספקת לאורך זמן קשורה להשפעות על אנרגיה ומצב רוח.'},
+ {t:'תזונה מאוזנת',b:'אכילה מספקת ומגוונת היא תנאי בסיס. דיאטות קיצוניות ומחסור ממושך באנרגיה עלולים להשפיע לרעה על ההורמונים.'},
+ {t:'פעילות גופנית',b:'פעילות סדירה (כוח וקרדיו) תומכת בבריאות כללית ובתחושת אנרגיה. אין אימון, תרגיל או משקל "שמבטיח" שינוי ברמת הורמון מסוים.'},
+ {t:'התאוששות',b:'אימון יתר ללא התאוששות עלול להביא לעייפות, ירידה בביצועים והפרעות שינה. ימי מנוחה הם חלק מהתהליך.'},
+ {t:'ניהול סטרס',b:'סטרס כרוני משפיע על שינה, תיאבון ואנרגיה. נשימות איטיות, הליכה בטבע, שגרה, שיחה עם אדם קרוב או איש מקצוע יכולים לעזור.'},
+ {t:'מיתוסים נפוצים',b:'• "אוכל X מעלה טסטוסטרון באופן משמעותי". אין מזון שמבטיח זאת.<br>• "אימון Y מעלה טסטוסטרון בקבוע". שינויים זמניים אחרי אימון הם נורמליים ולא מבטיחים תוצאה.<br>• "תוספי בוסטר לטסטוסטרון עובדים". רובם חסרי הוכחה והם לא תחליף לטיפול רפואי.<br>• "גברים חזקים בהכרח עם הורמונים גבוהים". אין קשר ישיר ופשוט.'},
+ {t:'מה אפשר ומה אי אפשר להסיק מתסמינים',b:'עייפות, מצב רוח ירוד, ירידה בחשק או בביצועים יכולים לנבוע מהרבה סיבות: שינה, סטרס, תזונה, מחלות, תרופות, דיכאון ועוד. לא ניתן לדעת על רמת הורמון לפי תחושה בלבד, ובדיקת דם בהנחיית רופא היא הדרך להעריך.'},
+ {t:'מתי לפנות לאיש מקצוע',b:'פנה/י לרופא/ה אם יש תסמינים מתמשכים (עייפות קיצונית, שינוי חד במצב הרוח, ירידה בלתי מוסברת בחשק המיני, שינוי במבנה הגוף, ירידה בצפיפות עצם), אם יש חשש מפיגור בהתפתחות, או לפני נטילת כל תוסף/הורמון.'},
+];
+const HORMONE_TEEN = 'בגיל ההתבגרות הגוף עובר שינויים הורמונליים טבעיים: צמיחה, קול, שיער, מצב רוח. קצב ההתפתחות שונה בין אנשים ונורמלי שחברים מתפתחים בזמנים שונים. אם יש דאגה, הפנה/י אותה לרופא/ה ולא למידע באינטרנט.';
+const HORMONE_WARN = [
+ 'תוספי בוסטר וטסטוסטרון אינם קיצור דרך: ההוכחות להם חלשות, הם לא מפוקחים תמיד, והם עלולים להכיל חומרים לא מוצהרים.',
+ 'נטילת הורמונים (כולל סטרואידים אנבוליים) ללא פיקוח רפואי אינה בטוחה: היא עלולה לפגוע בלב, בכבד, במצב הרוח ובפוריות, ולהשבית את הייצור הטבעי של הגוף. אסור להשתמש בהם ללא רופא.',
+ 'אם יש חשש לחוסר הורמוני, רק רופא יכול לאבחן ולטפל.',
+];
+const VSHAPE_INTRO = [
+ ['לאטס','שרירי הגב הרחבים מרחיבים את הגב. מתח ומשיכות מטה הם הבסיס.'],
+ ['כתפיים','שלושת ראשי הכתף נותנים רוחב וגם יציבות. חשוב לאזן בין קדמי, צדדי ואחורי.'],
+ ['גב','גב עליון חזק משפר יציבה ומקל על הכתפיים.'],
+ ['חזה','כוח חזה חשוב לדחיפה ולאיזון מול הגב.'],
+ ['ליבה','בטן וגב תחתון יציבים מעבירים כוח בבטחה בין החלק העליון לתחתון.'],
+ ['יציבה','כתפיים לאחור, צוואר ניטרלי, אגן ניטרלי. כוח בגב ומוביליות חזה עוזרים.'],
+ ['כוח גוף עליון','התקדמות הדרגתית בכל תנועות המשיכה והדחיפה.'],
+ ['ביצועים אתלטיים','יציבות, מהירות וכוח הם מטרה רחבה יותר ממדידות גוף.'],
+];
+const VSHAPE_COLLECTIONS = [
+ {k:'back',t:'גב',pat:'pull',items:[['Pull-ups','כתפיים מורחקות מהאוזניים, מושכים מרפקים לצלעות.'],['Lat Pulldowns','חזה מורם, מרפקים למטה לכיוון המותניים, בלי להישען אחורה.'],['Rows','גב ישר, משיכה לבטן תחתונה, שכמות מתקרבות.'],['Assisted Pull-ups','התאם עזרה כך שמבצעים 6-10 חזרות נקיות.']]},
+ {k:'shoulders',t:'כתפיים',pat:'raise',items:[['Lateral Raises','משקל קל, מרפק כפוף קלות, עד גובה כתף.'],['Shoulder Press','צלעות סגורות, לחיצה מעל הכתף.'],['Rear Delt Fly','חזה צמוד, מרפקים מעט כפופים.'],['Face Pulls','משיכה לגובה העיניים, סיבוב חיצוני בסוף.']]},
+ {k:'chest',t:'חזה',pat:'press',items:[['Push-ups','גוף ישר, מרפקים 45°.'],['Chest Press','שכמות צמודות, ירידה בשליטה.'],['Incline Press','ספסל 30°, קשת טבעית.'],['Dips (כשמתאים)','רק אם הכתף בריאה ויש שליטה. אפשר להחליף ב-Push-up.']]},
+ {k:'core',t:'ליבה',pat:'crunch',items:[['Plank','גוף ישר, כיווץ בטן/ישבן.'],['Side Plank','כתף מעל המרפק, אגן גבוה.'],['Dead Bug','גב תחתון צמוד לרצפה, תנועה איטית.'],['Hanging Knee Raises','הטיית אגן והרמת ברכיים בלי תנופה.']]},
+];
+/* ===================== FITNESS GOALS ===================== */
+const FG = {goals:[], tests:[], ach:{}, skills:{}, habits:{}, visited:{}, loaded:false};
+let FG_TAB = 'overview', FG_FILTER = 'all', FG_SORT = 'progress', FG_PLAN_ID = null, FG_TEST_SEL = 'pullups', FG_DISC_Q = '';
+async function fgLoad(){
+  if(FG.loaded) return;
+  FG.goals = await getJSON('fg-goals', []);
+  FG.tests = await getJSON('fg-tests', []);
+  FG.ach = await getJSON('fg-ach', {});
+  FG.skills = await getJSON('fg-skills', {});
+  FG.habits = await getJSON('fg-habits', {});
+  FG.visited = await getJSON('fg-visited', {});
+  FG.loaded = true;
+}
+function fgSave(k){ const map={goals:'fg-goals',tests:'fg-tests',ach:'fg-ach',skills:'fg-skills',habits:'fg-habits',visited:'fg-visited'}; return setJSON(map[k], FG[k]); }
+function fgEsc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+function fgId(){ return 'g'+Date.now().toString(36)+Math.random().toString(36).slice(2,5); }
+function fgModal(html){ document.getElementById('dayModalBody').innerHTML = '<button class="modal-close" onclick="closeDayModal()" aria-label="סגור">✕</button>'+html; document.getElementById('dayModal').classList.add('open'); }
+
+const GOAL_CATS = [
+  {key:'run',he:'ריצה וסיבולת',emoji:'🏃'},{key:'upper',he:'מתח וגוף עליון',emoji:'💪'},
+  {key:'cali',he:'מיומנויות קליסטניקס',emoji:'🤸'},{key:'strength',he:'כוח',emoji:'🏋️'},{key:'athletic',he:'ביצועים אתלטיים',emoji:'⚡'},
+];
+const UNITS = {reps:'חזרות',sec:'שניות',km:'ק״מ',time:'זמן',kg:'ק״ג',stage:'שלב',min:'דקות',cm:'ס״מ',rating:'דירוג 1-10'};
+/* kind: reps|hold|run|runtime|strength|stage|athletic|custom ; ask:true -> user must set the target */
+const GOAL_CATALOG = [
+ {id:'run1',cat:'run',he:'לרוץ 1 ק״מ',unit:'km',dir:'up',metric:'run_km',target:1,kind:'run'},
+ {id:'run2',cat:'run',he:'לרוץ 2 ק״מ',unit:'km',dir:'up',metric:'run_km',target:2,kind:'run'},
+ {id:'run2_10',cat:'run',he:'2 ק״מ ב-10 דקות',unit:'time',dir:'down',metric:'run2k_time',target:600,dist:2,kind:'runtime'},
+ {id:'run2_8',cat:'run',he:'2 ק״מ ב-8 דקות',unit:'time',dir:'down',metric:'run2k_time',target:480,dist:2,kind:'runtime'},
+ {id:'run3',cat:'run',he:'לרוץ 3 ק״מ',unit:'km',dir:'up',metric:'run_km',target:3,kind:'run'},
+ {id:'run5',cat:'run',he:'לרוץ 5 ק״מ',unit:'km',dir:'up',metric:'run_km',target:5,kind:'run'},
+ {id:'run5_25',cat:'run',he:'5 ק״מ ב-25 דקות',unit:'time',dir:'down',metric:'run5k_time',target:1500,dist:5,kind:'runtime'},
+ {id:'run10',cat:'run',he:'לרוץ 10 ק״מ',unit:'km',dir:'up',metric:'run_km',target:10,kind:'run'},
+ {id:'runend',cat:'run',he:'שיפור סיבולת ריצה',unit:'km',dir:'up',metric:'run_km',ask:true,kind:'run'},
+ {id:'runcont',cat:'run',he:'ריצה רציפה (ללא הליכה)',unit:'min',dir:'up',metric:'run_min',target:20,kind:'run'},
+ {id:'pull1',cat:'upper',he:'מתח ראשון',unit:'reps',dir:'up',metric:'pullups',target:1,kind:'reps',skill:'firstpullup'},
+ {id:'pull3',cat:'upper',he:'3 מתחים ברצף',unit:'reps',dir:'up',metric:'pullups',target:3,kind:'reps'},
+ {id:'pull5',cat:'upper',he:'5 מתחים ברצף',unit:'reps',dir:'up',metric:'pullups',target:5,kind:'reps'},
+ {id:'pull10',cat:'upper',he:'10 מתחים ברצף',unit:'reps',dir:'up',metric:'pullups',target:10,kind:'reps'},
+ {id:'pull15',cat:'upper',he:'15 מתחים ברצף',unit:'reps',dir:'up',metric:'pullups',target:15,kind:'reps'},
+ {id:'push20',cat:'upper',he:'20 שכיבות סמיכה ברצף',unit:'reps',dir:'up',metric:'pushups',target:20,kind:'reps'},
+ {id:'push30',cat:'upper',he:'30 שכיבות סמיכה ברצף',unit:'reps',dir:'up',metric:'pushups',target:30,kind:'reps'},
+ {id:'push50',cat:'upper',he:'50 שכיבות סמיכה ברצף',unit:'reps',dir:'up',metric:'pushups',target:50,kind:'reps'},
+ {id:'dips10',cat:'upper',he:'10 מקבילים',unit:'reps',dir:'up',metric:'dips',target:10,kind:'reps',skill:'dips'},
+ {id:'dips20',cat:'upper',he:'20 מקבילים',unit:'reps',dir:'up',metric:'dips',target:20,kind:'reps',skill:'dips'},
+ {id:'plank60',cat:'upper',he:'פלאנק 60 שניות',unit:'sec',dir:'up',metric:'plank',target:60,kind:'hold',skill:'plank'},
+ {id:'lsit1',cat:'cali',he:'L-Sit ראשון',unit:'sec',dir:'up',metric:'lsit',target:3,kind:'hold',skill:'lsit'},
+ {id:'lsit15',cat:'cali',he:'L-Sit 15 שניות',unit:'sec',dir:'up',metric:'lsit',target:15,kind:'hold',skill:'lsit'},
+ {id:'lsit30',cat:'cali',he:'L-Sit 30 שניות',unit:'sec',dir:'up',metric:'lsit',target:30,kind:'hold',skill:'lsit'},
+ {id:'wallhs',cat:'cali',he:'עמידת ידיים בקיר',unit:'sec',dir:'up',metric:'wallhs',target:30,kind:'hold',skill:'wallhs'},
+ {id:'hs',cat:'cali',he:'עמידת ידיים חופשית',unit:'sec',dir:'up',metric:'hs',target:10,kind:'hold',skill:'handstand'},
+ {id:'mu',cat:'cali',he:'מאסל-אפ ראשון',unit:'stage',dir:'up',kind:'stage',skill:'muscleup'},
+ {id:'fl',cat:'cali',he:'התקדמות פרונט לבר',unit:'stage',dir:'up',kind:'stage',skill:'frontlever'},
+ {id:'bl',cat:'cali',he:'התקדמות בק לבר',unit:'stage',dir:'up',kind:'stage',skill:'backlever'},
+ {id:'pl',cat:'cali',he:'התקדמות פלאנש',unit:'stage',dir:'up',kind:'stage',skill:'planche'},
+ {id:'s_chest',cat:'strength',he:'שיא אישי בלחיצת חזה',unit:'kg',dir:'up',metric:'pr_chest',ask:true,kind:'strength'},
+ {id:'s_lat',cat:'strength',he:'שיא אישי במשיכת לאט',unit:'kg',dir:'up',metric:'pr_lat',ask:true,kind:'strength'},
+ {id:'s_squat',cat:'strength',he:'שיא אישי בסקוואט',unit:'kg',dir:'up',metric:'pr_squat',ask:true,kind:'strength'},
+ {id:'s_dead',cat:'strength',he:'שיא אישי בדדליפט',unit:'kg',dir:'up',metric:'pr_dead',ask:true,kind:'strength'},
+ {id:'s_dbsp',cat:'strength',he:'שיפור לחיצת כתפיים עם משקולות',unit:'kg',dir:'up',metric:'pr_dbsp',ask:true,kind:'strength'},
+ {id:'s_row',cat:'strength',he:'שיפור כוח חתירה',unit:'kg',dir:'up',metric:'pr_row',ask:true,kind:'strength'},
+ {id:'s_grip',cat:'strength',he:'שיפור כוח אחיזה',unit:'sec',dir:'up',metric:'deadhang',ask:true,kind:'hold'},
+ {id:'s_fore',cat:'strength',he:'שיפור סיבולת אמות',unit:'sec',dir:'up',metric:'grip_end',ask:true,kind:'hold'},
+ {id:'a_sprint',cat:'athletic',he:'שיפור ספרינט (40 מ׳)',unit:'time',dir:'down',metric:'sprint40',ask:true,kind:'athletic',skill:'sprint'},
+ {id:'a_jump',cat:'athletic',he:'שיפור קפיצה אנכית',unit:'cm',dir:'up',metric:'jump',ask:true,kind:'athletic',skill:'jump'},
+ {id:'a_bal',cat:'athletic',he:'שיפור שיווי משקל (רגל אחת, עיניים פקוחות)',unit:'sec',dir:'up',metric:'balance',ask:true,kind:'athletic',skill:'balance'},
+ {id:'a_coord',cat:'athletic',he:'שיפור קואורדינציה (דירוג עצמי)',unit:'rating',dir:'up',metric:'coord',target:8,kind:'athletic',skill:'coord'},
+ {id:'a_agi',cat:'athletic',he:'שיפור זריזות (T-Drill)',unit:'time',dir:'down',metric:'agility',ask:true,kind:'athletic',skill:'agility'},
+ {id:'a_mob',cat:'athletic',he:'שיפור מוביליות (Sit & Reach)',unit:'cm',dir:'up',metric:'sitreach',ask:true,kind:'athletic',skill:'mobility_ath'},
+ {id:'a_card',cat:'athletic',he:'שיפור סיבולת לב-ריאה (דקות פעילות רצופה)',unit:'min',dir:'up',metric:'cardio_min',ask:true,kind:'run'},
+];
+const CAT_OF = {}; GOAL_CATS.forEach(function(c){ CAT_OF[c.key]=c; });
+
+/* ---------- formatting ---------- */
+function fmtTime(sec){ sec = Math.round(sec); const m = Math.floor(sec/60), s = sec%60; return m+':'+(s<10?'0':'')+s; }
+function fmtVal(unit, v){
+  if(v==null || v==='') return '—';
+  if(unit==='time') return fmtTime(v);
+  const u = {reps:'חזרות',sec:'שנ׳',km:'ק״מ',kg:'ק״ג',min:'דק׳',cm:'ס״מ',rating:'/10',stage:'שלב'}[unit];
+  return (Math.round(v*100)/100)+(u?' '+u:'');
+}
+function parseTimeInput(str){ str=String(str||'').trim(); if(!str) return NaN; if(str.indexOf(':')>-1){ const p=str.split(':'); return (parseInt(p[0],10)||0)*60+(parseFloat(p[1])||0); } return parseFloat(str); }
+function fgProgress(g){
+  const s = g.start, c = g.current, t = g.target;
+  if(g.dir==='down'){ if(s<=t) return c<=t?100:0; return Math.max(0,Math.min(100,Math.round((s-c)/(s-t)*100))); }
+  if(t<=s) return c>=t?100:0;
+  return Math.max(0,Math.min(100,Math.round((c-s)/(t-s)*100)));
+}
+function fgReached(g){ return g.dir==='down' ? g.current<=g.target : g.current>=g.target; }
+function fgBetter(g, a, b){ return g.dir==='down' ? a<b : a>b; }
+
+/* ---------- metrics ---------- */
+function fgBest(metric){
+  let best = null; const dirDown = /time|sprint|agility/.test(metric);
+  function eat(v){ if(v==null||isNaN(v)) return; if(best==null || (dirDown? v<best : v>best)) best = v; }
+  FG.tests.forEach(function(t){ if(t.metric===metric) eat(t.value); if(t.metric2===metric) eat(t.value2); });
+  FG.goals.forEach(function(g){ if(g.metric===metric) (g.history||[]).forEach(function(h){ eat(h.v); }); });
+  return best;
+}
+function fgApplyMetric(metric, value, date, src){
+  const changed = [];
+  FG.goals.forEach(function(g){
+    if(g.done || g.metric!==metric) return;
+    g.history = g.history || [];
+    if(fgBetter(g, value, g.current)){
+      g.current = value; g.history.push({d:date, v:value, s:src}); changed.push(g);
+    }
+  });
+  return changed;
+}
+
+/* ---------- achievements ---------- */
+const FG_ACH = [
+ {id:'first_run',e:'🏃',he:'יעד ריצה ראשון',test:function(s){ return s.doneByCat.run>=1; }},
+ {id:'first_pullup',e:'🆙',he:'מתח ראשון',test:function(s){ return (s.b.pullups||0)>=1; }},
+ {id:'pull5',e:'💪',he:'5 מתחים',test:function(s){ return (s.b.pullups||0)>=5; }},
+ {id:'pull10',e:'🔥',he:'10 מתחים',test:function(s){ return (s.b.pullups||0)>=10; }},
+ {id:'first5k',e:'🏅',he:'5 ק״מ ראשון',test:function(s){ return (s.b.run_km||0)>=5; }},
+ {id:'first_lsit',e:'🧗',he:'L-Sit ראשון',test:function(s){ return (s.b.lsit||0)>=1 || s.sk('lsit')>=4; }},
+ {id:'first_hs',e:'🤸',he:'עמידת ידיים ראשונה',test:function(s){ return (s.b.hs||0)>=1 || s.sk('handstand')>=3; }},
+ {id:'first_pr',e:'🏋️',he:'שיא אישי ראשון',test:function(s){ return s.prs>=1 || s.doneByCat.strength>=1; }},
+ {id:'goals10',e:'🎯',he:'10 יעדים הושלמו',test:function(s){ return s.done>=10; }},
+ {id:'goals25',e:'🏆',he:'25 יעדים הושלמו',test:function(s){ return s.done>=25; }},
+];
+function fgStats(){
+  const b = {}; ['pullups','pushups','dips','plank','run_km','lsit','hs','wallhs'].forEach(function(m){ b[m]=fgBest(m); });
+  const doneGoals = FG.goals.filter(function(g){ return g.done; });
+  const doneByCat = {run:0,upper:0,cali:0,strength:0,athletic:0}; doneGoals.forEach(function(g){ if(doneByCat[g.cat]!=null) doneByCat[g.cat]++; });
+  return {b:b, done:doneGoals.length, doneByCat:doneByCat, prs:(typeof PRS!=='undefined'?Object.keys(PRS).length:0), sk:function(id){ return (FG.skills[id]&&FG.skills[id].stage)||0; }};
+}
+async function fgCheckAchievements(silent){
+  const st = fgStats(), fresh = [];
+  FG_ACH.forEach(function(a){ if(!FG.ach[a.id] && a.test(st)){ FG.ach[a.id] = todayStr(); fresh.push(a); } });
+  if(fresh.length){ await fgSave('ach'); if(!silent) fresh.forEach(function(a,i){ setTimeout(function(){ fgCelebrate(a.e, 'הישג חדש: '+a.he); }, 400+i*1800); }); }
+  return fresh;
+}
+function fgCelebrate(emoji, text){
+  const o = document.createElement('div'); o.className='fg-celebrate';
+  let conf = ''; for(let i=0;i<24;i++){ conf += '<i style="left:'+Math.round(Math.random()*100)+'%;animation-delay:'+(Math.random()*0.6).toFixed(2)+'s;background:'+['#FF5722','#FFC64B','#3FC1D6','#4CD27A'][i%4]+'"></i>'; }
+  o.innerHTML = conf+'<div class="fg-celebrate-card"><div class="fg-trophy">'+emoji+'</div><div class="fg-celebrate-text">'+fgEsc(text)+'</div></div>';
+  o.onclick = function(){ o.remove(); };
+  document.body.appendChild(o); setTimeout(function(){ if(o.parentNode) o.remove(); }, 3600);
+}
+
+/* ---------- charts ---------- */
+function fgSpark(points, unit, down){
+  if(!points || points.length<1) return '<div class="prog-hint">אין עדיין מספיק נתונים לגרף.</div>';
+  const W=300,H=90,P=10; const ys = points.map(function(p){ return p.v; });
+  let mn=Math.min.apply(null,ys), mx=Math.max.apply(null,ys); if(mn===mx){ mn-=1; mx+=1; }
+  const xs = points.map(function(_,i){ return points.length===1? W/2 : P+(W-2*P)*i/(points.length-1); });
+  const pos = points.map(function(p,i){ return [xs[i], H-P-(H-2*P)*((p.v-mn)/(mx-mn))]; });
+  const line = pos.map(function(p){ return p[0].toFixed(1)+','+p[1].toFixed(1); }).join(' ');
+  const dots = pos.map(function(p){ return '<circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="3.5" fill="var(--accent)"/>'; }).join('');
+  return '<svg viewBox="0 0 '+W+' '+H+'" class="fg-spark" preserveAspectRatio="none"><polyline points="'+line+'" fill="none" stroke="var(--accent-2)" stroke-width="2.5" stroke-linejoin="round"/>'+dots+'</svg>'+
+    '<div class="fg-spark-lbl"><span>'+fgEsc(points[0].d||'')+' · '+fmtVal(unit,points[0].v)+'</span><span>'+fgEsc(points[points.length-1].d||'')+' · '+fmtVal(unit,points[points.length-1].v)+'</span></div>';
+}
+
+/* ---------- goal creation ---------- */
+function fgActiveHas(id){ return FG.goals.some(function(g){ return !g.done && g.key===id; }); }
+function fgGoalInputRow(label, id, val, unit, extra){
+  return '<label class="fg-field"><span>'+label+'</span>'+(unit==='time'
+    ? '<input id="'+id+'" type="text" inputmode="numeric" placeholder="דק׳:שנ׳ (למשל 10:30)" value="'+(val!=null&&val!==''?fmtTime(val):'')+'">'
+    : '<input id="'+id+'" type="number" step="any" inputmode="decimal" value="'+(val!=null?val:'')+'" '+(extra||'')+'>')+'</label>';
+}
+function fgReadNum(id, unit){ const el = document.getElementById(id); if(!el) return NaN; return unit==='time' ? parseTimeInput(el.value) : parseFloat(el.value); }
+function openGoalSetup(catId){
+  const c = GOAL_CATALOG.find(function(x){ return x.id===catId; }); if(!c) return;
+  const best = c.metric ? fgBest(c.metric) : null;
+  const sk = c.skill && SKILL_BY_ID[c.skill];
+  let startVal = best!=null ? best : (c.dir==='down'? '' : 0);
+  if(c.unit==='stage'){ startVal = (FG.skills[c.skill]&&FG.skills[c.skill].stage)||0; }
+  let h = '<div class="modal-title">'+fgEsc(c.he)+'</div><div class="modal-sub">'+CAT_OF[c.cat].emoji+' '+CAT_OF[c.cat].he+'</div>';
+  if(c.unit==='stage'){
+    h += '<label class="fg-field"><span>באיזה שלב אתה עכשיו?</span><select id="gsStart">'+sk.steps.map(function(s,i){ return '<option value="'+i+'" '+(i===startVal?'selected':'')+'>'+i+' — '+(i===0?'עדיין לא התחלתי':fgEsc(sk.steps[i-1][0]))+'</option>'; }).join('')+'</select></label>';
+    h += '<div class="prog-hint">היעד: '+fgEsc(sk.steps[sk.steps.length-1][0])+' (שלב '+sk.steps.length+').</div>';
+  } else {
+    h += '<div class="prog-hint">'+(best!=null? 'הביצוע המאומת האחרון שלך נטען אוטומטית. אפשר לשנות.' : 'הזן את הביצוע הנוכחי שלך. מומלץ לבצע קודם מבחן במרכז המבחנים כדי שהנתון יהיה מדויק.')+'</div>';
+    h += fgGoalInputRow('ביצוע נוכחי ('+UNITS[c.unit]+')','gsStart',startVal,c.unit);
+    h += fgGoalInputRow('יעד ('+UNITS[c.unit]+')'+(c.ask?' — חובה':''),'gsTarget',c.target!=null?c.target:'',c.unit);
+  }
+  h += '<label class="fg-field"><span>תאריך יעד (לא חובה)</span><input id="gsDate" type="date"></label>';
+  h += '<button class="btn-big" onclick="saveGoalSetup(\''+c.id+'\')">התחל יעד →</button>';
+  fgModal(h);
+}
+async function saveGoalSetup(catId){
+  const c = GOAL_CATALOG.find(function(x){ return x.id===catId; });
+  const sk = c.skill && SKILL_BY_ID[c.skill];
+  let start, target;
+  if(c.unit==='stage'){ start = parseInt(document.getElementById('gsStart').value,10); target = sk.steps.length; }
+  else { start = fgReadNum('gsStart', c.unit); target = fgReadNum('gsTarget', c.unit); }
+  if(isNaN(start) || isNaN(target)){ fireSaveToast('יש להזין ביצוע נוכחי ויעד'); return; }
+  if(c.dir==='up' && target<=start){ fireSaveToast('היעד חייב להיות גבוה מהביצוע הנוכחי'); return; }
+  if(c.dir==='down' && target>=start){ fireSaveToast('היעד חייב להיות נמוך מהביצוע הנוכחי'); return; }
+  const g = {id:fgId(), key:c.id, title:c.he, cat:c.cat, unit:c.unit, dir:c.dir, metric:c.metric||null, kind:c.kind, skill:c.skill||null, dist:c.dist||null,
+    start:start, current:start, target:target, created:todayStr(), targetDate:document.getElementById('gsDate').value||'', done:false, history:[{d:todayStr(), v:start, s:'start'}]};
+  FG.goals.push(g); await fgSave('goals'); closeDayModal(); fireSaveToast('היעד נוסף');
+  FG_TAB='active'; renderGoals();
+}
+const CUSTOM_UNITS = [['חזרות','reps'],['שניות','sec'],['דקות','min'],['ק״מ','km'],['ק״ג','kg'],['ס״מ','cm'],['שלב','stage']];
+function renderCustomForm(){
+  return '<div class="macro-card"><div class="hero-eyebrow">➕ יעד אישי</div>'+
+   '<label class="fg-field"><span>שם היעד</span><input id="cgName" type="text" placeholder="למשל: 40 מתחים בשבוע"></label>'+
+   '<label class="fg-field"><span>קטגוריה</span><select id="cgCat">'+GOAL_CATS.map(function(c){ return '<option value="'+c.key+'">'+c.emoji+' '+c.he+'</option>'; }).join('')+'</select></label>'+
+   '<label class="fg-field"><span>יחידת מדידה</span><select id="cgUnit">'+CUSTOM_UNITS.map(function(u){ return '<option value="'+u[1]+'">'+u[0]+'</option>'; }).join('')+'</select></label>'+
+   '<label class="fg-field"><span>כיוון השיפור</span><select id="cgDir"><option value="up">להעלות (יותר = טוב יותר)</option><option value="down">להוריד (פחות = טוב יותר, למשל זמן)</option></select></label>'+
+   '<label class="fg-field"><span>ביצוע התחלתי</span><input id="cgStart" type="number" step="any" inputmode="decimal"></label>'+
+   '<label class="fg-field"><span>יעד</span><input id="cgTarget" type="number" step="any" inputmode="decimal"></label>'+
+   '<label class="fg-field"><span>תאריך יעד (לא חובה)</span><input id="cgDate" type="date"></label>'+
+   '<button class="btn-big" onclick="saveCustomGoal()">צור יעד →</button></div>';
+}
+async function saveCustomGoal(){
+  const name = document.getElementById('cgName').value.trim();
+  const start = parseFloat(document.getElementById('cgStart').value), target = parseFloat(document.getElementById('cgTarget').value);
+  const unit = document.getElementById('cgUnit').value, dir = document.getElementById('cgDir').value;
+  if(!name){ fireSaveToast('חסר שם ליעד'); return; }
+  if(isNaN(start) || isNaN(target)){ fireSaveToast('יש להזין התחלה ויעד'); return; }
+  if(dir==='up' && target<=start){ fireSaveToast('היעד חייב להיות גבוה מההתחלה'); return; }
+  if(dir==='down' && target>=start){ fireSaveToast('היעד חייב להיות נמוך מההתחלה'); return; }
+  FG.goals.push({id:fgId(),key:'custom',title:name,cat:document.getElementById('cgCat').value,unit:unit,dir:dir,metric:null,kind:'custom',skill:null,
+    start:start,current:start,target:target,created:todayStr(),targetDate:document.getElementById('cgDate').value||'',done:false,history:[{d:todayStr(),v:start,s:'start'}]});
+  await fgSave('goals'); fireSaveToast('היעד נוצר'); FG_TAB='active'; renderGoals();
+}
+
+/* ---------- update / complete / delete ---------- */
+function openGoalUpdate(id){
+  const g = FG.goals.find(function(x){ return x.id===id; }); if(!g) return;
+  let h = '<div class="modal-title">עדכון תוצאה</div><div class="modal-sub">'+fgEsc(g.title)+' · נוכחי: '+fmtVal(g.unit,g.current)+'</div>';
+  if(g.unit==='stage' && g.skill){
+    const sk = SKILL_BY_ID[g.skill];
+    h += '<label class="fg-field"><span>שלב שהשלמת בפועל</span><select id="guVal">'+sk.steps.map(function(s,i){ return '<option value="'+(i+1)+'" '+((i+1)===g.current?'selected':'')+'>'+(i+1)+' — '+fgEsc(s[0])+'</option>'; }).join('')+'</select></label>';
+  } else h += fgGoalInputRow('תוצאה חדשה ('+UNITS[g.unit]+')','guVal',g.current,g.unit);
+  h += '<label class="fg-field"><span>תאריך המבחן</span><input id="guDate" type="date" value="'+todayStr()+'"></label>';
+  h += '<div class="prog-hint">רשום רק תוצאה שביצעת בפועל. האפליקציה לא תסמן יעד כהושלם בלי אישור שלך.</div>';
+  h += '<button class="btn-big" onclick="saveGoalUpdate(\''+g.id+'\')">שמור</button>';
+  fgModal(h);
+}
+async function saveGoalUpdate(id){
+  const g = FG.goals.find(function(x){ return x.id===id; }); if(!g) return;
+  const v = (g.unit==='stage')? parseInt(document.getElementById('guVal').value,10) : fgReadNum('guVal', g.unit);
+  const d = document.getElementById('guDate').value || todayStr();
+  if(isNaN(v)){ fireSaveToast('הזן מספר'); return; }
+  g.history = g.history || []; g.history.push({d:d, v:v, s:'manual'});
+  const improved = fgBetter(g, v, g.current);
+  g.current = v; g.lastUpdate = d;
+  if(g.unit==='stage' && g.skill){ FG.skills[g.skill] = FG.skills[g.skill]||{stage:0,hist:[]}; FG.skills[g.skill].stage = Math.max(FG.skills[g.skill].stage, v); FG.skills[g.skill].hist.push({d:d,stage:v}); await fgSave('skills'); }
+  if(g.metric){ const others = fgApplyMetric(g.metric, v, d, 'goal'); }
+  await fgSave('goals'); closeDayModal();
+  fireSaveToast(improved ? 'שיפור נשמר 💪' : 'נשמר');
+  await fgCheckAchievements(); renderGoals();
+}
+async function confirmGoalDone(id){
+  const g = FG.goals.find(function(x){ return x.id===id; }); if(!g || !fgReached(g)) return;
+  g.done = true; g.doneDate = todayStr(); await fgSave('goals');
+  fgCelebrate('🏆','יעד הושלם: '+g.title); await fgCheckAchievements(); renderGoals();
+}
+function openGoalDelete(id){
+  const g = FG.goals.find(function(x){ return x.id===id; }); if(!g) return;
+  fgModal('<div class="modal-title">למחוק יעד?</div><div class="modal-sub">'+fgEsc(g.title)+'</div><button class="btn-big" style="background:#c0392b" onclick="deleteGoal(\''+id+'\')">כן, מחק</button><button class="btn-ghost" onclick="closeDayModal()">ביטול</button>');
+}
+async function deleteGoal(id){ FG.goals = FG.goals.filter(function(g){ return g.id!==id; }); await fgSave('goals'); closeDayModal(); renderGoals(); }
+
+/* ---------- training plans ---------- */
+function fgExperience(){ const n = (typeof SESSIONS!=='undefined') ? Object.values(SESSIONS).filter(function(s){ return s.finished; }).length : 0; return n<12?'beginner':(n<48?'intermediate':'advanced'); }
+const EXP_HE = {beginner:'מתחיל',intermediate:'בינוני',advanced:'מתקדם'};
+function r1(x){ return Math.round(x*10)/10; }
+function fgPlan(g){
+  const exp = fgExperience(); const days = exp==='beginner'?2:3; const weeks = [];
+  const c = g.current, t = g.target, W = 6;
+  const note = [];
+  function wk(i, title, items){ weeks.push({w:i, title:title, items:items}); }
+  const deload = function(i){ return i%4===0; };
+  if(g.kind==='reps' || (g.kind==='custom' && g.unit==='reps')){
+    const m = g.metric || '';
+    for(let i=1;i<=W;i++){
+      const goalReps = Math.min(t, Math.max(c, Math.round(c + (t-c)*i/W)));
+      const sub = Math.max(1, Math.round(goalReps*0.6));
+      const items = [];
+      if(m==='pullups'){
+        if(c<1) items.push('Scapular Pull-up 3×8','Dead Hang 3×20-30 שנ׳','Negative Pull-up 3×'+(2+Math.min(3,i))+' (ירידה 4-5 שנ׳)','Lat Pulldown 3×8-10 או Assisted Pull-up 3×5-8','Inverted Row 3×8-10');
+        else if(c<5) items.push('Pull-up בסטים של '+sub+' חזרות × '+(3+Math.min(2,i>2?1:0)),'Negative Pull-up 2×3','Lat Pulldown 3×8-10','Inverted Row 3×10');
+        else items.push('Pull-up בסטים של '+sub+' × 4-5','Lat Pulldown 3×10','Seated Row 3×10','Hanging Knee Raise 3×8');
+      } else if(m==='pushups'){
+        if(c<5) items.push('Incline Push-up 3×8-10 (הקל לפי הצורך)','Negative Push-up 2×4','Plank 3×20-30 שנ׳');
+        else items.push('Push-up בסטים של '+sub+' × 4','Incline/Slow Push-up 2×8','Triceps Pushdown 3×10-12');
+      } else if(m==='dips'){
+        if(c<3) items.push('תמיכה במקבילים 3×15-20 שנ׳','Negative Dip 3×4 (ירידה 3-4 שנ׳)','Assisted Dip 3×6-8','Push-up 3×8-10');
+        else items.push('Dip בסטים של '+sub+' × 4','Negative Dip 2×3','Triceps Pushdown 3×10');
+      } else items.push('סטים של כ-'+sub+' חזרות × 4 (מרחק מהכשל של 2-3 חזרות)','תרגיל עזר מהיר לאותו שריר 3×10','מנוחה 2-3 דקות בין סטים');
+      if(deload(i)) { items.unshift('שבוע הורדת עומס: 60-70% מהנפח הרגיל'); }
+      if(i===W) items.push('🧪 מבחן: ביצוע מקסימום נקי אחרי מנוחה מלאה');
+      wk(i, deload(i)?'שבוע '+i+' · הורדת עומס':'שבוע '+i+' · יעד שבועי ~'+goalReps, items);
+    }
+    note.push('תרגול '+days+' פעמים בשבוע, מנוחה של 48 שעות לפחות בין אימוני משיכה/דחיפה לאותה קבוצה.','כל סט נעצר 1-2 חזרות לפני כשל.');
+  } else if(g.kind==='hold' || (g.kind==='custom' && g.unit==='sec')){
+    const base = Math.max(5, c);
+    for(let i=1;i<=W;i++){
+      const hold = Math.round(Math.min(t, base*(1+0.1*i))/5)*5 || 5;
+      const items = ['החזקות של כ-'+Math.max(5,Math.round(hold*0.6))+'-'+hold+' שנ׳ × 4-5 סטים (מנוחה 60-90 שנ׳)','תרגיל חיזוק נלווה: '+(g.skill&&SKILL_BY_ID[g.skill]? SKILL_BY_ID[g.skill].extra[0] : 'Plank/Hollow Body 3×20 שנ׳')];
+      if(deload(i)) items.unshift('שבוע הורדת עומס: 3 סטים בלבד');
+      if(i===W) items.push('🧪 מבחן החזקה מקסימלית אחרי מנוחה מלאה');
+      wk(i,'שבוע '+i,items);
+    }
+    note.push('אם מדובר ב-L-Sit/עמידת ידיים: חמם פרקי כף יד וכתפיים ועצור בכאב חד.');
+  } else if(g.kind==='run' && g.unit==='km'){
+    let long = Math.max(0.3,c);
+    for(let i=1;i<=W+2;i++){
+      if(!deload(i)) long = Math.min(t, long*1.1+ (c<1?0.1:0));
+      const easy = r1(long*0.6);
+      const items = [];
+      if(c<1) items.push('אימון 1: 8× (ריצה 1 דק׳ / הליכה 2 דק׳)','אימון 2: 6× (ריצה 90 שנ׳ / הליכה 90 שנ׳)','אימון 3: ריצה קלה '+r1(long)+' ק״מ עם הליכה לפי צורך');
+      else{ items.push('ריצה קלה: '+easy+' ק״מ בקצב שמאפשר לדבר','ריצה ארוכה: '+r1(long)+' ק״מ (תוספת של כ-10% מהשבוע הקודם)'); if(c>=3 && exp!=='beginner') items.push('אינטרוולים: 5×(2 דק׳ מהר / 2 דק׳ איטי)'); }
+      items.push('יום מנוחה/הליכה קלה בין אימוני הריצה');
+      if(deload(i)){ items.unshift('שבוע התאוששות: קצר ב-20-30%'); }
+      if(i===W+2) items.push('🧪 מבחן: ריצה רציפה לפי הרגשה עד היעד');
+      wk(i,'שבוע '+i+' · ריצה ארוכה ~'+r1(long)+' ק״מ',items);
+    }
+    note.push('אל תוסיף יותר מ-10% מרחק בשבוע. כאב מתמשך = מנוחה ובדיקה מקצועית.');
+  } else if(g.kind==='runtime'){
+    const dist = g.dist||2; const tp = t/dist, cp = (g.current>0&&g.current<9999)? g.current/dist : tp*1.2;
+    for(let i=1;i<=W;i++){
+      const p = cp + (tp-cp)*i/W;
+      const items = ['ריצה קלה 20-30 דק׳ בקצב שיחה','אינטרוולים: '+(dist<=2?'5×400 מ׳':'4×800 מ׳')+' בקצב ~'+fmtTime(p)+' לק״מ, מנוחה 90-120 שנ׳','Tempo: 10-15 דק׳ בקצב ~'+fmtTime(p*1.08)+' לק״מ'];
+      if(deload(i)) items.unshift('שבוע קל: חצי מנפח האינטרוולים');
+      if(i===W) items.push('🧪 מבחן זמן '+dist+' ק״מ אחרי חימום');
+      wk(i,'שבוע '+i+' · קצב יעד ~'+fmtTime(p)+' לק״מ',items);
+    }
+    note.push('קצב היעד: '+fmtTime(tp)+' לק״מ. חמם 10 דק׳ לפני אינטרוולים.');
+  } else if(g.kind==='strength'){
+    const lift = c; if(!(lift>0)) note.push('הזן קודם ביצוע נוכחי (השיא הנוכחי שלך) כדי לבנות תוכנית עם משקלים.');
+    const pcts = [0.9,0.925,0.95,0.8,1.0];
+    pcts.forEach(function(p,i){
+      const kg = lift>0 ? (Math.round(lift*p/2.5)*2.5)+' ק״ג' : '—';
+      const items = i<3 ? ['סטים עבודה: 3-4 × 3-5 חזרות במשקל ~'+kg,'תרגילי עזר 2-3 × 8-12'] : (i===3 ? ['שבוע הורדת עומס: 2×5 במשקל ~'+kg] : ['🧪 ניסיון שיא: עד '+kg+' עם מאבטח/בטיחות, 1-3 חזרות']);
+      wk(i+1,'שבוע '+(i+1)+(i===3?' · Deload':i===4?' · מבחן':''),items);
+    });
+    note.push('אחוזים הם הערכה בלבד. חמם היטב, השתמש במאבטח/מגבילי בטיחות, ועצור בכאב.','בלי מאבטח לא מנסים שיא.');
+  } else if(g.kind==='stage' && g.skill){
+    const sk = SKILL_BY_ID[g.skill];
+    sk.steps.forEach(function(s,i){ wk(i+1,(i+1<=g.current?'✅ ':'')+'שלב '+(i+1)+' · '+s[0],[s[1]]); });
+    note.push('עוברים לשלב הבא רק אחרי שהשלב הנוכחי נקי ויציב בשני אימונים ברצף.');
+  } else if(g.skill && SKILL_BY_ID[g.skill]){
+    const sk = SKILL_BY_ID[g.skill];
+    sk.steps.forEach(function(s,i){ wk(i+1,'שלב '+(i+1)+' · '+s[0],[s[1]]); });
+    note.push('עקוב אחרי התקדמות במבחן '+(g.metric||'')+'.');
+  } else {
+    for(let i=1;i<=W;i++){ const v = r1(c + (t-c)*i/W); wk(i,'שבוע '+i+' · יעד ביניים '+fmtVal(g.unit,v),['תרגל ספציפית את היכולת 2-3 פעמים בשבוע','הערך מחדש בסוף השבוע']); }
+    note.push('תוכנית כללית: פרק את הדרך ליעד לשלבי ביניים שבועיים.');
+  }
+  return {weeks:weeks, note:note, days:days, exp:exp};
+}
+function renderPlan(g){
+  const p = fgPlan(g);
+  let h = '<div class="macro-card"><div class="hero-eyebrow">📋 תוכנית ליעד: '+fgEsc(g.title)+'</div><div class="prog-hint" style="margin-top:6px;">רמת ניסיון (לפי אימונים שביצעת): '+EXP_HE[p.exp]+' · '+p.days+' אימונים בשבוע ליעד זה · עם יום מנוחה בין אימונים</div></div>';
+  h += p.weeks.map(function(w){ return '<div class="meal-day open"><div class="meal-day-head" onclick="this.parentNode.classList.toggle(\'open\')"><span class="meal-day-title">'+fgEsc(w.title)+'</span><span class="chevron">▾</span></div><div class="meal-day-body"><ul class="fg-list">'+w.items.map(function(x){ return '<li>'+fgEsc(x)+'</li>'; }).join('')+'</ul></div></div>'; }).join('');
+  h += '<div class="macro-card"><div class="hero-eyebrow">⚠️ חשוב</div><ul class="fg-list">'+p.note.concat(['לא להתאמן בכאב חד.','התוכנית כללית ואינה תחליף למאמן או לרופא.']).map(function(x){ return '<li>'+fgEsc(x)+'</li>'; }).join('')+'</ul></div>';
+  return h;
+}
+
+/* ---------- tests ---------- */
+const FITNESS_TESTS = {
+ run_time:{he:'ריצת זמן',e:'🏃',unit:'time',dir:'down',metric:'run_time',how:['חמם 10 דקות (הליכה + ריצה קלה).','בחר מרחק (2 או 5 ק״מ מומלץ) על מסלול שטוח וקבוע.','רוץ בקצב שאפשר להחזיק עד הסוף, והפעל סטופר.','קבע תמיד אותו מסלול ואותה שעה בערך כדי להשוות.','אל תבצע מבחן במחלה או בעייפות קיצונית.']},
+ pullups:{he:'מתח מקסימלי',e:'🆙',unit:'reps',dir:'up',metric:'pullups',how:['חמם כתפיים וגב 5 דקות.','תלייה מלאה, סנטר מעל המוט בכל חזרה.','בלי תנופה ובלי קפיצה. ספור רק חזרות נקיות.','מנוחה מלאה אחרי חימום, חזרה אחת מקסימלית אחת בלבד ברצף.']},
+ pushups:{he:'שכיבות סמיכה מקסימום',e:'🤜',unit:'reps',dir:'up',metric:'pushups',how:['גוף ישר, חזה כמעט נוגע ברצפה, יישור מלא למעלה.','קצב קבוע, בלי הפסקות.','סיים כשהטכניקה נשברת.']},
+ plank:{he:'פלאנק',e:'🧱',unit:'sec',dir:'up',metric:'plank',how:['על האמות, גוף בקו ישר.','כיווץ בטן וישבן, נשימה רגילה.','עצור כשהאגן יורד/עולה או הטכניקה נשברת.']},
+ deadhang:{he:'תלייה פעילה (Dead Hang)',e:'🪝',unit:'sec',dir:'up',metric:'deadhang',how:['אחיזה במוט, כתפיים מורחקות מהאוזניים.','עצור כשהאחיזה מתפוגגת.','הנח רגליים בשליטה, אל תקפוץ.']},
+ jump:{he:'קפיצה אנכית',e:'🦘',unit:'cm',dir:'up',metric:'jump',how:['עמוד לצד קיר, סמן את הגובה הגבוה ביותר שאתה מגיע בעמידה.','קפוץ ללא ריצה, סמן את הנקודה הגבוהה, מדוד את ההפרש.','בצע 3 ניסיונות ורשום את הטוב ביותר.','נחיתה רכה על כל כף הרגל.']},
+ sitreach:{he:'מוביליות: Sit & Reach',e:'🧘',unit:'cm',dir:'up',metric:'sitreach',how:['שב על הרצפה, רגליים ישרות, כפות רגליים מול קיר או קופסה.','התכופף קדימה לאט בלי קפיצות.','מדוד כמה ס״מ מעבר לבהונות (מספר שלילי אם לא הגעת).','אסור כאב חד בגב או בהמסטרינג.']},
+ grip_end:{he:'סיבולת אחיזה (Farmer Hold)',e:'✊',unit:'sec',dir:'up',metric:'grip_end',how:['החזק משקולת בכל יד (משקל קל-בינוני וקבוע שאתה בוחר).','עמידה זקופה וכתפיים למטה.','עצור כשהאחיזה נפתחת. תעד את המשקל בהערה.']},
+};
+function openTestForm(tid){
+  const t = FITNESS_TESTS[tid]; FG_TEST_SEL = tid;
+  let h = '<div class="modal-title">'+t.e+' '+t.he+'</div><div class="modal-sub">תיעוד תוצאת מבחן</div>';
+  if(tid==='run_time'){
+    h += '<label class="fg-field"><span>מרחק (ק״מ)</span><input id="tfDist" type="number" step="any" inputmode="decimal" value="2"></label>';
+    h += '<label class="fg-field"><span>זמן (דק׳:שנ׳)</span><input id="tfVal" type="text" inputmode="numeric" placeholder="10:30"></label>';
+  } else h += '<label class="fg-field"><span>תוצאה ('+UNITS[t.unit]+')</span><input id="tfVal" type="number" step="any" inputmode="decimal"></label>';
+  h += '<label class="fg-field"><span>תאריך</span><input id="tfDate" type="date" value="'+todayStr()+'"></label>';
+  h += '<label class="fg-field"><span>הערה (לא חובה)</span><input id="tfNote" type="text"></label>';
+  h += '<button class="btn-big" onclick="saveTest(\''+tid+'\')">שמור מבחן</button>';
+  fgModal(h);
+}
+async function saveTest(tid){
+  const t = FITNESS_TESTS[tid];
+  const v = tid==='run_time' ? parseTimeInput(document.getElementById('tfVal').value) : parseFloat(document.getElementById('tfVal').value);
+  if(isNaN(v) || v<0){ fireSaveToast('הזן תוצאה תקינה'); return; }
+  const d = document.getElementById('tfDate').value || todayStr();
+  const rec = {id:fgId(), test:tid, metric:t.metric, value:v, date:d, note:document.getElementById('tfNote').value.trim()};
+  const msgs = [];
+  if(tid==='run_time'){
+    const dist = parseFloat(document.getElementById('tfDist').value);
+    if(isNaN(dist)||dist<=0){ fireSaveToast('הזן מרחק'); return; }
+    rec.dist = dist; rec.metric2 = 'run_km'; rec.value2 = dist;
+    const m = dist===2?'run2k_time':(dist===5?'run5k_time':null); if(m){ rec.metric = m; }
+  }
+  FG.tests.push(rec); await fgSave('tests');
+  let changed = [];
+  changed = changed.concat(fgApplyMetric(rec.metric, rec.value, d, 'test'));
+  if(rec.metric2) changed = changed.concat(fgApplyMetric(rec.metric2, rec.value2, d, 'test'));
+  if(changed.length) await fgSave('goals');
+  closeDayModal();
+  const prev = FG.tests.filter(function(x){ return x.metric===rec.metric && x.id!==rec.id; }).sort(function(a,b){ return a.date<b.date?-1:1; }).pop();
+  let txt = 'המבחן נשמר'; if(prev){ const better = t.dir==='down' ? rec.value<prev.value : rec.value>prev.value; txt += better ? ' · שיפור מהמבחן הקודם 💪' : ''; }
+  fireSaveToast(txt);
+  if(changed.length) setTimeout(function(){ fireSaveToast('עודכנו '+changed.length+' יעדים'); }, 1600);
+  await fgCheckAchievements(); renderGoals();
+}
+async function deleteTest(id){ FG.tests = FG.tests.filter(function(t){ return t.id!==id; }); await fgSave('tests'); renderGoals(); }
+function testHistory(tid){
+  const t = FITNESS_TESTS[tid];
+  return FG.tests.filter(function(x){ return x.test===tid; }).sort(function(a,b){ return a.date<b.date?-1:(a.date>b.date?1:0); });
+}
+
+/* ---------- coach (rule-based, never fabricates) ---------- */
+function fgCoachMessages(){
+  const out = [];
+  const active = FG.goals.filter(function(g){ return !g.done; });
+  active.forEach(function(g){
+    if(fgReached(g)) out.push({t:'🎯 הגעת ליעד "'+g.title+'". לחץ "אישור" בכרטיס כדי לסמן כהושלם.',g:g.id});
+  });
+  active.forEach(function(g){
+    const last = (g.history||[]).slice(-1)[0]; const lastD = last? last.d : g.created;
+    const days = Math.floor((new Date(todayStr()+'T12:00:00')-new Date(lastD+'T12:00:00'))/86400000);
+    if(days>=14 && !fgReached(g)) out.push({t:'🧪 עברו '+days+' ימים מאז העדכון האחרון ב-"'+g.title+'". כדאי לבצע מבחן ולעדכן.',g:g.id});
+    else if(days>=21 && fgProgress(g)<100) out.push({t:'⚖️ אין שיפור ב-"'+g.title+'" כבר '+days+' ימים. שקול שבוע הורדת עומס או הקלת הצעד הבא.',g:g.id});
+    const p = fgProgress(g); if(p>=85 && p<100) out.push({t:'🔥 "'+g.title+'" ב-'+p+'%. עוד קצת וזה שם.',g:g.id});
+  });
+  if(!FG.tests.length && !active.length) out.push({t:'👋 התחל במרכז המבחנים כדי שנוכל להמליץ על יעדים מדויקים.'});
+  return out;
+}
+function fgRecommend(){
+  const rec = []; const seen = {};
+  function add(id, why){ if(seen[id]||fgActiveHas(id)||FG.goals.some(function(g){return g.key===id&&g.done;})) return; seen[id]=1; const c = GOAL_CATALOG.find(function(x){return x.id===id;}); if(c) rec.push({c:c,why:why}); }
+  const pu = fgBest('pullups'), ps = fgBest('pushups'), rk = fgBest('run_km'), pk = fgBest('plank');
+  if(pu==null) add('pull1','כדי לדעת מאיפה להתחיל, בצע קודם מבחן מתח.');
+  else if(pu<1) add('pull1','המתח המקסימלי שתיעדת הוא 0.');
+  else if(pu<3) add('pull3','תיעדת '+pu+' מתחים, אז 3 הוא צעד הגיוני.');
+  else if(pu<5) add('pull5','תיעדת '+pu+' מתחים.');
+  else if(pu<10) add('pull10','תיעדת '+pu+' מתחים.');
+  if(ps!=null){ if(ps<20) add('push20','תיעדת '+ps+' שכיבות סמיכה.'); else if(ps<30) add('push30','תיעדת '+ps+' שכיבות סמיכה.'); else if(ps<50) add('push50','תיעדת '+ps+' שכיבות סמיכה.'); }
+  if(rk!=null){ if(rk<1) add('run1','ריצה רציפה מקסימלית שתיעדת: '+rk+' ק״מ.'); else if(rk<2) add('run2','תיעדת '+rk+' ק״מ.'); else if(rk<3) add('run3','תיעדת '+rk+' ק״מ.'); else if(rk<5) add('run5','תיעדת '+rk+' ק״מ.'); else if(rk<10) add('run10','תיעדת '+rk+' ק״מ.'); }
+  else add('run1','הוסף מבחן ריצה כדי לדעת מאיפה להתחיל.');
+  if(pk==null||pk<60) add('plank60','פלאנק 60 שניות הוא יעד ליבה קלאסי.');
+  if(!rec.length) add('lsit1','יעד קליסטניקס חדש.');
+  return rec.slice(0,4);
+}
+
+/* ---------- renderers ---------- */
+const FG_TABS = [['overview','סקירה'],['discover','גלה יעדים'],['active','היעדים שלי'],['tests','מבחנים'],['ach','הישגים'],['custom','יעד אישי'],['plans','תוכניות']];
+function fgGoalCard(g, compact){
+  const p = fgProgress(g), reached = !g.done && fgReached(g);
+  const cat = CAT_OF[g.cat]||{emoji:'🎯',he:''};
+  let h = '<div class="fg-goal'+(g.done?' done':'')+'"><div class="fg-goal-top"><span class="fg-goal-title">'+cat.emoji+' '+fgEsc(g.title)+'</span>'+(g.done?'<span class="fg-chip ok">הושלם ✓</span>':'')+'</div>'+
+   '<div class="fg-bar"><div class="fg-bar-fill" style="width:'+p+'%"></div></div>'+
+   '<div class="fg-goal-meta"><span>נוכחי: <b>'+fmtVal(g.unit,g.current)+'</b></span><span>יעד: <b>'+fmtVal(g.unit,g.target)+'</b></span><span class="fg-pct">'+p+'%</span></div>'+
+   '<div class="fg-goal-sub">התחלה: '+fmtVal(g.unit,g.start)+' · נוצר: '+g.created+(g.targetDate?' · עד: '+g.targetDate:'')+(g.done?' · הושלם: '+g.doneDate:'')+'</div>';
+  if(!compact){
+    h += '<div class="fg-goal-actions">'+(g.done?'':
+      (reached?'<button class="fg-btn ok" onclick="confirmGoalDone(\''+g.id+'\')">✅ אישור: השגתי</button>':'')+
+      '<button class="fg-btn" onclick="openGoalUpdate(\''+g.id+'\')">📝 עדכן תוצאה</button><button class="fg-btn" onclick="FG_PLAN_ID=\''+g.id+'\';FG_TAB=\'plans\';renderGoals()">📋 תוכנית</button>')+
+      '<button class="fg-btn mute" onclick="openGoalDelete(\''+g.id+'\')">🗑️</button></div>';
+    if((g.history||[]).length>1) h += '<details class="fg-det"><summary>גרף והיסטוריה</summary>'+fgSpark((g.history||[]).map(function(x){ return {d:x.d,v:x.v}; }), g.unit, g.dir==='down')+'</details>';
+  }
+  return h+'</div>';
+}
+function fgFilterBar(){
+  return '<div class="fg-filters"><button class="fg-chip-btn'+(FG_FILTER==='all'?' on':'')+'" onclick="FG_FILTER=\'all\';renderGoals()">הכל</button>'+GOAL_CATS.map(function(c){ return '<button class="fg-chip-btn'+(FG_FILTER===c.key?' on':'')+'" onclick="FG_FILTER=\''+c.key+'\';renderGoals()">'+c.emoji+' '+c.he+'</button>'; }).join('')+'</div>';
+}
+function fgOverview(){
+  const active = FG.goals.filter(function(g){ return !g.done; }), done = FG.goals.filter(function(g){ return g.done; });
+  let h = '<div class="stat-grid"><div class="stat-box"><div class="num">'+active.length+'</div><div class="lbl">יעדים פעילים</div></div><div class="stat-box"><div class="num">'+done.length+'</div><div class="lbl">יעדים שהושלמו</div></div><div class="stat-box"><div class="num">'+FG.tests.length+'</div><div class="lbl">מבחנים שתועדו</div></div><div class="stat-box"><div class="num">'+Object.keys(FG.ach).length+'/'+FG_ACH.length+'</div><div class="lbl">הישגים</div></div></div>';
+  const msgs = fgCoachMessages();
+  h += '<div class="section-label">🤖 מאמן היעדים</div><div class="macro-card">'+(msgs.length? msgs.slice(0,4).map(function(m){ return '<div class="fg-coach">'+fgEsc(m.t)+'</div>'; }).join('') : '<div class="prog-hint" style="margin:0;">הכל מעודכן. המשך כך ועדכן תוצאות אחרי כל מבחן. המאמן מבוסס על הנתונים שתיעדת ולא ממציא תוצאות.</div>')+'<div class="prog-hint" style="margin:8px 0 0;">המאמן הוא מערכת כללים שמנתחת את מה שרשמת. הוא לא יכול לאמת ביצוע בעצמך.</div></div>';
+  h += '<div class="section-label">🎯 היעדים הפעילים</div>';
+  h += active.length? active.sort(function(a,b){ return fgProgress(b)-fgProgress(a); }).slice(0,3).map(function(g){ return fgGoalCard(g,true); }).join('')+'<button class="btn-ghost" onclick="FG_TAB=\'active\';renderGoals()">כל היעדים שלי →</button>' : '<div class="empty-state" style="padding:18px;"><div class="big">אין יעדים פעילים</div>בחר יעד ב"גלה יעדים"</div>';
+  h += '<div class="section-label">🧭 המלצות</div>'+fgRecommend().map(function(r){ return '<div class="fg-rec"><div><b>'+fgEsc(r.c.he)+'</b><div class="prog-hint" style="margin:2px 0 0;">'+fgEsc(r.why)+'</div></div><button class="fg-btn" onclick="openGoalSetup(\''+r.c.id+'\')">התחל</button></div>'; }).join('');
+  const upc = [];
+  active.forEach(function(g){ if(g.dir==='up' && g.unit!=='stage'){ const ms=[1,3,5,10,15,20,30,50,60,100].find(function(m){ return m>g.current && m<=g.target; }); if(ms) upc.push('"'+g.title+'": עוד '+r1(ms-g.current)+' ל-'+ms+' '+(UNITS[g.unit]||'')); } });
+  if(upc.length) h += '<div class="section-label">🏁 אבני דרך הבאות</div><div class="macro-card">'+upc.slice(0,4).map(function(x){ return '<div class="fg-coach">'+fgEsc(x)+'</div>'; }).join('')+'</div>';
+  const recent = [];
+  FG.goals.forEach(function(g){ (g.history||[]).forEach(function(x){ if(x.s!=='start' && (new Date(todayStr()+'T12:00:00')-new Date(x.d+'T12:00:00'))<=14*86400000) recent.push({d:x.d,t:g.title+' → '+fmtVal(g.unit,x.v)}); }); });
+  h += '<div class="section-label">📈 שיפורים אחרונים</div>'+(recent.length? '<div class="macro-card">'+recent.sort(function(a,b){ return a.d<b.d?1:-1; }).slice(0,5).map(function(r){ return '<div class="fg-coach">'+fgEsc(r.d)+' · '+fgEsc(r.t)+'</div>'; }).join('')+'</div>' : '<div class="prog-hint">אין עדיין עדכונים ב-14 הימים האחרונים.</div>');
+  const th = FG.tests.slice().sort(function(a,b){ return a.date<b.date?1:-1; }).slice(0,4);
+  h += '<div class="section-label">🧪 מבחנים אחרונים</div>'+(th.length? '<div class="macro-card">'+th.map(function(t){ const T=FITNESS_TESTS[t.test]; return '<div class="fg-coach">'+fgEsc(t.date)+' · '+T.e+' '+T.he+': <b>'+fmtVal(T.unit,t.value)+'</b></div>'; }).join('')+'</div>' : '<div class="prog-hint">עוד לא בוצעו מבחנים. עבור ללשונית "מבחנים".</div>');
+  const act2 = active.filter(function(g){ return (g.history||[]).length>1; }).slice(0,2);
+  if(act2.length) h += '<div class="section-label">📊 גרפי התקדמות</div>'+act2.map(function(g){ return '<div class="macro-card"><div class="hero-eyebrow">'+fgEsc(g.title)+'</div>'+fgSpark(g.history.map(function(x){ return {d:x.d,v:x.v}; }), g.unit, g.dir==='down')+'</div>'; }).join('');
+  return h;
+}
+function fgDiscover(){
+  let list = GOAL_CATALOG.filter(function(c){ return (FG_FILTER==='all'||c.cat===FG_FILTER) && (!FG_DISC_Q || c.he.indexOf(FG_DISC_Q)>-1); });
+  let h = fgFilterBar()+'<input class="fg-search" type="search" placeholder="חיפוש יעד..." value="'+fgEsc(FG_DISC_Q)+'" oninput="FG_DISC_Q=this.value;fgRenderDiscoverList()">';
+  h += '<div id="fgDiscList">'+fgDiscoverList(list)+'</div>';
+  return h;
+}
+function fgDiscoverList(list){
+  if(!list.length) return '<div class="empty-state" style="padding:18px;"><div class="big">אין תוצאות</div></div>';
+  let h = ''; GOAL_CATS.forEach(function(cat){
+    const items = list.filter(function(c){ return c.cat===cat.key; }); if(!items.length) return;
+    h += '<div class="section-label">'+cat.emoji+' '+cat.he+'</div>'+items.map(function(c){
+      const has = fgActiveHas(c.id), done = FG.goals.some(function(g){ return g.key===c.id && g.done; });
+      return '<div class="fg-rec"><div><b>'+fgEsc(c.he)+'</b>'+(done?' <span class="fg-chip ok">הושלם</span>':'')+'</div><button class="fg-btn'+(has?' mute':'')+'" '+(has?'disabled':'onclick="openGoalSetup(\''+c.id+'\')"')+'>'+(has?'פעיל':'בחר')+'</button></div>';
+    }).join('');
+  });
+  return h;
+}
+function fgRenderDiscoverList(){
+  const list = GOAL_CATALOG.filter(function(c){ return (FG_FILTER==='all'||c.cat===FG_FILTER) && (!FG_DISC_Q || c.he.indexOf(FG_DISC_Q)>-1); });
+  const el = document.getElementById('fgDiscList'); if(el) el.innerHTML = fgDiscoverList(list);
+}
+function fgActive(){
+  let list = FG.goals.filter(function(g){ return !g.done && (FG_FILTER==='all'||g.cat===FG_FILTER); });
+  list.sort(function(a,b){ return FG_SORT==='progress'? fgProgress(b)-fgProgress(a) : (FG_SORT==='date'? (a.created<b.created?1:-1) : a.title.localeCompare(b.title,'he')); });
+  const done = FG.goals.filter(function(g){ return g.done && (FG_FILTER==='all'||g.cat===FG_FILTER); });
+  let h = fgFilterBar()+'<div class="fg-sort">מיון: <select onchange="FG_SORT=this.value;renderGoals()"><option value="progress" '+(FG_SORT==='progress'?'selected':'')+'>לפי התקדמות</option><option value="date" '+(FG_SORT==='date'?'selected':'')+'>לפי תאריך יצירה</option><option value="name" '+(FG_SORT==='name'?'selected':'')+'>לפי שם</option></select></div>';
+  h += list.length? list.map(function(g){ return fgGoalCard(g); }).join('') : '<div class="empty-state" style="padding:18px;"><div class="big">אין יעדים פעילים</div>לחץ על "גלה יעדים" כדי להתחיל</div>';
+  if(done.length) h += '<div class="section-label">✅ הושלמו</div>'+done.map(function(g){ return fgGoalCard(g,true); }).join('');
+  return h;
+}
+function fgTests(){
+  let h = '<div class="prog-hint">בחר מבחן, קרא את הוראות הביצוע הבטוח, ובצע אותו בכל פעם באותה צורה כדי שהשוואה תהיה אמינה.</div><div class="fg-filters">'+Object.keys(FITNESS_TESTS).map(function(k){ return '<button class="fg-chip-btn'+(FG_TEST_SEL===k?' on':'')+'" onclick="FG_TEST_SEL=\''+k+'\';renderGoals()">'+FITNESS_TESTS[k].e+' '+FITNESS_TESTS[k].he+'</button>'; }).join('')+'</div>';
+  const t = FITNESS_TESTS[FG_TEST_SEL], hist = testHistory(FG_TEST_SEL);
+  h += '<div class="macro-card"><div class="hero-eyebrow">'+t.e+' '+t.he+' · איך מבצעים</div><ol class="fg-list">'+t.how.map(function(x){ return '<li>'+fgEsc(x)+'</li>'; }).join('')+'</ol><button class="btn-big" style="margin-top:12px;" onclick="openTestForm(\''+FG_TEST_SEL+'\')">➕ תעד תוצאה</button></div>';
+  h += '<div class="section-label">📈 היסטוריה ושיפור</div>';
+  if(!hist.length) h += '<div class="prog-hint">עדיין לא תועד מבחן כזה.</div>';
+  else {
+    h += '<div class="macro-card">'+fgSpark(hist.map(function(x){ return {d:x.date,v:x.value}; }), t.unit, t.dir==='down')+'</div>';
+    h += hist.slice().reverse().map(function(x,i,arr){ const prev = arr[i+1]; let d=''; if(prev){ const diff = x.value-prev.value; const better = t.dir==='down'? diff<0 : diff>0; d = '<span class="fg-delta '+(diff===0?'':(better?'up':'dn'))+'">'+(diff>0?'+':'')+(t.unit==='time'? fmtTime(Math.abs(diff)).replace(/^/,diff<0?'-':'+') : r1(diff))+'</span>'; }
+      return '<div class="fg-test-row"><div><b>'+fmtVal(t.unit,x.value)+'</b>'+(x.dist?' · '+x.dist+' ק״מ':'')+' '+d+'<div class="fg-goal-sub">'+fgEsc(x.date)+(x.note?' · '+fgEsc(x.note):'')+'</div></div><button class="fg-btn mute" onclick="deleteTest(\''+x.id+'\')">🗑️</button></div>'; }).join('');
+  }
+  return h;
+}
+function fgAch(){
+  let h = '<div class="prog-hint">אוסף הגביעים שלך. הישג נפתח רק לפי נתונים שתועדו בפועל.</div><div class="achv-grid">'+FG_ACH.map(function(a){ const got = FG.ach[a.id]; return '<div class="achv-badge '+(got?'':'locked')+'" '+(got?'onclick="fgCelebrate(\''+a.e+'\',\''+a.he+'\')"':'')+'><div class="achv-emoji">'+a.e+'</div><div class="achv-label">'+a.he+'</div>'+(got?'<div class="fg-goal-sub">'+got+'</div>':'')+'</div>'; }).join('')+'</div>';
+  const mastered = SKILLS.filter(function(s){ return (FG.skills[s.id]&&FG.skills[s.id].stage)>=s.steps.length; });
+  h += '<div class="section-label">🎖️ מיומנויות שנשלטו</div>'+(mastered.length? '<div class="achv-grid">'+mastered.map(function(s){ return '<div class="achv-badge"><div class="achv-emoji">'+(s.ach.split(' ')[0])+'</div><div class="achv-label">'+fgEsc(s.he)+'</div></div>'; }).join('')+'</div>' : '<div class="prog-hint">שלוט במיומנות (בלשונית גוף ← מיומנויות) כדי לקבל גביע.</div>');
+  return h;
+}
+function fgPlans(){
+  const active = FG.goals.filter(function(g){ return !g.done; });
+  if(!active.length) return '<div class="empty-state" style="padding:18px;"><div class="big">אין עדיין יעד פעיל</div>בחר יעד כדי לקבל תוכנית אימון מותאמת.</div>';
+  if(!FG_PLAN_ID || !active.some(function(g){ return g.id===FG_PLAN_ID; })) FG_PLAN_ID = active[0].id;
+  const g = active.find(function(x){ return x.id===FG_PLAN_ID; });
+  return '<label class="fg-field"><span>בחר יעד</span><select onchange="FG_PLAN_ID=this.value;renderGoals()">'+active.map(function(x){ return '<option value="'+x.id+'" '+(x.id===FG_PLAN_ID?'selected':'')+'>'+fgEsc(x.title)+'</option>'; }).join('')+'</select></label>'+renderPlan(g);
+}
+async function renderGoals(){
+  await fgLoad();
+  const box = document.getElementById('fgBody'); if(!box) return;
+  document.getElementById('fgTabs').innerHTML = FG_TABS.map(function(t){ return '<button class="fg-tab'+(FG_TAB===t[0]?' on':'')+'" onclick="FG_TAB=\''+t[0]+'\';renderGoals();window.scrollTo(0,0)">'+t[1]+'</button>'; }).join('');
+  const fn = {overview:fgOverview,discover:fgDiscover,active:fgActive,tests:fgTests,ach:fgAch,custom:renderCustomForm,plans:fgPlans}[FG_TAB];
+  box.innerHTML = fn();
+  fgCheckAchievements(true);
+}
+/* ===================== BODY & PERFORMANCE ===================== */
+let BODY_TAB='dash', BODY_MUSCLE=null, BODY_SKILL=null, BODY_VIEW='f', M_Q='', M_GRP='all', M_EXT='gym', S_Q='', S_CAT='all', S_STATUS='all', T_CAT='all', T_SEL=null, VS_OPEN=null;
+const BODY_TABS = [['dash','דשבורד'],['muscles','שרירים'],['fat','ירידה בשומן'],['horm','הורמונלי'],['vshape','V-Shape'],['skills','מיומנויות'],['tree','עץ מיומנויות'],['mob','גמישות']];
+function ytLink(q){ return 'https://www.youtube.com/results?search_query='+encodeURIComponent(q); }
+function bodyNav(tab){ BODY_TAB=tab; BODY_MUSCLE=null; BODY_SKILL=null; renderBody(); window.scrollTo(0,0); }
+
+/* ---------- SVG anatomy ---------- */
+function bodySilhouette(){
+  return '<g class="bs-base"><circle cx="100" cy="30" r="16"/><rect x="93" y="44" width="14" height="14" rx="4"/>'+
+  '<path d="M68 60 Q100 52 132 60 L140 78 L134 120 L129 190 L71 190 L66 120 L60 78 Z"/>'+
+  '<ellipse cx="47" cy="112" rx="10" ry="38"/><ellipse cx="153" cy="112" rx="10" ry="38"/>'+
+  '<ellipse cx="38" cy="168" rx="8" ry="30"/><ellipse cx="162" cy="168" rx="8" ry="30"/>'+
+  '<rect x="72" y="186" width="56" height="22" rx="8"/>'+
+  '<ellipse cx="82" cy="250" rx="17" ry="52"/><ellipse cx="118" cy="250" rx="17" ry="52"/>'+
+  '<ellipse cx="79" cy="342" rx="12" ry="46"/><ellipse cx="121" cy="342" rx="12" ry="46"/></g>';
+}
+function muscleShapes(m, cls, extra){
+  return m.shapes.map(function(s){
+    const cx=s[0],cy=s[1],rx=s[2],ry=s[3],rot=s[4]||0;
+    let out = '<ellipse class="'+cls+'" '+extra+' cx="'+cx+'" cy="'+cy+'" rx="'+rx+'" ry="'+ry+'" transform="rotate('+rot+' '+cx+' '+cy+')"/>';
+    if(cx!==100) out += '<ellipse class="'+cls+'" '+extra+' cx="'+(200-cx)+'" cy="'+cy+'" rx="'+rx+'" ry="'+ry+'" transform="rotate('+(-rot)+' '+(200-cx)+' '+cy+')"/>';
+    return out;
+  }).join('');
+}
+function bodySVG(view, opts){
+  opts = opts||{}; const hi = opts.hi||null, heat = opts.heat||{};
+  let g = '';
+  MUSCLES.filter(function(m){ return m.view===view; }).forEach(function(m){
+    const isHi = hi===m.id, h = heat[m.id]||0;
+    const op = hi ? (isHi?0.95:0.15) : (0.25+0.6*h);
+    const style = 'style="fill:var(--accent);fill-opacity:'+op+';stroke:'+(isHi?'#fff':'rgba(255,255,255,.25)')+';stroke-width:'+(isHi?1.6:0.6)+';"';
+    g += '<g '+(opts.click?'onclick="openMuscle(\''+m.id+'\')" style="cursor:pointer"':'')+'><title>'+fgEsc(m.he)+'</title>'+muscleShapes(m,'bs-m',style)+'</g>';
+  });
+  return '<svg class="bs-svg" viewBox="0 0 200 400" role="img" aria-label="איור אנטומי">'+bodySilhouette()+g+'<text x="100" y="396" text-anchor="middle" class="bs-lbl">'+(view==='f'?'מבט קדמי':'מבט אחורי')+'</text></svg>';
+}
+
+/* ---------- training data per muscle ---------- */
+function nameCatMap(){
+  const map = {}; if(typeof SESSIONS==='undefined') return map;
+  Object.keys(SESSIONS).forEach(function(d){ Object.keys(SESSIONS[d].exercises||{}).forEach(function(n){ const ex = SESSIONS[d].exercises[n]; if(ex.catKey) map[n]=ex.catKey; }); });
+  return map;
+}
+function muscleMatch(m, name, cat){
+  if(cat && m.cats.indexOf(cat)>-1) return m.sub ? m.kw.test(name) : true;
+  if(!cat) return m.kw.test(name);
+  return false;
+}
+function muscleSessions(m){
+  const out = []; if(typeof SESSIONS==='undefined') return out;
+  Object.keys(SESSIONS).sort().forEach(function(d){
+    const s = SESSIONS[d]; let sets=0; const names=[];
+    Object.keys(s.exercises||{}).forEach(function(n){ const ex = s.exercises[n]; if(muscleMatch(m,n,ex.catKey)){ const k=(ex.sets||[]).filter(function(x){ return x.done; }).length; if(k){ sets+=k; names.push(n); } } });
+    if(sets) out.push({date:d,sets:sets,names:names});
+  });
+  return out;
+}
+function muscleManual(m){
+  const out = []; if(typeof EX_MANUAL_LOG==='undefined') return out;
+  Object.keys(EX_MANUAL_LOG).forEach(function(n){ if(m.kw.test(n)) (EX_MANUAL_LOG[n]||[]).forEach(function(e){ out.push({date:e.date,name:n,weight:e.weight,reps:e.reps,sets:(e.sets&&e.sets.length)||1}); }); });
+  return out.sort(function(a,b){ return a.date<b.date?1:-1; });
+}
+function musclePRs(m){
+  const out = []; if(typeof PRS==='undefined') return out; const nc = nameCatMap();
+  Object.keys(PRS).forEach(function(n){ if(muscleMatch(m,n,nc[n])) out.push({name:n,weight:PRS[n].weight}); });
+  return out.sort(function(a,b){ return b.weight-a.weight; });
+}
+function weekStartDate(offsetWeeks){ const d=new Date(); d.setHours(12,0,0,0); d.setDate(d.getDate()-d.getDay()+7*(offsetWeeks||0)); return d; }
+function muscleWeekDays(m){
+  const sess = muscleSessions(m), start = weekStartDate(0), arr=[0,0,0,0,0,0,0];
+  sess.forEach(function(s){ const d=new Date(s.date+'T12:00:00'); const diff=Math.round((d-start)/86400000); if(diff>=0&&diff<7) arr[diff]+=s.sets; });
+  return arr;
+}
+function muscleWeeklySeries(m, weeks){
+  const sess = muscleSessions(m), out=[];
+  for(let w=weeks-1; w>=0; w--){
+    const st = weekStartDate(-w), en = new Date(st); en.setDate(en.getDate()+7); let n=0;
+    sess.forEach(function(s){ const d=new Date(s.date+'T12:00:00'); if(d>=st && d<en) n+=s.sets; });
+    out.push({d:todayStr(st).slice(5),v:n});
+  }
+  return out;
+}
+function barChart(series){
+  const mx = Math.max(1, Math.max.apply(null, series.map(function(s){ return s.v; })));
+  return '<div class="fg-bars">'+series.map(function(s){ return '<div class="fg-bar-col"><div class="fg-bar-v">'+(s.v||'')+'</div><div class="fg-bar-b" style="height:'+Math.round(s.v/mx*70)+'px"></div><div class="fg-bar-l">'+fgEsc(s.d)+'</div></div>'; }).join('')+'</div>';
+}
+function muscleHeat(){
+  const heat={}; MUSCLES.forEach(function(m){ const sum = muscleWeekDays(m).reduce(function(a,b){ return a+b; },0); heat[m.id]=Math.min(1,sum/10); }); return heat;
+}
+
+/* ---------- muscles ---------- */
+async function openMuscle(id){ await fgLoad(); BODY_TAB='muscles'; BODY_MUSCLE=id; M_EXT='gym'; if(!FG.visited[id]){ FG.visited[id]=todayStr(); fgSave('visited'); } renderBody(); window.scrollTo(0,0); }
+const demoOpen = {};
+function toggleDemo(sceneId, pattern){
+  const el = document.getElementById(sceneId); if(!el) return;
+  if(el.style.display==='block'){ el.style.display='none'; return; }
+  el.style.display='block';
+  if(typeof initExerciseScene==='function') initExerciseScene(sceneId, pattern||'press');
+  if(typeof THREE==='undefined') el.innerHTML = '<div class="prog-hint" style="padding:14px;">ההדגמה התלת-ממדית דורשת חיבור לאינטרנט.</div>';
+}
+function techBlock(prefix, items, pattern){
+  return items.map(function(t,i){ const sid = prefix+'-'+i;
+    return '<div class="fg-tech"><div class="fg-tech-h"><b>'+fgEsc(t[0])+'</b></div><div class="prog-hint" style="margin:4px 0 8px;">'+fgEsc(t[1])+'</div>'+
+    '<div class="fg-goal-actions"><button class="fg-btn" onclick="toggleDemo(\''+sid+'\',\''+(pattern||'press')+'\')">▶ הדגמה</button><a class="fg-btn" target="_blank" rel="noopener" href="'+ytLink(t[0]+' proper form technique')+'">🔎 סרטוני הדרכה</a><button class="fg-btn" onclick="showExerciseLogger(\''+t[0].replace(/'/g,"\\'")+'\')">📝 תעד</button></div><div class="tech-3d-wrap" id="'+sid+'" style="display:none;"></div></div>'; }).join('');
+}
+function renderMuscleList(){
+  const q = M_Q.trim().toLowerCase();
+  const list = MUSCLES.filter(function(m){ return (M_GRP==='all'||m.grp===M_GRP) && (!q || m.he.toLowerCase().indexOf(q)>-1 || m.en.toLowerCase().indexOf(q)>-1); });
+  return list.length ? list.map(function(m){ const trained = muscleWeekDays(m).reduce(function(a,b){return a+b;},0);
+    return '<div class="fg-rec" onclick="openMuscle(\''+m.id+'\')" style="cursor:pointer"><div><b>'+fgEsc(m.he)+'</b> '+(FG.visited[m.id]?'<span class="fg-chip">נצפה</span>':'')+'<div class="prog-hint" style="margin:2px 0 0;">'+fgEsc(m.en)+(trained?' · '+trained+' סטים השבוע':'')+'</div></div><span class="chevron">‹</span></div>'; }).join('')
+    : '<div class="empty-state" style="padding:18px;"><div class="big">לא נמצאו שרירים</div></div>';
+}
+function bodyMuscles(){
+  if(BODY_MUSCLE) return muscleDetail(MUSCLE_BY_ID[BODY_MUSCLE]);
+  const heat = muscleHeat();
+  return '<div class="prog-hint">לחץ על שריר באיור או ברשימה. הצבע מראה כמה סטים עשית לשריר בשבוע הנוכחי (מתוך האימונים שתיעדת).</div>'+
+   '<div class="fg-filters"><button class="fg-chip-btn'+(BODY_VIEW==='f'?' on':'')+'" onclick="BODY_VIEW=\'f\';renderBody()">מבט קדמי</button><button class="fg-chip-btn'+(BODY_VIEW==='b'?' on':'')+'" onclick="BODY_VIEW=\'b\';renderBody()">מבט אחורי</button></div>'+
+   '<div class="macro-card" style="text-align:center;">'+bodySVG(BODY_VIEW,{click:true,heat:heat})+'</div>'+
+   '<input class="fg-search" type="search" placeholder="חיפוש שריר (עברית/English)..." value="'+fgEsc(M_Q)+'" oninput="M_Q=this.value;document.getElementById(\'mList\').innerHTML=renderMuscleList()">'+
+   '<div class="fg-filters"><button class="fg-chip-btn'+(M_GRP==='all'?' on':'')+'" onclick="M_GRP=\'all\';renderBody()">הכל (24)</button><button class="fg-chip-btn'+(M_GRP==='upper'?' on':'')+'" onclick="M_GRP=\'upper\';renderBody()">גוף עליון (18)</button><button class="fg-chip-btn'+(M_GRP==='lower'?' on':'')+'" onclick="M_GRP=\'lower\';renderBody()">גוף תחתון (6)</button></div>'+
+   '<div id="mList">'+renderMuscleList()+'</div>';
+}
+function muscleDetail(m){
+  const days = muscleWeekDays(m), hist = muscleSessions(m).slice(-5).reverse(), man = muscleManual(m).slice(0,5), prs = musclePRs(m);
+  const exTabs = [['gym','חדר כושר',m.gym],['home','בבית',m.home],['cali','קליסטניקס',m.cali],['sec','משניים',m.sec]];
+  const cur = exTabs.find(function(e){ return e[0]===M_EXT; }) || exTabs[0];
+  const dn = ['א׳','ב׳','ג׳','ד׳','ה׳','ו׳','ש׳'];
+  let h = '<button class="btn-ghost" style="margin:0 0 12px;" onclick="BODY_MUSCLE=null;renderBody()">← כל השרירים</button>'+
+   '<h2 class="display" style="font-size:28px;margin:0 0 2px;">'+fgEsc(m.he)+'</h2><div class="prog-hint">'+fgEsc(m.en)+'</div>'+
+   '<div class="macro-card" style="text-align:center;">'+bodySVG(m.view,{hi:m.id})+'<div class="prog-hint" style="margin:4px 0 0;">'+(m.view==='f'?'השריר מסומן בחזית הגוף':'השריר מסומן בגב הגוף')+'</div></div>'+
+   '<div class="macro-card"><div class="hero-eyebrow">📍 מיקום</div><p class="fg-p">'+fgEsc(m.where)+'</p><div class="hero-eyebrow" style="margin-top:10px;">⚙️ תפקיד עיקרי</div><p class="fg-p">'+fgEsc(m.func)+'</p></div>'+
+   '<div class="section-label">🏋️ תרגילים</div><div class="fg-filters">'+exTabs.map(function(e){ return '<button class="fg-chip-btn'+(M_EXT===e[0]?' on':'')+'" onclick="M_EXT=\''+e[0]+'\';renderBody()">'+e[1]+'</button>'; }).join('')+'</div>'+
+   '<div class="macro-card"><ul class="fg-list">'+cur[2].map(function(x){ return '<li>'+fgEsc(x)+' <a class="fg-mini" target="_blank" rel="noopener" href="'+ytLink(x+' exercise form')+'">🔎</a></li>'; }).join('')+'</ul></div>'+
+   '<div class="section-label">🧰 ציוד מומלץ</div><div class="fg-filters">'+m.equip.map(function(x){ return '<span class="fg-chip">'+fgEsc(x)+'</span>'; }).join('')+'</div>'+
+   '<div class="section-label">🎬 טכניקה והדגמות</div>'+techBlock('mt-'+m.id, m.tech, m.pattern)+
+   '<div class="section-label">⚠️ טעויות נפוצות</div><div class="macro-card"><ul class="fg-list">'+m.mistakes.map(function(x){ return '<li>'+fgEsc(x)+'</li>'; }).join('')+'</ul></div>'+
+   '<div class="section-label">🔄 תרגילים חלופיים</div><div class="macro-card"><ul class="fg-list">'+m.alt.map(function(a){ return '<li>'+fgEsc(a[0])+' ⇄ '+fgEsc(a[1])+'</li>'; }).join('')+'</ul></div>'+
+   '<div class="section-label">🔗 שרירים קשורים</div><div class="fg-filters">'+m.rel.map(function(r){ return '<button class="fg-chip-btn" onclick="openMuscle(\''+r+'\')">'+fgEsc(MUSCLE_BY_ID[r].he)+'</button>'; }).join('')+'</div>'+
+   '<div class="section-label">📅 סקירה שבועית</div><div class="macro-card"><div class="fg-bars">'+days.map(function(v,i){ const mx=Math.max(1,Math.max.apply(null,days)); return '<div class="fg-bar-col"><div class="fg-bar-v">'+(v||'')+'</div><div class="fg-bar-b" style="height:'+Math.round(v/mx*60)+'px"></div><div class="fg-bar-l">'+dn[i]+'</div></div>'; }).join('')+'</div><div class="prog-hint" style="margin:6px 0 0;">סטים שבוצעו לשריר זה בכל יום השבוע.</div></div>'+
+   '<div class="section-label">📈 גרף 8 שבועות</div><div class="macro-card">'+barChart(muscleWeeklySeries(m,8))+'<div class="prog-hint" style="margin:6px 0 0;">סטים לשבוע.</div></div>'+
+   '<div class="section-label">🏆 שיאים אישיים</div>'+(prs.length? '<div class="macro-card">'+prs.slice(0,6).map(function(p){ return '<div class="fg-coach">'+fgEsc(p.name)+': <b>'+p.weight+' ק״ג</b></div>'; }).join('')+'</div>' : '<div class="prog-hint">עדיין אין שיאים שמתאימים לשריר זה. שיאים נרשמים באימונים.</div>')+
+   '<div class="section-label">🕘 היסטוריית אימונים</div>'+((hist.length||man.length)? '<div class="macro-card">'+hist.map(function(s){ return '<div class="fg-coach">'+fgEsc(s.date)+' · '+s.sets+' סטים · '+fgEsc(s.names.slice(0,3).join(', '))+'</div>'; }).join('')+man.map(function(e){ return '<div class="fg-coach">'+fgEsc(e.date)+' · '+fgEsc(e.name)+' · '+e.weight+'×'+e.reps+' (יומן)</div>'; }).join('')+'</div>' : '<div class="prog-hint">עוד לא בוצעו אימונים שמתאימים לשריר זה.</div>');
+  return h;
+}
+
+/* ---------- fat loss & health ---------- */
+function habitDays(n){ const out=[]; for(let i=n-1;i>=0;i--){ const d=new Date(); d.setHours(12,0,0,0); d.setDate(d.getDate()-i); out.push(todayStr(d)); } return out; }
+async function toggleHabit(k){ const d=todayStr(); FG.habits[d]=FG.habits[d]||{}; FG.habits[d][k]=!FG.habits[d][k]; await fgSave('habits'); renderBody(); }
+function habitStreak(){ let s=0; const days=habitDays(60).reverse(); for(let i=0;i<days.length;i++){ const h=FG.habits[days[i]]; const n=h?Object.keys(h).filter(function(k){return h[k];}).length:0; if(n>=3) s++; else if(i===0) continue; else break; } return s; }
+function habitWeekPct(){ let c=0; habitDays(7).forEach(function(d){ const h=FG.habits[d]||{}; HABITS.forEach(function(x){ if(h[x.k]) c++; }); }); return Math.round(c/(7*HABITS.length)*100); }
+function bodyFat(){
+  const today = FG.habits[todayStr()]||{}, days = habitDays(7);
+  let h = '<div class="macro-card"><div class="hero-eyebrow">ℹ️ לפני שמתחילים</div><p class="fg-p">הדף הזה הוא מידע כללי ולא תוכנית ירידה במשקל או דיאטה. לא כולל יעדי קלוריות או אחוזי שומן. אם יש מצב רפואי, הריון, או קושי עם אוכל, כדאי לפנות לרופא/ה או לדיאטנ/ית.</p></div>';
+  h += FATLOSS_SECTIONS.map(function(s){ return '<div class="meal-day"><div class="meal-day-head" onclick="this.parentNode.classList.toggle(\'open\')"><span class="meal-day-title">'+s.t+'</span><span class="chevron">▾</span></div><div class="meal-day-body"><p class="fg-p">'+s.b+'</p></div></div>'; }).join('');
+  h += '<div class="section-label">🏃 אפשרויות אימון</div>'+FATLOSS_WORKOUTS.map(function(w){ return '<div class="fg-rec"><div><b>'+w.e+' '+w.n+'</b><div class="prog-hint" style="margin:2px 0 0;">'+w.d+'</div></div></div>'; }).join('');
+  h += '<div class="section-label">✅ מעקב הרגלים בריאים</div><div class="macro-card"><div class="prog-hint" style="margin-top:0;">סמן מה עשית היום. אין ניקוד, רק עקביות.</div>'+HABITS.map(function(x){ return '<label class="fg-habit"><input type="checkbox" '+(today[x.k]?'checked':'')+' onchange="toggleHabit(\''+x.k+'\')"><span>'+x.e+' '+x.t+'</span></label>'; }).join('')+
+   '<div class="fg-week">'+days.map(function(d){ const hh=FG.habits[d]||{}; const n=HABITS.filter(function(x){ return hh[x.k]; }).length; return '<div class="fg-day" title="'+d+'"><div class="fg-day-b" style="height:'+Math.round(n/HABITS.length*44)+'px"></div><div class="fg-bar-l">'+d.slice(8)+'</div></div>'; }).join('')+'</div>'+
+   '<div class="prog-hint" style="margin:6px 0 0;">7 ימים אחרונים: '+habitWeekPct()+'% · רצף ימים עם 3 הרגלים לפחות: '+habitStreak()+'</div></div>';
+  return h;
+}
+/* ---------- hormonal ---------- */
+function bodyHorm(){
+  let h = '<div class="macro-card"><div class="hero-eyebrow">ℹ️ מידע חינוכי</div><p class="fg-p">הדף הזה מסביר מושגים. הוא לא מאבחן, לא מבטיח העלאת טסטוסטרון בשום אימון, מזון או תוסף, ולא מחליף רופא.</p></div>';
+  h += HORMONE_SECTIONS.map(function(s){ return '<div class="meal-day"><div class="meal-day-head" onclick="this.parentNode.classList.toggle(\'open\')"><span class="meal-day-title">'+s.t+'</span><span class="chevron">▾</span></div><div class="meal-day-body"><p class="fg-p">'+s.b+'</p></div></div>'; }).join('');
+  h += '<div class="section-label">🌱 התבגרות</div><div class="macro-card"><p class="fg-p">'+HORMONE_TEEN+'</p></div>';
+  h += '<div class="section-label">🚫 תוספים והורמונים</div><div class="macro-card"><ul class="fg-list">'+HORMONE_WARN.map(function(x){ return '<li>'+x+'</li>'; }).join('')+'</ul></div>';
+  return h;
+}
+/* ---------- V-shape ---------- */
+function lastLog(name){ if(typeof EX_MANUAL_LOG==='undefined') return null; const k=Object.keys(EX_MANUAL_LOG).find(function(n){ return n.toLowerCase().replace(/s$/,'')===name.toLowerCase().replace(/s$/,'').replace(/ \(.*\)/,''); }); const a=k&&EX_MANUAL_LOG[k]; return a&&a.length? a[a.length-1] : null; }
+function bodyVShape(){
+  let h = '<div class="macro-card"><div class="hero-eyebrow">🎯 מטרה</div><p class="fg-p">פיתוח מאוזן, כוח, יציבה וביצועים. לא רודפים אחרי מידות או מראה אידיאלי. התקדם בהדרגה ושמור על טכניקה טובה.</p></div>';
+  h += VSHAPE_INTRO.map(function(x){ return '<div class="fg-rec"><div><b>'+x[0]+'</b><div class="prog-hint" style="margin:2px 0 0;">'+fgEsc(x[1])+'</div></div></div>'; }).join('');
+  h += VSHAPE_COLLECTIONS.map(function(c){ return '<div class="section-label">'+c.t+'</div>'+techBlock('vs-'+c.k, c.items, c.pat).replace(/(<div class="fg-tech-h"><b>[^<]*<\/b>)/g,'$1'); }).join('');
+  h += '<div class="section-label">📈 מעקב התקדמות</div><div class="prog-hint">לחץ "תעד" ליד תרגיל כדי לרשום משקל וחזרות. הרשומות מופיעות ביומן ובעמוד השריר המתאים.</div>';
+  return h;
+}
+
+/* ---------- skills ---------- */
+function skillStage(id){ return (FG.skills[id]&&FG.skills[id].stage)||0; }
+function skillMastered(s){ return skillStage(s.id)>=s.steps.length; }
+function skillUnlocked(s){ return s.pre.every(function(p){ return skillMastered(SKILL_BY_ID[p]); }); }
+function skillStatus(s){ const st=skillStage(s.id); return st>=s.steps.length?'mastered':(st>0?'learning':(skillUnlocked(s)?'open':'locked')); }
+const STATUS_HE = {mastered:'נשלט',learning:'בלמידה',open:'פתוח',locked:'נעול'};
+function stars(n){ return '★★★★★'.slice(0,n)+'☆☆☆☆☆'.slice(0,5-n); }
+function skillCard(s){
+  const st = skillStage(s.id), p = Math.round(st/s.steps.length*100), status = skillStatus(s);
+  return '<div class="fg-skill '+status+'" onclick="openSkill(\''+s.id+'\')"><div class="fg-goal-top"><span class="fg-goal-title">'+fgEsc(s.he)+'</span><span class="fg-chip '+(status==='mastered'?'ok':'')+'">'+STATUS_HE[status]+(status==='locked'?' 🔒':'')+'</span></div><div class="fg-goal-sub">'+stars(s.diff)+' · שלב '+st+'/'+s.steps.length+'</div><div class="fg-bar"><div class="fg-bar-fill" style="width:'+p+'%"></div></div></div>';
+}
+async function openSkill(id){ await fgLoad(); BODY_TAB='skills'; BODY_SKILL=id; renderBody(); window.scrollTo(0,0); }
+async function setSkillStage(id, stage){
+  const s = SKILL_BY_ID[id]; FG.skills[id] = FG.skills[id]||{stage:0,hist:[]};
+  const prev = FG.skills[id].stage; if(stage===prev) stage = stage-1; if(stage<0) stage=0;
+  FG.skills[id].stage = stage; FG.skills[id].hist.push({d:todayStr(),stage:stage}); await fgSave('skills');
+  FG.goals.forEach(function(g){ if(!g.done && g.skill===id && g.unit==='stage' && stage>g.current){ g.current=stage; g.history=g.history||[]; g.history.push({d:todayStr(),v:stage,s:'skill'}); } });
+  await fgSave('goals');
+  if(stage>=s.steps.length && prev<s.steps.length) fgCelebrate(s.ach.split(' ')[0]||'🏆','שלטת ב: '+s.he);
+  await fgCheckAchievements(); renderBody();
+}
+function bodySkills(){
+  if(BODY_SKILL) return skillDetail(SKILL_BY_ID[BODY_SKILL]);
+  const q = S_Q.trim().toLowerCase();
+  let list = SKILLS.filter(function(s){ return (S_CAT==='all'||s.cat===S_CAT) && (S_STATUS==='all'||skillStatus(s)===S_STATUS) && (!q || s.he.toLowerCase().indexOf(q)>-1 || s.en.toLowerCase().indexOf(q)>-1); });
+  let h = '<input class="fg-search" type="search" placeholder="חיפוש מיומנות..." value="'+fgEsc(S_Q)+'" oninput="S_Q=this.value;document.getElementById(\'sList\').innerHTML=bodySkillList()">'+
+   '<div class="fg-filters"><button class="fg-chip-btn'+(S_CAT==='all'?' on':'')+'" onclick="S_CAT=\'all\';renderBody()">הכל</button>'+SKILL_CATS.map(function(c){ return '<button class="fg-chip-btn'+(S_CAT===c.key?' on':'')+'" onclick="S_CAT=\''+c.key+'\';renderBody()">'+c.emoji+' '+c.he+'</button>'; }).join('')+'</div>'+
+   '<div class="fg-filters">'+[['all','כל הסטטוסים'],['learning','בלמידה'],['open','פתוחות'],['locked','נעולות'],['mastered','נשלטות']].map(function(x){ return '<button class="fg-chip-btn'+(S_STATUS===x[0]?' on':'')+'" onclick="S_STATUS=\''+x[0]+'\';renderBody()">'+x[1]+'</button>'; }).join('')+'</div>'+
+   '<div id="sList">'+bodySkillList()+'</div>';
+  return h;
+}
+function bodySkillList(){
+  const q = S_Q.trim().toLowerCase();
+  const list = SKILLS.filter(function(s){ return (S_CAT==='all'||s.cat===S_CAT) && (S_STATUS==='all'||skillStatus(s)===S_STATUS) && (!q || s.he.toLowerCase().indexOf(q)>-1 || s.en.toLowerCase().indexOf(q)>-1); });
+  if(!list.length) return '<div class="empty-state" style="padding:18px;"><div class="big">לא נמצאו מיומנויות</div></div>';
+  let h=''; SKILL_CATS.forEach(function(c){ const items=list.filter(function(s){ return s.cat===c.key; }); if(items.length) h+='<div class="section-label">'+c.emoji+' '+c.he+'</div>'+items.map(skillCard).join(''); });
+  return h;
+}
+function skillDetail(s){
+  const st = skillStage(s.id), status = skillStatus(s), hist = ((FG.skills[s.id]&&FG.skills[s.id].hist)||[]).slice().reverse().slice(0,6);
+  let h = '<button class="btn-ghost" style="margin:0 0 12px;" onclick="BODY_SKILL=null;renderBody()">← כל המיומנויות</button><h2 class="display" style="font-size:28px;margin:0 0 2px;">'+fgEsc(s.he)+'</h2><div class="prog-hint">'+fgEsc(s.en)+' · קושי '+stars(s.diff)+' · '+STATUS_HE[status]+'</div>';
+  h += '<div class="macro-card"><p class="fg-p">'+fgEsc(s.desc)+'</p></div>';
+  h += '<div class="section-label">🔗 דרישות קדם</div>'+(s.pre.length? '<div class="fg-filters">'+s.pre.map(function(p){ const ps=SKILL_BY_ID[p]; return '<button class="fg-chip-btn'+(skillMastered(ps)?' on':'')+'" onclick="openSkill(\''+p+'\')">'+(skillMastered(ps)?'✅ ':'🔒 ')+fgEsc(ps.he)+'</button>'; }).join('')+'</div>'+(skillUnlocked(s)?'':'<div class="prog-hint">מומלץ להשלים קודם את הדרישות המסומנות 🔒. אפשר להתחיל גם בלעדיהן אם כבר יש לך את היכולת.</div>') : '<div class="prog-hint">אין דרישות קדם.</div>');
+  h += '<div class="section-label">🪜 התקדמות שלב אחר שלב</div><div class="prog-hint">סמן שלב רק אחרי שביצעת אותו נקי ויציב. לחיצה על השלב האחרון שסימנת מבטלת אותו.</div>';
+  const next = Math.min(st+1, s.steps.length);
+  h += s.steps.map(function(x,i){ const n=i+1, done=n<=st, isNext=(n===next&&st<s.steps.length); return '<div class="fg-step'+(done?' done':'')+(isNext?' next':'')+'" onclick="setSkillStage(\''+s.id+'\','+n+')"><div class="fg-step-n">'+(done?'✓':n)+'</div><div><b>'+fgEsc(x[0])+'</b>'+(isNext?' <span class="fg-chip">הבא</span>':'')+'<div class="prog-hint" style="margin:2px 0 0;">'+fgEsc(x[1])+'</div></div></div>'; }).join('');
+  h += '<div class="section-label">🏋️ תרגילים מומלצים</div><div class="macro-card"><ul class="fg-list">'+s.extra.map(function(x){ return '<li>'+fgEsc(x)+'</li>'; }).join('')+'</ul></div>';
+  h += '<div class="section-label">🎬 סרטוני הדרכה</div><a class="btn-ghost" target="_blank" rel="noopener" style="text-decoration:none;" href="'+ytLink(s.q)+'">🔎 חפש סרטוני הדרכה ל"'+fgEsc(s.he)+'"</a><a class="btn-ghost" target="_blank" rel="noopener" style="text-decoration:none;" href="https://gym-form-visuals.lovable.app">🎬 אתר האנימציות שלי</a>';
+  h += '<div class="section-label">⚠️ טעויות נפוצות</div><div class="macro-card"><ul class="fg-list">'+s.mistakes.map(function(x){ return '<li>'+fgEsc(x)+'</li>'; }).join('')+'</ul></div>';
+  h += '<div class="section-label">🛡️ בטיחות</div><div class="macro-card"><p class="fg-p">'+fgEsc(s.safety)+'</p></div>';
+  h += '<div class="section-label">🏆 הישג בסיום</div><div class="macro-card"><p class="fg-p">'+fgEsc(s.ach)+(st>=s.steps.length?' · <b>קיבלת!</b>':'')+'</p></div>';
+  if(hist.length) h += '<div class="section-label">🕘 היסטוריית אימון</div><div class="macro-card">'+hist.map(function(x){ return '<div class="fg-coach">'+fgEsc(x.d)+' · שלב '+x.stage+'</div>'; }).join('')+'</div>';
+  h += '<button class="btn-ghost" onclick="skillAsGoal(\''+s.id+'\')">🎯 הפוך ליעד</button>';
+  return h;
+}
+async function skillAsGoal(id){
+  const m = {muscleup:'mu',frontlever:'fl',backlever:'bl',planche:'pl',lsit:'lsit1',wallhs:'wallhs',handstand:'hs',firstpullup:'pull1',dips:'dips10',plank:'plank60'}[id];
+  if(m){ openGoalSetup(m); return; }
+  const s = SKILL_BY_ID[id]; const cur = skillStage(id);
+  FG.goals.push({id:fgId(),key:'skill_'+id,title:'שליטה ב'+s.he,cat:'cali',unit:'stage',dir:'up',metric:null,kind:'stage',skill:id,start:cur,current:cur,target:s.steps.length,created:todayStr(),targetDate:'',done:false,history:[{d:todayStr(),v:cur,s:'start'}]});
+  await fgSave('goals'); fireSaveToast('נוסף ליעדים שלי');
+}
+
+/* ---------- skill tree ---------- */
+function skillTier(s, memo){ memo=memo||{}; if(memo[s.id]!=null) return memo[s.id]; memo[s.id] = s.pre.length? 1+Math.max.apply(null, s.pre.map(function(p){ return skillTier(SKILL_BY_ID[p], memo); })) : 0; return memo[s.id]; }
+function bodyTree(){
+  const memo = {}; const list = SKILLS.filter(function(s){ return T_CAT==='all'||s.cat===T_CAT; });
+  const tiers = {}; list.forEach(function(s){ const t=skillTier(s,memo); (tiers[t]=tiers[t]||[]).push(s); });
+  let h = '<div class="prog-hint">כל קובייה היא מיומנות. קווים מחברים דרישות קדם. ירוק = נשלט, כתום = בלמידה, פתוח = אפשר להתחיל, אפור = נעול. לחץ על מיומנות כדי לראות את מסלול הלימוד המלא.</div>'+
+   '<div class="fg-filters"><button class="fg-chip-btn'+(T_CAT==='all'?' on':'')+'" onclick="T_CAT=\'all\';renderBody()">הכל</button>'+SKILL_CATS.map(function(c){ return '<button class="fg-chip-btn'+(T_CAT===c.key?' on':'')+'" onclick="T_CAT=\''+c.key+'\';renderBody()">'+c.emoji+' '+c.he+'</button>'; }).join('')+'</div>';
+  h += '<div class="fg-tree" id="fgTree"><svg class="fg-tree-svg" id="fgTreeSvg"></svg>'+Object.keys(tiers).sort().map(function(t){ return '<div class="fg-tier"><div class="fg-tier-l">שלב '+(parseInt(t,10)+1)+'</div><div class="fg-tier-n">'+tiers[t].map(function(s){ const p=Math.round(skillStage(s.id)/s.steps.length*100); return '<button class="fg-node '+skillStatus(s)+(T_SEL===s.id?' sel':'')+'" id="nd-'+s.id+'" onclick="T_SEL=\''+s.id+'\';renderBody()"><span>'+fgEsc(s.he)+'</span><small>'+p+'%</small></button>'; }).join('')+'</div></div>'; }).join('')+'</div>';
+  if(T_SEL && SKILL_BY_ID[T_SEL]) h += treePath(SKILL_BY_ID[T_SEL]);
+  return h;
+}
+function treeChain(s, out, seen){ s.pre.forEach(function(p){ if(!seen[p]){ seen[p]=1; treeChain(SKILL_BY_ID[p], out, seen); out.push(SKILL_BY_ID[p]); } }); return out; }
+function treePath(s){
+  const chain = treeChain(s, [], {}); const st = skillStage(s.id), nextStep = st<s.steps.length ? s.steps[st] : null;
+  let h = '<div class="section-label">🗺️ מסלול הלימוד: '+fgEsc(s.he)+'</div><div class="macro-card">';
+  chain.concat([s]).forEach(function(x,i){ h += '<div class="fg-path"><span class="fg-step-n'+(skillMastered(x)?' ok':'')+'">'+(skillMastered(x)?'✓':(i+1))+'</span><div><b>'+fgEsc(x.he)+'</b> <span class="fg-chip">'+STATUS_HE[skillStatus(x)]+'</span><div class="fg-goal-sub">שלב '+skillStage(x.id)+'/'+x.steps.length+'</div></div></div>'; });
+  h += '</div>';
+  h += '<div class="macro-card"><div class="hero-eyebrow">⏭️ ההמלצה הבאה</div><p class="fg-p">'+(skillMastered(s)? 'שלטת במיומנות! אפשר לעבור למיומנות מתקדמת.' : (skillUnlocked(s)? 'שלב '+(st+1)+': '+fgEsc(nextStep[0])+' — '+fgEsc(nextStep[1]) : 'קודם כדאי להשלים: '+s.pre.filter(function(p){ return !skillMastered(SKILL_BY_ID[p]); }).map(function(p){ return SKILL_BY_ID[p].he; }).join(', ')))+'</p><button class="btn-big" onclick="openSkill(\''+s.id+'\')">פתח עמוד מיומנות →</button></div>';
+  return h;
+}
+function drawTreeLines(){
+  const wrap = document.getElementById('fgTree'), svg = document.getElementById('fgTreeSvg'); if(!wrap||!svg) return;
+  const wr = wrap.getBoundingClientRect(); svg.setAttribute('viewBox','0 0 '+wr.width+' '+wr.height); svg.style.width=wr.width+'px'; svg.style.height=wr.height+'px';
+  let out='';
+  SKILLS.forEach(function(s){ const to=document.getElementById('nd-'+s.id); if(!to) return; s.pre.forEach(function(p){ const fr=document.getElementById('nd-'+p); if(!fr) return;
+    const a=fr.getBoundingClientRect(), b=to.getBoundingClientRect(); const x1=a.left+a.width/2-wr.left, y1=a.bottom-wr.top, x2=b.left+b.width/2-wr.left, y2=b.top-wr.top; const my=(y1+y2)/2;
+    const hl = T_SEL && (s.id===T_SEL || p===T_SEL || treeChain(SKILL_BY_ID[T_SEL],[],{}).some(function(c){ return c.id===s.id||c.id===p; })) && (s.id===T_SEL || treeChain(SKILL_BY_ID[T_SEL],[],{}).some(function(c){ return c.id===s.id; })); out+='<path d="M'+x1+' '+y1+' C'+x1+' '+my+' '+x2+' '+my+' '+x2+' '+y2+'" class="fg-edge '+(skillMastered(SKILL_BY_ID[p])?'on ':'')+(hl?'hl':(T_SEL?'dim':''))+'"/>'; }); });
+  svg.innerHTML = out;
+}
+
+/* ---------- mobility ---------- */
+function bodyMob(){
+  const fl = SKILLS.filter(function(s){ return s.cat==='flex'; });
+  const t = testHistory('sitreach'), last = t.slice(-1)[0], first = t[0];
+  let h = '<div class="macro-card"><div class="hero-eyebrow">🧘 גמישות ומוביליות</div><p class="fg-p">התקדם בעדינות. מתיחה צריכה להרגיש כמתיחה ולא ככאב. 5-10 דקות ביום מספיקות כדי לראות שינוי עם הזמן.</p></div>';
+  h += '<div class="section-label">📏 מדידת מוביליות</div><div class="macro-card">'+(t.length? '<div class="fg-coach">Sit & Reach אחרון: <b>'+last.value+' ס״מ</b>'+(first!==last? ' · שינוי מההתחלה: <b>'+r1(last.value-first.value)+' ס״מ</b>':'')+'</div>'+fgSpark(t.map(function(x){ return {d:x.date,v:x.value}; }),'cm',false) : '<div class="prog-hint" style="margin:0;">עוד לא נמדד. מדוד כדי לעקוב אחר שיפור.</div>')+'<button class="btn-big" style="margin-top:10px;" onclick="openTestForm(\'sitreach\')">➕ תעד מבחן Sit &amp; Reach</button></div>';
+  h += '<div class="section-label">🎯 מיומנויות גמישות</div>'+fl.map(skillCard).join('');
+  const routine = SKILL_BY_ID.mobility_ath.steps;
+  h += '<div class="section-label">🕒 שגרה יומית קצרה</div><div class="macro-card"><ul class="fg-list">'+routine.map(function(x){ return '<li><b>'+fgEsc(x[0])+':</b> '+fgEsc(x[1])+'</li>'; }).join('')+'</ul></div>';
+  return h;
+}
+
+/* ---------- personal dashboard ---------- */
+function ring(pct, label, sub, color){
+  const r=26,c=2*Math.PI*r,o=c*(1-Math.min(100,pct)/100);
+  return '<div class="fg-ring"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="'+r+'" class="fg-ring-bg"/><circle cx="32" cy="32" r="'+r+'" class="fg-ring-fg" style="stroke:'+(color||'var(--accent)')+';stroke-dasharray:'+c.toFixed(1)+';stroke-dashoffset:'+o.toFixed(1)+'"/></svg><div class="fg-ring-t">'+pct+'%</div><div class="fg-ring-l">'+label+'</div><div class="fg-goal-sub">'+sub+'</div></div>';
+}
+function consistency28(){
+  if(typeof SESSIONS==='undefined') return 0; let sched=0, done=0;
+  for(let i=0;i<28;i++){ const d=new Date(); d.setHours(12,0,0,0); d.setDate(d.getDate()-i); if(typeof WEEK_MAP!=='undefined' && WEEK_MAP[d.getDay()]!=='rest'){ sched++; const s=SESSIONS[todayStr(d)]; if(s&&s.finished) done++; } }
+  return sched? Math.round(done/sched*100) : 0;
+}
+function bodyDash(){
+  const explored = Object.keys(FG.visited).length;
+  const learning = SKILLS.filter(function(s){ return skillStatus(s)==='learning'; }), mastered = SKILLS.filter(skillMastered);
+  const trained = MUSCLES.filter(function(m){ return muscleSessions(m).some(function(s){ return (new Date()-new Date(s.date+'T12:00:00'))<=30*86400000; }); }).length;
+  const flex = SKILLS.filter(function(s){ return s.cat==='flex'; }); const flexPct = Math.round(flex.reduce(function(a,s){ return a+skillStage(s.id)/s.steps.length; },0)/flex.length*100);
+  const ath = SKILLS.filter(function(s){ return s.cat==='ath'; }); const athPct = Math.round(ath.reduce(function(a,s){ return a+skillStage(s.id)/s.steps.length; },0)/ath.length*100);
+  const prs = (typeof PRS!=='undefined')? Object.keys(PRS).map(function(n){ return {n:n,w:PRS[n].weight}; }).sort(function(a,b){ return b.w-a.w; }) : [];
+  const sr = testHistory('sitreach'), jp = testHistory('jump');
+  let h = '<div class="fg-rings">'+ring(consistency28(),'עקביות אימונים','28 ימים אחרונים')+ring(habitWeekPct(),'הרגלים בריאים','7 ימים','var(--success)')+ring(Math.round(explored/MUSCLES.length*100),'שרירים שנחקרו',explored+'/'+MUSCLES.length,'var(--accent-2)')+ring(Math.round(mastered.length/SKILLS.length*100),'מיומנויות נשלטו',mastered.length+'/'+SKILLS.length,'var(--gold)')+'</div>';
+  h += '<div class="stat-grid"><div class="stat-box" onclick="bodyNav(\'muscles\')" style="cursor:pointer"><div class="num">'+trained+'</div><div class="lbl">שרירים שאומנו ב-30 יום</div></div><div class="stat-box" onclick="bodyNav(\'skills\')" style="cursor:pointer"><div class="num">'+learning.length+'</div><div class="lbl">מיומנויות בלמידה</div></div><div class="stat-box" onclick="bodyNav(\'mob\')" style="cursor:pointer"><div class="num">'+flexPct+'%</div><div class="lbl">התקדמות גמישות</div></div><div class="stat-box"><div class="num">'+athPct+'%</div><div class="lbl">מיומנויות אתלטיות</div></div></div>';
+  h += '<div class="section-label">💪 התקדמות כוח</div>'+(prs.length? '<div class="macro-card">'+prs.slice(0,4).map(function(p){ return '<div class="fg-coach">'+fgEsc(p.n)+': <b>'+p.w+' ק״ג</b></div>'; }).join('')+'<div class="prog-hint" style="margin:6px 0 0;">סה״כ '+prs.length+' שיאים אישיים</div></div>' : '<div class="prog-hint">שיאים יופיעו אחרי שתסמן סטים באימונים.</div>');
+  h += '<div class="section-label">⚡ ביצועים אתלטיים</div><div class="macro-card">'+(jp.length? '<div class="fg-coach">קפיצה אחרונה: <b>'+jp[jp.length-1].value+' ס״מ</b></div>':'<div class="prog-hint" style="margin:0;">עוד לא נמדדה קפיצה. אפשר לעשות זאת בלשונית יעדים ← מבחנים.</div>')+(sr.length? '<div class="fg-coach">Sit & Reach אחרון: <b>'+sr[sr.length-1].value+' ס״מ</b></div>':'')+'</div>';
+  h += '<div class="section-label">🧗 מיומנויות בלמידה</div>'+(learning.length? learning.slice(0,4).map(skillCard).join('') : '<div class="prog-hint">עוד לא התחלת מיומנות. בחר אחת בלשונית "מיומנויות".</div>');
+  h += '<div class="section-label">🧭 קיצורי דרך</div><div class="backup-row"><button class="btn-ghost" onclick="bodyNav(\'muscles\')">🫀 שרירים</button><button class="btn-ghost" onclick="bodyNav(\'tree\')">🌳 עץ מיומנויות</button></div><div class="backup-row"><button class="btn-ghost" onclick="switchTab(\'goals\')">🎯 יעדי כושר</button><button class="btn-ghost" onclick="bodyNav(\'fat\')">🥗 הרגלים</button></div>';
+  return h;
+}
+async function renderBody(){
+  await fgLoad();
+  const box = document.getElementById('bodyBody'); if(!box) return;
+  document.getElementById('bodyTabs').innerHTML = BODY_TABS.map(function(t){ return '<button class="fg-tab'+(BODY_TAB===t[0]?' on':'')+'" onclick="bodyNav(\''+t[0]+'\')">'+t[1]+'</button>'; }).join('');
+  const fn = {dash:bodyDash,muscles:bodyMuscles,fat:bodyFat,horm:bodyHorm,vshape:bodyVShape,skills:bodySkills,tree:bodyTree,mob:bodyMob}[BODY_TAB];
+  box.innerHTML = fn();
+  if(BODY_TAB==='tree') requestAnimationFrame(function(){ drawTreeLines(); });
+}
+window.addEventListener('resize', function(){ if(BODY_TAB==='tree') drawTreeLines(); });
+
+;(function(){ try{ fgLoad(); }catch(e){} })();
 </script>
 </body>
 </html>
